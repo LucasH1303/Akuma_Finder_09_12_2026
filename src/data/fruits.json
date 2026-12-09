@@ -1,0 +1,5784 @@
+[
+ {
+  "id": "mera-mera",
+  "name": "Mera Mera no Mi",
+  "japanese_name": "メラメラの実",
+  "type": "Logia",
+  "rarity": "Muito Rara",
+  "power": "Fogo",
+  "description": "Permite ao usuário criar, controlar e se transformar em fogo. Uma das Logias mais poderosas.",
+  "current_user": "Sabo",
+  "previous_users": [
+   "Portgas D. Ace"
+  ],
+  "price": 350000000,
+  "available": false,
+  "keywords": [
+   "fogo",
+   "chamas",
+   "calor",
+   "queimar",
+   "incêndio"
+  ],
+  "locations": [
+   "Dressrosa (Coliseu)"
+  ],
+  "lore": "Fruta que pertenceu a Ace, irmão de Luffy. Após sua morte, reapareceu em Dressrosa.",
+  "curiosities": [
+   "Ace recusou se tornar um Shichibukai graças a essa fruta",
+   "Sabo comeu a fruta para honrar a memória de Ace",
+   "É inferior à Magu Magu no Mi na hierarquia de temperatura"
+  ],
+  "first_appearance": "Capítulo 159, Episódio 95",
+  "destructive_power": 95,
+  "defense_rating": 98,
+  "speed_rating": 85,
+  "image_url": "https://i.imgur.com/PZSxBG4.jpeg",
+  "fighting_styles": [
+   "Luta de longe",
+   "Alta defesa",
+   "Controle elemental"
+  ]
+ },
+ {
+  "id": "gomu-gomu",
+  "name": "Gomu Gomu no Mi",
+  "japanese_name": "ゴムゴムの実",
+  "type": "Zoan",
+  "rarity": "Única",
+  "power": "Borracha",
+  "description": "Transforma o corpo em borracha. Verdadeiro nome: Hito Hito no Mi, Modelo: Nika.",
+  "current_user": "Monkey D. Luffy",
+  "previous_users": [
+   "Joy Boy"
+  ],
+  "price": 10000000000,
+  "available": false,
+  "keywords": [
+   "borracha",
+   "elástico",
+   "esticar",
+   "flexível",
+   "nika"
+  ],
+  "locations": [
+   "East Blue (roubada por Shanks)"
+  ],
+  "lore": "Fruta lendária guardada pelo Governo Mundial por 800 anos. Seu verdadeiro poder é de um deus da libertação.",
+  "curiosities": [
+   "O Governo Mundial tentou capturá-la por séculos",
+   "Despertada, permite transformar o ambiente em borracha e acessar o Gear 5",
+   "É considerada a fruta mais ridícula do mundo"
+  ],
+  "first_appearance": "Capítulo 1, Episódio 4",
+  "destructive_power": 100,
+  "defense_rating": 100,
+  "speed_rating": 100,
+  "image_url": "https://i.imgur.com/z80uFql.jpeg",
+  "fighting_styles": [
+   "Combate bruto",
+   "Velocidade",
+   "Melhor mobilidade"
+  ]
+ },
+ {
+  "id": "yami-yami",
+  "name": "Yami Yami no Mi",
+  "japanese_name": "ヤミヤミの実",
+  "type": "Logia",
+  "rarity": "Única",
+  "power": "Escuridão",
+  "description": "Permite criar e controlar a escuridão. Pode anular os poderes de outras Akuma no Mi.",
+  "current_user": "Marshall D. Teach (Barba Negra)",
+  "previous_users": [
+   "Thatch"
+  ],
+  "price": 4000000000,
+  "available": false,
+  "keywords": [
+   "escuridão",
+   "trevas",
+   "gravidade",
+   "absorção",
+   "nulificar"
+  ],
+  "locations": [
+   "Navio do Barba Branca"
+  ],
+  "lore": "Considerada a mais maligna das Akuma no Mi. Blackbeard procurou por ela durante décadas.",
+  "curiosities": [
+   "É a única Logia que não torna o usuário intangível",
+   "Pode sugar tudo como um buraco negro",
+   "Blackbeard matou Thatch para obtê-la"
+  ],
+  "first_appearance": "Capítulo 440, Episódio 325",
+  "destructive_power": 98,
+  "defense_rating": 45,
+  "speed_rating": 70,
+  "image_url": "https://i.imgur.com/WhGiGKQ.jpeg",
+  "fighting_styles": [
+   "Luta de longe",
+   "Controle elemental"
+  ]
+ },
+ {
+  "id": "gura-gura",
+  "name": "Gura Gura no Mi",
+  "japanese_name": "グラグラの実",
+  "type": "Paramecia",
+  "rarity": "Única",
+  "power": "Terremoto",
+  "description": "Permite criar terremotos e tremores devastadores. Considerada a Paramecia mais destrutiva.",
+  "current_user": "Marshall D. Teach (Barba Negra)",
+  "previous_users": [
+   "Edward Newgate (Barba Branca)"
+  ],
+  "price": 5000000000,
+  "available": false,
+  "keywords": [
+   "terremoto",
+   "tremor",
+   "destruição",
+   "tsunami",
+   "rachadura"
+  ],
+  "locations": [
+   "Marineford"
+  ],
+  "lore": "Fruta que deu a Barba Branca o título de homem mais forte do mundo.",
+  "curiosities": [
+   "Pode destruir o mundo inteiro segundo Sengoku",
+   "Blackbeard roubou o poder após a morte de Barba Branca",
+   "Causa rachaduras no ar"
+  ],
+  "first_appearance": "Capítulo 552, Episódio 434",
+  "destructive_power": 100,
+  "defense_rating": 60,
+  "speed_rating": 50,
+  "image_url": "https://i.imgur.com/8SXsOO1.jpeg",
+  "fighting_styles": [
+   "Luta de longe",
+   "Combate bruto"
+  ]
+ },
+ {
+  "id": "pika-pika",
+  "name": "Pika Pika no Mi",
+  "japanese_name": "ピカピカの実",
+  "type": "Logia",
+  "rarity": "Mítica",
+  "power": "Luz",
+  "description": "Permite criar, controlar e se transformar em luz. Concede velocidade na velocidade da luz.",
+  "current_user": "Borsalino (Kizaru)",
+  "previous_users": [],
+  "price": 3500000000,
+  "available": false,
+  "keywords": [
+   "luz",
+   "laser",
+   "velocidade",
+   "brilho",
+   "fóton"
+  ],
+  "locations": [
+   "Marinha (Almirante Kizaru)"
+  ],
+  "lore": "Uma das três Logias dos Almirantes da Marinha.",
+  "curiosities": [
+   "Permite viajar na velocidade da luz",
+   "Os ataques de laser são extremamente precisos",
+   "Kizaru nunca demonstrou pressa apesar de sua velocidade"
+  ],
+  "first_appearance": "Capítulo 507, Episódio 398",
+  "destructive_power": 92,
+  "defense_rating": 98,
+  "speed_rating": 100,
+  "image_url": "https://i.imgur.com/yYqnjZl.jpeg",
+  "fighting_styles": [
+   "Luta de longe",
+   "Velocidade",
+   "Alta defesa"
+  ]
+ },
+ {
+  "id": "magu-magu",
+  "name": "Magu Magu no Mi",
+  "japanese_name": "マグマグの実",
+  "type": "Logia",
+  "rarity": "Mítica",
+  "power": "Magma",
+  "description": "Permite criar, controlar e se transformar em magma. Superior à Mera Mera no Mi.",
+  "current_user": "Sakazuki (Akainu)",
+  "previous_users": [],
+  "price": 4000000000,
+  "available": false,
+  "keywords": [
+   "magma",
+   "lava",
+   "calor extremo",
+   "queimar",
+   "derretimento"
+  ],
+  "locations": [
+   "Marinha (Almirante da Frota)"
+  ],
+  "lore": "Fruta que tornou Akainu o Almirante da Frota após derrotar Aokiji.",
+  "curiosities": [
+   "Matou Ace ao perfurar seu corpo",
+   "É mais quente que o fogo",
+   "Akainu queimou metade do rosto de Barba Branca com ela"
+  ],
+  "first_appearance": "Capítulo 554, Episódio 463",
+  "destructive_power": 98,
+  "defense_rating": 98,
+  "speed_rating": 75,
+  "image_url": "https://i.imgur.com/zX2Dbw5.jpeg",
+  "fighting_styles": [
+   "Luta de longe",
+   "Alta defesa",
+   "Controle elemental",
+   "Combate bruto"
+  ]
+ },
+ {
+  "id": "hie-hie",
+  "name": "Hie Hie no Mi",
+  "japanese_name": "ヒエヒエの実",
+  "type": "Logia",
+  "rarity": "Mítica",
+  "power": "Gelo",
+  "description": "Permite criar, controlar e se transformar em gelo.",
+  "current_user": null,
+  "previous_users": [
+   "Kuzan (Aokiji)"
+  ],
+  "price": 3000000000,
+  "available": true,
+  "keywords": [
+   "gelo",
+   "congelar",
+   "frio",
+   "congelamento",
+   "neve"
+  ],
+  "locations": [
+   "Paradeiro desconhecido após Punk Hazard"
+  ],
+  "lore": "Aokiji deixou a Marinha após perder para Akainu em Punk Hazard.",
+  "curiosities": [
+   "Aokiji congelou o oceano por uma semana após a batalha",
+   "Perdeu uma perna na luta contra Akainu",
+   "Pode congelar o tempo"
+  ],
+  "first_appearance": "Capítulo 319, Episódio 227",
+  "destructive_power": 88,
+  "defense_rating": 98,
+  "speed_rating": 70,
+  "image_url": "https://i.imgur.com/JdZUwp1.jpeg",
+  "fighting_styles": [
+   "Luta de longe",
+   "Alta defesa",
+   "Controle elemental"
+  ]
+ },
+ {
+  "id": "ope-ope",
+  "name": "Ope Ope no Mi",
+  "japanese_name": "オペオペの実",
+  "type": "Paramecia",
+  "rarity": "Mítica",
+  "power": "Operação",
+  "description": "Permite criar uma sala onde o usuário pode manipular tudo como um cirurgião. Pode garantir imortalidade.",
+  "current_user": "Trafalgar D. Water Law",
+  "previous_users": [],
+  "price": 5000000000,
+  "available": false,
+  "keywords": [
+   "cirurgia",
+   "cortar",
+   "teleporte",
+   "imortalidade",
+   "sala"
+  ],
+  "locations": [
+   "Heart Pirates"
+  ],
+  "lore": "Considerada a Akuma no Mi suprema. O Governo Mundial pagou 5 bilhões de berries por ela.",
+  "curiosities": [
+   "Pode conceder imortalidade ao custo da vida do usuário",
+   "Law pode trocar personalidades entre corpos",
+   "A cirurgia da imortalidade foi o motivo de Doflamingo querer Law na tripulação"
+  ],
+  "first_appearance": "Capítulo 504, Episódio 398",
+  "destructive_power": 85,
+  "defense_rating": 70,
+  "speed_rating": 88,
+  "image_url": "https://i.imgur.com/b2DourR.jpeg",
+  "fighting_styles": [
+   "Luta de longe",
+   "Velocidade",
+   "Melhor mobilidade"
+  ]
+ },
+ {
+  "id": "suna-suna",
+  "name": "Suna Suna no Mi",
+  "japanese_name": "スナスナの実",
+  "type": "Logia",
+  "rarity": "Muito Rara",
+  "power": "Areia",
+  "description": "Permite criar, controlar e se transformar em areia.",
+  "current_user": "Crocodile",
+  "previous_users": [],
+  "price": 1500000000,
+  "available": false,
+  "keywords": [
+   "areia",
+   "deserto",
+   "secar",
+   "desidratação",
+   "tempestade de areia"
+  ],
+  "locations": [
+   "Alabasta, Impel Down, Cross Guild"
+  ],
+  "lore": "Crocodile usou essa fruta para quase conquistar Alabasta.",
+  "curiosities": [
+   "Pode secar qualquer coisa ao tocar",
+   "Fraca contra água e líquidos",
+   "Crocodile criou tempestades de areia massivas"
+  ],
+  "first_appearance": "Capítulo 170, Episódio 103",
+  "destructive_power": 82,
+  "defense_rating": 95,
+  "speed_rating": 78,
+  "image_url": "https://i.imgur.com/b7b1JT3.jpeg",
+  "fighting_styles": [
+   "Luta de longe",
+   "Alta defesa",
+   "Controle elemental"
+  ]
+ },
+ {
+  "id": "goro-goro",
+  "name": "Goro Goro no Mi",
+  "japanese_name": "ゴロゴロの実",
+  "type": "Logia",
+  "rarity": "Mítica",
+  "power": "Raio",
+  "description": "Permite criar, controlar e se transformar em eletricidade.",
+  "current_user": "Enel",
+  "previous_users": [],
+  "price": 3000000000,
+  "available": false,
+  "keywords": [
+   "raio",
+   "eletricidade",
+   "trovão",
+   "relâmpago",
+   "voltagem"
+  ],
+  "locations": [
+   "Lua (Fairy Vearth)"
+  ],
+  "lore": "Uma das Logias mais poderosas. Enel se considera um deus.",
+  "curiosities": [
+   "Permite viajar na velocidade da eletricidade",
+   "Enel pode reiniciar seu próprio coração",
+   "Inútil contra borracha"
+  ],
+  "first_appearance": "Capítulo 254, Episódio 167",
+  "destructive_power": 96,
+  "defense_rating": 98,
+  "speed_rating": 98,
+  "image_url": "https://i.imgur.com/G6tMkAt.jpeg",
+  "fighting_styles": [
+   "Luta de longe",
+   "Velocidade",
+   "Alta defesa",
+   "Controle elemental"
+  ]
+ },
+ {
+  "id": "mochi-mochi",
+  "name": "Mochi Mochi no Mi",
+  "japanese_name": "モチモチの実",
+  "type": "Paramecia",
+  "rarity": "Muito Rara",
+  "power": "Mochi",
+  "description": "Permite criar, controlar e se transformar em mochi. Paramecia especial que age como Logia.",
+  "current_user": "Charlotte Katakuri",
+  "previous_users": [],
+  "price": 2000000000,
+  "available": false,
+  "keywords": [
+   "mochi",
+   "pegajoso",
+   "elástico",
+   "expandir",
+   "grudar"
+  ],
+  "locations": [
+   "Whole Cake Island"
+  ],
+  "lore": "Katakuri despertou sua fruta, tornando-a extremamente versátil.",
+  "curiosities": [
+   "Paramecia especial com propriedades de Logia",
+   "Katakuri tem Haki de Observação do futuro",
+   "O mochi pode grudar e aprisionar inimigos"
+  ],
+  "first_appearance": "Capítulo 863, Episódio 833",
+  "destructive_power": 88,
+  "defense_rating": 92,
+  "speed_rating": 85,
+  "image_url": "https://i.imgur.com/zO3TPRK.jpeg",
+  "fighting_styles": [
+   "Combate bruto",
+   "Alta defesa",
+   "Melhor mobilidade"
+  ]
+ },
+ {
+  "id": "hana-hana",
+  "name": "Hana Hana no Mi",
+  "japanese_name": "ハナハナの実",
+  "type": "Paramecia",
+  "rarity": "Rara",
+  "power": "Florescer",
+  "description": "Permite fazer partes do corpo florescerem em qualquer superfície.",
+  "current_user": "Nico Robin",
+  "previous_users": [],
+  "price": 500000000,
+  "available": false,
+  "keywords": [
+   "florescer",
+   "brotar",
+   "múltiplas mãos",
+   "membros",
+   "espionagem"
+  ],
+  "locations": [
+   "Bando do Chapéu de Palha"
+  ],
+  "lore": "Robin comeu a fruta aos 8 anos e foi caçada pelo Governo Mundial desde então.",
+  "curiosities": [
+   "Pode criar milhares de membros simultaneamente",
+   "Robin pode criar clones completos de si mesma",
+   "Extremamente versátil para espionagem"
+  ],
+  "first_appearance": "Capítulo 114, Episódio 67",
+  "destructive_power": 70,
+  "defense_rating": 55,
+  "speed_rating": 75,
+  "image_url": "https://i.imgur.com/P5DPu2V.jpeg",
+  "fighting_styles": [
+   "Luta de longe",
+   "Melhor mobilidade"
+  ]
+ },
+ {
+  "id": "bari-bari",
+  "name": "Bari Bari no Mi",
+  "japanese_name": "バリバリの実",
+  "type": "Paramecia",
+  "rarity": "Muito Rara",
+  "power": "Barreira",
+  "description": "Permite criar barreiras indestrutíveis.",
+  "current_user": "Bartolomeo",
+  "previous_users": [],
+  "price": 800000000,
+  "available": false,
+  "keywords": [
+   "barreira",
+   "proteção",
+   "defesa",
+   "escudo",
+   "indestrutível"
+  ],
+  "locations": [
+   "Barto Club"
+  ],
+  "lore": "Bartolomeo usa suas barreiras de forma criativa em combate.",
+  "curiosities": [
+   "As barreiras são completamente indestrutíveis",
+   "Pode criar escadas de barreiras",
+   "Bartolomeo é fã número 1 de Luffy"
+  ],
+  "first_appearance": "Capítulo 706, Episódio 635",
+  "destructive_power": 60,
+  "defense_rating": 100,
+  "speed_rating": 65,
+  "image_url": "https://i.imgur.com/PsGK15z.png",
+  "fighting_styles": [
+   "Alta defesa"
+  ]
+ },
+ {
+  "id": "hobi-hobi",
+  "name": "Hobi Hobi no Mi",
+  "japanese_name": "ホビホビの実",
+  "type": "Paramecia",
+  "rarity": "Mítica",
+  "power": "Brinquedo",
+  "description": "Permite transformar pessoas em brinquedos e apagar suas memórias. Concede juventude eterna.",
+  "current_user": "Sugar",
+  "previous_users": [],
+  "price": 2500000000,
+  "available": false,
+  "keywords": [
+   "brinquedo",
+   "transformação",
+   "memória",
+   "contrato",
+   "juventude"
+  ],
+  "locations": [
+   "Família Donquixote"
+  ],
+  "lore": "Uma das frutas mais perigosas devido ao seu efeito de apagar memórias.",
+  "curiosities": [
+   "Sugar parou de envelhecer aos 10 anos",
+   "As pessoas esquecem completamente da existência transformada",
+   "Se Sugar desmaiar, todos voltam ao normal"
+  ],
+  "first_appearance": "Capítulo 703, Episódio 632",
+  "destructive_power": 95,
+  "defense_rating": 30,
+  "speed_rating": 50,
+  "image_url": "https://i.imgur.com/gKYwHxX.png",
+  "fighting_styles": [
+   "Luta de longe"
+  ]
+ },
+ {
+  "id": "zou-zou",
+  "name": "Zou Zou no Mi",
+  "japanese_name": "ゾウゾウの実",
+  "type": "Zoan",
+  "rarity": "Comum",
+  "power": "Elefante",
+  "description": "Permite se transformar em um elefante.",
+  "current_user": "Funkfreed (Espada)",
+  "previous_users": [],
+  "price": 100000000,
+  "available": false,
+  "keywords": [
+   "elefante",
+   "força",
+   "grande",
+   "mamífero",
+   "transformação"
+  ],
+  "locations": [
+   "Spandam (CP0)"
+  ],
+  "lore": "Fruta que foi dada a uma espada, criando Funkfreed.",
+  "curiosities": [
+   "Objetos inanimados podem comer Zoans",
+   "Funkfreed pode se transformar em espada-elefante híbrida",
+   "Uma das poucas Zoans comuns mostradas"
+  ],
+  "first_appearance": "Capítulo 400, Episódio 285",
+  "destructive_power": 70,
+  "defense_rating": 75,
+  "speed_rating": 45,
+  "image_url": "https://i.imgur.com/4R1KblT.jpeg",
+  "fighting_styles": [
+   "Combate bruto",
+   "Alta defesa"
+  ]
+ },
+ {
+  "id": "tori-tori-phoenix",
+  "name": "Tori Tori no Mi, Modelo: Phoenix",
+  "japanese_name": "トリトリの実 モデル：不死鳥",
+  "type": "Zoan",
+  "rarity": "Mítica",
+  "power": "Fênix",
+  "description": "Permite se transformar em uma fênix. Zoan Mítica com chamas azuis de regeneração.",
+  "current_user": "Marco",
+  "previous_users": [],
+  "price": 3500000000,
+  "available": false,
+  "keywords": [
+   "fênix",
+   "regeneração",
+   "voar",
+   "chamas azuis",
+   "cura"
+  ],
+  "locations": [
+   "Antigos Piratas do Barba Branca"
+  ],
+  "lore": "Marco foi o primeiro comandante dos Piratas do Barba Branca.",
+  "curiosities": [
+   "As chamas azuis permitem regeneração de ferimentos",
+   "Pode voar indefinidamente",
+   "Uma das Zoans Míticas mais raras"
+  ],
+  "first_appearance": "Capítulo 554, Episódio 463",
+  "destructive_power": 85,
+  "defense_rating": 95,
+  "speed_rating": 90,
+  "image_url": "https://i.imgur.com/j7uyr20.jpeg",
+  "fighting_styles": [
+   "Velocidade",
+   "Alta defesa",
+   "Melhor mobilidade"
+  ]
+ },
+ {
+  "id": "ito-ito",
+  "name": "Ito Ito no Mi",
+  "japanese_name": "イトイトの実",
+  "type": "Paramecia",
+  "rarity": "Muito Rara",
+  "power": "Fio",
+  "description": "Permite criar e manipular fios extremamente afiados e versáteis.",
+  "current_user": null,
+  "previous_users": [
+   "Donquixote Doflamingo"
+  ],
+  "price": 1500000,
+  "available": true,
+  "keywords": [
+   "fio",
+   "cortar",
+   "controle",
+   "manipulação",
+   "marionete"
+  ],
+  "locations": [
+   "Impel Down (Doflamingo preso)"
+  ],
+  "lore": "Doflamingo despertou sua fruta, transformando o ambiente em fios.",
+  "curiosities": [
+   "Pode controlar pessoas como marionetes",
+   "Os fios são mais afiados que lâminas",
+   "Doflamingo criou uma gaiola de fios que cortava tudo"
+  ],
+  "first_appearance": "Capítulo 231, Episódio 151",
+  "destructive_power": 88,
+  "defense_rating": 75,
+  "speed_rating": 82,
+  "image_url": "https://i.imgur.com/2LYgQ6Y.jpeg",
+  "fighting_styles": [
+   "Luta de longe",
+   "Melhor mobilidade"
+  ]
+ },
+ {
+  "id": "nikyu-nikyu",
+  "name": "Nikyu Nikyu no Mi",
+  "japanese_name": "ニキュニキュの実",
+  "type": "Paramecia",
+  "rarity": "Mítica",
+  "power": "Almofada",
+  "description": "Permite repelir qualquer coisa, incluindo ar, ataques e até dor.",
+  "current_user": "Bartholomew Kuma",
+  "previous_users": [],
+  "price": 2500000000,
+  "available": false,
+  "keywords": [
+   "repelir",
+   "teleporte",
+   "dor",
+   "almofada",
+   "pata"
+  ],
+  "locations": [
+   "Marinha (Pacifista)"
+  ],
+  "lore": "Kuma se tornou um Pacifista para proteger o navio dos Chapéus de Palha.",
+  "curiosities": [
+   "Pode teletransportar pessoas para qualquer lugar do mundo",
+   "Kuma pode extrair a dor de alguém",
+   "Usado para criar as bombas de ar mais poderosas"
+  ],
+  "first_appearance": "Capítulo 234, Episódio 151",
+  "destructive_power": 90,
+  "defense_rating": 88,
+  "speed_rating": 95,
+  "image_url": "https://i.imgur.com/26ANSfZ.jpeg",
+  "fighting_styles": [
+   "Luta de longe",
+   "Velocidade",
+   "Alta defesa"
+  ]
+ },
+ {
+  "id": "hito-hito-daibutsu",
+  "name": "Hito Hito no Mi, Modelo: Daibutsu",
+  "japanese_name": "ヒトヒトの実 モデル：大仏",
+  "type": "Zoan",
+  "rarity": "Mítica",
+  "power": "Grande Buda",
+  "description": "Permite se transformar em um Grande Buda dourado com ondas de choque.",
+  "current_user": "Sengoku",
+  "previous_users": [],
+  "price": 2800000000,
+  "available": false,
+  "keywords": [
+   "buda",
+   "dourado",
+   "onda de choque",
+   "gigante",
+   "sabedoria"
+  ],
+  "locations": [
+   "Marinha (Aposentado)"
+  ],
+  "lore": "Sengoku foi o Almirante da Frota antes de Akainu.",
+  "curiosities": [
+   "Combina força física com ondas de choque",
+   "A forma de Buda é dourada e imponente",
+   "Sengoku parou Garp de atacar Akainu em Marineford"
+  ],
+  "first_appearance": "Capítulo 585, Episódio 497",
+  "destructive_power": 92,
+  "defense_rating": 90,
+  "speed_rating": 70,
+  "image_url": "https://i.imgur.com/Pf8Q01R.jpeg",
+  "fighting_styles": [
+   "Combate bruto",
+   "Alta defesa"
+  ]
+ },
+ {
+  "id": "doku-doku",
+  "name": "Doku Doku no Mi",
+  "japanese_name": "ドクドクの実",
+  "type": "Paramecia",
+  "rarity": "Muito Rara",
+  "power": "Veneno",
+  "description": "Permite criar e manipular todo tipo de veneno.",
+  "current_user": "Magellan",
+  "previous_users": [],
+  "price": 1200000000,
+  "available": false,
+  "keywords": [
+   "veneno",
+   "tóxico",
+   "corrosão",
+   "morte",
+   "envenenar"
+  ],
+  "locations": [
+   "Impel Down"
+  ],
+  "lore": "Magellan é praticamente invencível dentro de Impel Down.",
+  "curiosities": [
+   "O veneno pode derreter pedra",
+   "Magellan sofre de diarréia crônica",
+   "Criou o Kinjite, veneno que causa morte lenta e dolorosa"
+  ],
+  "first_appearance": "Capítulo 528, Episódio 425",
+  "destructive_power": 90,
+  "defense_rating": 70,
+  "speed_rating": 65,
+  "image_url": "https://i.imgur.com/BLReWM1.png",
+  "fighting_styles": [
+   "Luta de longe",
+   "Alta defesa"
+  ]
+ },
+ {
+  "id": "hito-hito",
+  "name": "Hito Hito no Mi",
+  "japanese_name": "ヒトヒトの実",
+  "type": "Zoan",
+  "rarity": "Comum",
+  "power": "Humano",
+  "description": "Permite ao usuário transformar-se em um humano ou híbrido humano. Para animais, concede inteligência humana e a capacidade de se comunicar.",
+  "current_user": "Tony Tony Chopper",
+  "previous_users": [],
+  "price": 150000000,
+  "available": false,
+  "keywords": [
+   "humano",
+   "transformação",
+   "inteligência",
+   "zoan",
+   "animal"
+  ],
+  "locations": [
+   "Drum Island"
+  ],
+  "lore": "Esta fruta foi consumida por Tony Tony Chopper, uma rena que ganhou características humanas. Com o uso da Rumble Ball, Chopper pode acessar múltiplas formas de transformação.",
+  "curiosities": [
+   "Chopper desenvolveu a Rumble Ball para expandir suas transformações",
+   "É uma das poucas Zoan consumidas por um animal",
+   "Concede ao usuário animal a capacidade de pensar como humano"
+  ],
+  "first_appearance": "Arco Drum Island",
+  "destructive_power": 45,
+  "defense_rating": 50,
+  "speed_rating": 60,
+  "image_url": "https://i.imgur.com/yH1eNPe.jpeg",
+  "fighting_styles": [
+   "Combate Corpo a Corpo",
+   "Medicina de Combate"
+  ]
+ },
+ {
+  "id": "yomi-yomi",
+  "name": "Yomi Yomi no Mi",
+  "japanese_name": "ヨミヨミの実",
+  "type": "Paramecia",
+  "rarity": "Muito Rara",
+  "power": "Ressurreição",
+  "description": "Permite ao usuário retornar à vida uma vez após a morte. Após a ressurreição, concede poderes relacionados à alma, incluindo a capacidade de separar a alma do corpo e manifestar energia gélida da submundo.",
+  "current_user": "Brook",
+  "previous_users": [],
+  "price": 800000000,
+  "available": false,
+  "keywords": [
+   "ressurreição",
+   "alma",
+   "vida",
+   "morte",
+   "gelo",
+   "submundo"
+  ],
+  "locations": [
+   "West Blue",
+   "Florian Triangle"
+  ],
+  "lore": "Brook consumiu esta fruta quando ainda era parte dos Rumbar Pirates. Após sua morte e a de sua tripulação, sua alma retornou ao seu corpo já esquelético. Levou um ano vagando como alma até encontrar seu corpo.",
+  "curiosities": [
+   "Só funciona uma vez - após a ressurreição, não pode reviver novamente",
+   "Permite manipular a energia fria do submundo",
+   "Brook pode separar sua alma do corpo e explorar lugares",
+   "A música de Brook pode afetar almas"
+  ],
+  "first_appearance": "Arco Thriller Bark",
+  "destructive_power": 55,
+  "defense_rating": 70,
+  "speed_rating": 85,
+  "image_url": "https://i.imgur.com/HqIx9lo.jpeg",
+  "fighting_styles": [
+   "Espadachim",
+   "Músico",
+   "Velocidade"
+  ]
+ },
+ {
+  "id": "bara-bara",
+  "name": "Bara Bara no Mi",
+  "japanese_name": "バラバラの実",
+  "type": "Paramecia",
+  "rarity": "Rara",
+  "power": "Separação",
+  "description": "Permite ao usuário separar seu corpo em várias partes e controlá-las independentemente. Torna o usuário imune a ataques cortantes, pois as partes simplesmente se separam e se juntam novamente.",
+  "current_user": "Buggy",
+  "previous_users": [],
+  "price": 300000000,
+  "available": false,
+  "keywords": [
+   "separação",
+   "corte",
+   "partes",
+   "imunidade",
+   "voo"
+  ],
+  "locations": [
+   "East Blue",
+   "Grand Line"
+  ],
+  "lore": "Buggy consumiu esta fruta acidentalmente quando era aprendiz no navio de Gol D. Roger. Ele pretendia vendê-la, mas acabou comendo por engano. Esta fruta tornou-se fundamental para seu estilo de combate e truques circenses.",
+  "curiosities": [
+   "As partes do corpo podem voar livremente dentro de um raio limitado",
+   "Os pés devem permanecer no chão",
+   "Imunidade total a ataques cortantes",
+   "Buggy usa a fruta para criar espetáculos e ilusões"
+  ],
+  "first_appearance": "Arco Orange Town",
+  "destructive_power": 50,
+  "defense_rating": 75,
+  "speed_rating": 65,
+  "image_url": "https://i.imgur.com/oLSotbZ.jpeg",
+  "fighting_styles": [
+   "Combate à Distância",
+   "Truques",
+   "Lâminas"
+  ]
+ },
+ {
+  "id": "kage-kage",
+  "name": "Kage Kage no Mi",
+  "japanese_name": "カゲカゲの実",
+  "type": "Paramecia",
+  "rarity": "Muito Rara",
+  "power": "Sombras",
+  "description": "Permite ao usuário controlar sombras, podendo cortá-las de pessoas e colocá-las em cadáveres para criar zumbis obedientes. O usuário também pode manipular sua própria sombra para ataques e defesa.",
+  "current_user": "Gekko Moria",
+  "previous_users": [],
+  "price": 750000000,
+  "available": false,
+  "keywords": [
+   "sombra",
+   "zumbi",
+   "controle",
+   "escuridão",
+   "necromancia"
+  ],
+  "locations": [
+   "Thriller Bark",
+   "Grand Line"
+  ],
+  "lore": "Gekko Moria usou esta fruta para criar um exército de zumbis após perder sua tripulação. Ele roubava sombras de piratas poderosos e as implantava em cadáveres, criando soldados que mantinham as habilidades dos donos originais das sombras.",
+  "curiosities": [
+   "Pessoas sem sombra desaparecem sob a luz do sol",
+   "As sombras mantêm as habilidades do dono original",
+   "Moria pode trocar de lugar com sua sombra",
+   "Pode absorver múltiplas sombras para aumentar seu poder",
+   "Alho e sal podem purificar zumbis criados"
+  ],
+  "first_appearance": "Arco Thriller Bark",
+  "destructive_power": 80,
+  "defense_rating": 60,
+  "speed_rating": 55,
+  "image_url": "https://i.imgur.com/IcUE4rM.jpeg",
+  "fighting_styles": [
+   "Necromancia",
+   "Controle de Zumbis",
+   "Manipulação de Sombras"
+  ]
+ },
+ {
+  "id": "moku-moku",
+  "name": "Moku Moku no Mi",
+  "japanese_name": "モクモクの実",
+  "type": "Logia",
+  "rarity": "Rara",
+  "power": "Fumaça",
+  "description": "Permite ao usuário criar, controlar e se transformar em fumaça. O usuário pode se tornar intangível, prender inimigos com fumaça densa e voar usando a fumaça como propulsão.",
+  "current_user": "Smoker",
+  "previous_users": [],
+  "price": 450000000,
+  "available": false,
+  "keywords": [
+   "fumaça",
+   "smoke",
+   "intangível",
+   "logia",
+   "voo"
+  ],
+  "locations": [
+   "Loguetown",
+   "Grand Line",
+   "Punk Hazard"
+  ],
+  "lore": "Smoker, um Vice-Almirante da Marinha, usa esta fruta em conjunto com sua arma Nanashaku Jitte. Ele persegue Luffy desde Loguetown e é conhecido por sua justiça inflexível.",
+  "curiosities": [
+   "Smoker sempre carrega charutos, criando fumaça constantemente",
+   "Pode prender múltiplos inimigos simultaneamente",
+   "Vulnerável ao Haki do Armamento",
+   "Usa a fumaça para voar e se mover rapidamente"
+  ],
+  "first_appearance": "Arco Loguetown",
+  "destructive_power": 60,
+  "defense_rating": 85,
+  "speed_rating": 75,
+  "image_url": "https://i.imgur.com/UB9GzHy.jpeg",
+  "fighting_styles": [
+   "Combate Corpo a Corpo",
+   "Arma",
+   "Voo"
+  ]
+ },
+ {
+  "id": "bomu-bomu",
+  "name": "Bomu Bomu no Mi",
+  "japanese_name": "ボムボムの実",
+  "type": "Paramecia",
+  "rarity": "Rara",
+  "power": "Explosão",
+  "description": "Permite ao usuário transformar qualquer parte do seu corpo em uma bomba",
+  "current_user": "Gem (Mr.5)",
+  "previous_users": [],
+  "price": 600000000,
+  "available": false,
+  "keywords": [
+   "bomba",
+   "explosao",
+   "detonar",
+   "explodir",
+   "paramecia"
+  ],
+  "locations": [
+   "Whisky Peak",
+   "\tLittle Garden"
+  ],
+  "lore": "Gem, usou essa fruta para prestar serviços a Baroque Works",
+  "curiosities": [
+   "Essa fruta permite o usuario explodir qualquer parte do seu corpo, incluindo o corpo inteiro",
+   "Gem, usa muito meleca de nariz como bomba",
+   "É impossivel o usuario implodir por dentro"
+  ],
+  "first_appearance": "Arco de Whisky Peak",
+  "destructive_power": 85,
+  "defense_rating": 65,
+  "speed_rating": 20,
+  "image_url": "https://i.imgur.com/e7GMWqs.jpeg",
+  "fighting_styles": [
+   "Combate Corpo a Corpo",
+   "Arma",
+   "Combate a distancia"
+  ]
+ },
+ {
+  "id": "smile",
+  "name": "Smile",
+  "japanese_name": "笑顔",
+  "type": "Zoan",
+  "rarity": "Comum",
+  "power": "Animal",
+  "description": "Uma Akuma no mi artificial do tipo zoan que transforma o usuario em algum animal aleatório.",
+  "current_user": null,
+  "previous_users": [],
+  "price": 300000,
+  "available": false,
+  "keywords": [
+   "transformação",
+   "animal",
+   "artificial",
+   "zoan"
+  ],
+  "locations": [
+   "New World",
+   "Grand Line"
+  ],
+  "lore": "Smile foi uma Akuma no mi artificial criado pelo Dr.Vagapunk",
+  "curiosities": [
+   "Dr.Vagapunk abandonou a ideia das smiles, mas Doflamingo continuou com a produção delas sigilosamente em dressrosa",
+   "Kaido é o maior comprador de Smiles",
+   "Não dá pra saber em qual animal a Smile te transforma até ser consumida"
+  ],
+  "first_appearance": "Arco Punk Hazard",
+  "destructive_power": 50,
+  "defense_rating": 50,
+  "speed_rating": 50,
+  "image_url": "https://i.imgur.com/TaOyqs5.jpeg",
+  "fighting_styles": [
+   "Combate Corpo a Corpo",
+   "Voo"
+  ]
+ },
+ {
+  "id": "doru-doru",
+  "name": "Doru Doru no Mi",
+  "japanese_name": "ドルドルの実",
+  "type": "Paramecia",
+  "rarity": "Rara",
+  "power": "Cera",
+  "description": "Uma Akuma no Mi que permite criar e manipular cera como desejar.",
+  "current_user": "Galdino (Mr.3)",
+  "previous_users": [],
+  "price": 420000000,
+  "available": false,
+  "keywords": [
+   "Cera",
+   "Paramecia"
+  ],
+  "locations": [
+   "Little Garden",
+   "Alabasta",
+   "Impel Down",
+   "Marineford"
+  ],
+  "lore": "Galdino, usou essa fruta para confrontar o bando do chapeu de palha em Little Garden",
+  "curiosities": [
+   "Essa Akuma no Mi possui uma alta defesa quando a cera está totalmente enrijecida",
+   "Se torna inutil perto de altas temperaturas",
+   "Permite criar ambientes inteiros feitos de cera (casas, jaulas, piramides etc...)"
+  ],
+  "first_appearance": "Little Garden",
+  "destructive_power": 35,
+  "defense_rating": 89,
+  "speed_rating": 15,
+  "image_url": "https://i.imgur.com/Eb7UpQX.jpeg",
+  "fighting_styles": [
+   "Alta defesa"
+  ]
+ },
+ {
+  "id": "supa-supa",
+  "name": "Supa Supa no Mi",
+  "japanese_name": "スパスパの実",
+  "type": "Paramecia",
+  "rarity": "Rara",
+  "power": "Laminas",
+  "description": "Essa Akuma no Mi permite criar laminas afiadas pelo corpo todo.",
+  "current_user": "Daz Bonez (Mr.1)",
+  "previous_users": [],
+  "price": 575000000,
+  "available": false,
+  "keywords": [
+   "lamina",
+   "laminas",
+   "afiado",
+   "Paramecia"
+  ],
+  "locations": [
+   "Alabasta",
+   "Impel Down",
+   "Marineford"
+  ],
+  "lore": "Daz, usou essa fruta para prestar serviços a organização Baroque Works",
+  "curiosities": [
+   "Permite criar laminas em qualquer lugar do corpo",
+   "É possivel criar brocas a partir das laminas",
+   "Uma Akuma no Mi muito poderosa em questão de defesa",
+   "Mesmo após a Baroque Works ser desfeita, Daz continuou seguindo Crocodile"
+  ],
+  "first_appearance": "Alabasta",
+  "destructive_power": 88,
+  "defense_rating": 91,
+  "speed_rating": 5,
+  "image_url": "https://i.imgur.com/ljCkx2p.jpeg",
+  "fighting_styles": [
+   "Alta defesa",
+   "Combate bruto"
+  ]
+ },
+ {
+  "id": "kilo-kilo",
+  "name": "Kilo Kilo no Mi",
+  "japanese_name": "キロキロの実",
+  "type": "Paramecia",
+  "rarity": "Comum",
+  "power": "Quilo",
+  "description": "Permite alterar livremente seu peso corporal.",
+  "current_user": "Mikita (Ms.Valentine)",
+  "previous_users": [],
+  "price": 290000000,
+  "available": false,
+  "keywords": [
+   "Quilo",
+   "Kilo",
+   "peso",
+   "Paramecia"
+  ],
+  "locations": [
+   "Whisky Peak",
+   "\tLittle Garden"
+  ],
+  "lore": "Mikita, usou essa fruta para prestar serviços a organização Baroque Works ao lado de Mr.5",
+  "curiosities": [
+   "Permite alterar seu peso a qualquer momento entre 1 e 10.000 KG",
+   "Alterando o peso não muda a forma de seu corpo",
+   "Ms.Valentine consegue voar alterando seu peso para 1 KG."
+  ],
+  "first_appearance": "Whisky Peak",
+  "destructive_power": 52,
+  "defense_rating": 5,
+  "speed_rating": 73,
+  "image_url": "https://i.imgur.com/693rUcW.jpeg",
+  "fighting_styles": [
+   "Melhor mobilidade"
+  ]
+ },
+ {
+  "id": "mane-mane",
+  "name": "Mane Mane no Mi",
+  "japanese_name": "マネマネの実",
+  "type": "Paramecia",
+  "rarity": "Muito Rara",
+  "power": "Disfarce",
+  "description": "Permite alterar totalmente o seu rosto.",
+  "current_user": null,
+  "previous_users": [
+   "Bentham (Mr.2)"
+  ],
+  "price": 1075000000,
+  "available": false,
+  "keywords": [
+   "rosto",
+   "face",
+   "disfarce",
+   "Paramecia"
+  ],
+  "locations": [
+   "Alabasta",
+   "Impel Down"
+  ],
+  "lore": "Bon Clay, usou o poder dessa fruta para fingir ser o rei de Alabasta e enganar o povo.",
+  "curiosities": [
+   "Permite alterar o rosto para o de qualquer pessoa que o usuario já tenha tocado com a mão direita",
+   "O usuario fica apenas com o rosto da pessoa, as habilidades fisicas não são passadas.Uma fruta ruim em questão de combate, mas muito versátil para enganar os outros",
+   "Bon Clay, usou seu poder para se passar por Magellan e ajudar Luffy",
+   "Disponivel no mercado negro por 1 bilhão e 75 milhões de Berries"
+  ],
+  "first_appearance": "Alabasta",
+  "destructive_power": 10,
+  "defense_rating": 0,
+  "speed_rating": 0,
+  "image_url": "https://i.imgur.com/RJEhuBK.jpeg",
+  "fighting_styles": []
+ },
+ {
+  "id": "toge-toge",
+  "name": "Toge Toge no Mi",
+  "japanese_name": "トゲトゲの実",
+  "type": "Paramecia",
+  "rarity": "Rara",
+  "power": "Espinhos",
+  "description": "Permite criar espinhos pelo corpo.",
+  "current_user": "Zala (Ms.Doublefinger)",
+  "previous_users": [],
+  "price": 405000000,
+  "available": false,
+  "keywords": [
+   "espinho",
+   "espinhos",
+   "afiado",
+   "Paramecia"
+  ],
+  "locations": [
+   "Alabasta"
+  ],
+  "lore": "Zala, usou essa fruta para prestar serviços a organização Baroque Works ao lado de Mr.1",
+  "curiosities": [
+   "Permite criar espinhos em qualquer parte do corpo, ou virar uma bola de espinhos gigantes",
+   "Os espinhos criados podem perfurar paredees",
+   "O usuario pode se \"dopar\" e aumentar sua força muscular",
+   "É possivel usar seu poder para aprimorar sua velocidade, fazendo brotar espinhos nas sola dos pés"
+  ],
+  "first_appearance": "Alabasta",
+  "destructive_power": 78,
+  "defense_rating": 74,
+  "speed_rating": 69,
+  "image_url": "https://i.imgur.com/wHt5XJb.jpeg",
+  "fighting_styles": [
+   "Melhor mobilidade",
+   "Alta defesa",
+   "Combate bruto"
+  ]
+ },
+ {
+  "id": "inu-inu-dachshund",
+  "name": "Inu Inu no Mi, Modelo: Dachshund",
+  "japanese_name": "イヌイヌの実、モデル：ダックスフント",
+  "type": "Zoan",
+  "rarity": "Comum",
+  "power": "Cachorro",
+  "description": "Permite o usuario se transformar em um cachorro.",
+  "current_user": "Lassoo (Canhão)",
+  "previous_users": [],
+  "price": 70000000,
+  "available": false,
+  "keywords": [
+   "cachorro",
+   "transformacao",
+   "transformação",
+   "Zoan"
+  ],
+  "locations": [
+   "Alabasta"
+  ],
+  "lore": "O canhão de Mr.4 consumiu essa Akuma no Mi, se tornando uma arma hibrida, como Funkfreed",
+  "curiosities": [
+   "O usuario pode se transformar em um cachorro quando desejar",
+   "O consumo fez com que o canhão de Mr.4 ficasse suscetivel a doenças",
+   "Uma das Akuma no Mis mais baratas"
+  ],
+  "first_appearance": "Alabasta",
+  "destructive_power": 32,
+  "defense_rating": 5,
+  "speed_rating": 45,
+  "image_url": "https://i.imgur.com/e18XLVA.jpeg",
+  "fighting_styles": [
+   "Melhor mobilidade"
+  ]
+ },
+ {
+  "id": "mogu-mogu",
+  "name": "Mogu Mogu no Mi",
+  "japanese_name": "モグモグの実",
+  "type": "Zoan",
+  "rarity": "Rara",
+  "power": "Topeira",
+  "description": "Permite o usuario se transformar em uma topeira.",
+  "current_user": "Drophy (Ms.Merry Christmas)",
+  "previous_users": [],
+  "price": 320000000,
+  "available": false,
+  "keywords": [
+   "topeira",
+   "transformacao",
+   "transformação",
+   "Zoan"
+  ],
+  "locations": [
+   "Alabasta"
+  ],
+  "lore": "Drophy, usou essa fruta para prestar serviços a organização Baroque Works ao lado de Mr.4",
+  "curiosities": [
+   "O usuario pode se transformar em uma topeira quando desejar",
+   "É possivel cavar facilmente tuneis em baixo da terra para locomoção",
+   "As garras de topeira podem causar grande estrago aos aponentes"
+  ],
+  "first_appearance": "Alabasta",
+  "destructive_power": 46,
+  "defense_rating": 25,
+  "speed_rating": 69,
+  "image_url": "https://i.imgur.com/kmBLy3H.jpeg",
+  "fighting_styles": [
+   "Melhor mobilidade"
+  ]
+ },
+ {
+  "id": "inu-inu-jackal",
+  "name": "Inu Inu no Mi, Modelo: Jackal",
+  "japanese_name": "イヌイヌの実、モデル：ジャッカル",
+  "type": "Zoan",
+  "rarity": "Rara",
+  "power": "Chacal",
+  "description": "Permite o usuario se transformar em um Chacal.",
+  "current_user": "Chaka",
+  "previous_users": [],
+  "price": 350000000,
+  "available": false,
+  "keywords": [
+   "cão",
+   "transformacao",
+   "transformação",
+   "Zoan",
+   "chacal"
+  ],
+  "locations": [
+   "Alabasta"
+  ],
+  "lore": "Chaka usa essa fruta para protejer o reino de Alabasta ao lado de Pell",
+  "curiosities": [
+   "O usuario pode se transformar em um chacal quando desejar",
+   "Uma fruta excelente para locomoção",
+   "Uma mordida de um usuario com essa fruta pode ser fatal"
+  ],
+  "first_appearance": "Alabasta",
+  "destructive_power": 55,
+  "defense_rating": 21,
+  "speed_rating": 75,
+  "image_url": "https://i.imgur.com/aM1foPR.jpeg",
+  "fighting_styles": [
+   "Melhor mobilidade",
+   "Velocidade",
+   "Combate bruto"
+  ]
+ },
+ {
+  "id": "baku-baku",
+  "name": "Baku Baku no Mi",
+  "japanese_name": "バクバクの実",
+  "type": "Paramecia",
+  "rarity": "Rara",
+  "power": "Comer",
+  "description": "Permite o usuario comer QUASE tudo.",
+  "current_user": "Wapol",
+  "previous_users": [],
+  "price": 615000000,
+  "available": false,
+  "keywords": [
+   "comer",
+   "comilança ",
+   "boca",
+   "paramecia",
+   "chacal"
+  ],
+  "locations": [
+   "Reino de Drum"
+  ],
+  "lore": "Wapol, usou o poder dessa fruta para prejudicar o Reino de Drum",
+  "curiosities": [
+   "O usuario pode comer tudo, exceto pedras do mar (Kairōseki) ",
+   "Itens consumidos podem ser fundidos ao corpo do usuário para criar uma arma ou ser combinados em conjunto para criar uma outra coisa.",
+   "O poder dessa fruta funciona semelhante à antiga frase: \"Você é o que você come\"",
+   "O ponto fraco dessa fruta é a incessante vontade de comer"
+  ],
+  "first_appearance": "Reino de Drum",
+  "destructive_power": 45,
+  "defense_rating": 70,
+  "speed_rating": 30,
+  "image_url": "https://i.imgur.com/vwI6yIn.jpeg",
+  "fighting_styles": [
+   "Alta defesa"
+  ]
+ },
+ {
+  "id": "tori-tori-falcon",
+  "name": "Tori Tori no Mi, Modelo: Falcão",
+  "japanese_name": "トリトリの実、モデル：ファルカン",
+  "type": "Zoan",
+  "rarity": "Muito Rara",
+  "power": "Falcão",
+  "description": "Permite que o usuario se tranforme em um Falcão.",
+  "current_user": "Pell",
+  "previous_users": [],
+  "price": 700000000,
+  "available": false,
+  "keywords": [
+   "falcão",
+   "voar ",
+   "velocidade",
+   "Zoan",
+   "garras"
+  ],
+  "locations": [
+   "Alabasta"
+  ],
+  "lore": "Pell, usa essa fruta para protejer o reino de Alabasta ao lado de Chaka",
+  "curiosities": [
+   "O usuario pode se transformar em um falcão humano",
+   "Uma das poucas frutas que permite que o usuario consiga voar ",
+   "Além de voar, essa fruta consede garras afiadas de um falcão ao usuario para combates mais diretos"
+  ],
+  "first_appearance": "Alabasta",
+  "destructive_power": 35,
+  "defense_rating": 85,
+  "speed_rating": 50,
+  "image_url": "https://i.imgur.com/jrAUoU6.jpeg",
+  "fighting_styles": [
+   "Melhor mobilidade",
+   "Velocidade"
+  ]
+ },
+ {
+  "id": "ushi-ushi-bison",
+  "name": "Ushi Ushi no Mi, Modelo: Bisão",
+  "japanese_name": "ウシウシの実、モデル: Bisão",
+  "type": "Zoan",
+  "rarity": "Comum",
+  "power": "Falcão",
+  "description": "Permite que o usuario se tranforme em um Bisão.",
+  "current_user": "Dalton",
+  "previous_users": [],
+  "price": 410000000,
+  "available": false,
+  "keywords": [
+   "bison",
+   "bisao ",
+   "carga",
+   "Zoan",
+   "pelos"
+  ],
+  "locations": [
+   "Reino de Drum"
+  ],
+  "lore": "Dalton, usou o poder dessa fruta para combater a opressão de Wapol",
+  "curiosities": [
+   "O usuario pode se transformar em um Bison",
+   "Uma fruta muito versátil para baixas tempraturas, por conta de seus pelos espessos",
+   "Muito versátil para carregar grandes quantidades de mercadorias e cargas pesadas."
+  ],
+  "first_appearance": "Reino de Drum",
+  "destructive_power": 52,
+  "defense_rating": 36,
+  "speed_rating": 40,
+  "image_url": "https://i.imgur.com/4nzn7iV.jpeg",
+  "fighting_styles": [
+   "Melhor mobilidade"
+  ]
+ },
+ {
+  "id": "riki-riki",
+  "name": "Riki Riki no Mi",
+  "japanese_name": "リキリキの実",
+  "type": "Paramecia",
+  "rarity": "Muito Rara",
+  "power": "Força",
+  "description": "Concete uma força sobre-humana ao usuario.",
+  "current_user": "Jesus Burgess",
+  "previous_users": [],
+  "price": 760000000,
+  "available": false,
+  "keywords": [
+   "força",
+   "forca ",
+   "destruicao",
+   "Paramecia",
+   "demolição"
+  ],
+  "locations": [
+   "Dressrosa"
+  ],
+  "lore": "Em algum momento após a guerra em Dressrosa, Burgess comeu essa fruta",
+  "curiosities": [
+   "Permite levantar uma montanha acima da cabeça e arremessá-la a uma grande distância",
+   "Até onde se sabe, comer essa fruta não altera o formato de seu corpo",
+   "Quando combinada com haki do armamento fica ainda mais poderosa"
+  ],
+  "first_appearance": "Desconhecido",
+  "destructive_power": 88,
+  "defense_rating": 82,
+  "speed_rating": 42,
+  "image_url": "https://i.imgur.com/XlkAkFK.jpeg",
+  "fighting_styles": [
+   "Combate bruto",
+   "Alta defesa"
+  ]
+ },
+ {
+  "id": "shiku-shiku",
+  "name": "Shiku Shiku no Mi",
+  "japanese_name": "シクシクの実",
+  "type": "Paramecia",
+  "rarity": "Mítica",
+  "power": "Doença",
+  "description": "Permite transmitir pragas e doença para outras pessoas.",
+  "current_user": "Doc Q",
+  "previous_users": [],
+  "price": 860000000,
+  "available": false,
+  "keywords": [
+   "doença",
+   "doenca ",
+   "praga",
+   "Paramecia",
+   "virus"
+  ],
+  "locations": [
+   "Jaya"
+  ],
+  "lore": "Uma fruta que não mata rápido… ela ensina o corpo a desistir.",
+  "curiosities": [
+   "Permite que o usuario espalhe qualquer tipo de praga e doença como desejar",
+   "Além de enfermidades letais, ele pode criar condições incomuns, como a \"Doença da Feminização\" que altera o gênero das pessoas",
+   "A alta casificacao dessa fruta se da pelo fato que ela pode destruir exércitos e nações inteirasAs doenças criadas podem ser contagiosas, espalhando-se rapidamente entre gruposFruta que funciona melhor em grandes batalhas do que em 1 vs 1Usuários com um Haki extremamente forte podem repelir os efeitos dessas doenças"
+  ],
+  "first_appearance": "Jaya",
+  "destructive_power": 81,
+  "defense_rating": 68,
+  "speed_rating": 33,
+  "image_url": "https://i.imgur.com/JOdSl7o.jpeg",
+  "fighting_styles": [
+   "Luta de longe",
+   "Controle Elemental"
+  ]
+ },
+ {
+  "id": "noro-noro",
+  "name": "Noro Noro no Mi",
+  "japanese_name": "ノロノロの実",
+  "type": "Paramecia",
+  "rarity": "Rara",
+  "power": "Lentidão ",
+  "description": "Permite emitir particulas fotonicas que desacerelam quem for atingido",
+  "current_user": "Foxy",
+  "previous_users": [],
+  "price": 190000000,
+  "available": false,
+  "keywords": [
+   "lentidao",
+   "lentidão",
+   "desaceleracao",
+   "Paramecia",
+   "lerdo",
+   "lerdeza"
+  ],
+  "locations": [
+   "Long Ring Long Land"
+  ],
+  "lore": "Foxy usava o poder dessa fruta para ganhar vantagem e vencer seus oponentes no Davy Back Fight",
+  "curiosities": [
+   "Qualquer coisa ou objetvo que ser atingido pelas particula desacerela por 30 segundos",
+   "Enquanto alguém estiver em câmera lenta, qualquer golpe que receber o afetará em câmera lenta, retornando à velocidade normal assim que voltar ao normal",
+   "Poder vulneravel a espelhos, pois eles podem refletir as particuilas"
+  ],
+  "first_appearance": "Long Ring Long Land",
+  "destructive_power": 24,
+  "defense_rating": 37,
+  "speed_rating": 20,
+  "image_url": "https://i.imgur.com/15RGPL2.png",
+  "fighting_styles": [
+   "Luta de longe"
+  ]
+ },
+ {
+  "id": "doa-doa",
+  "name": "Doa Doa no Mi",
+  "japanese_name": "ドアドアの実",
+  "type": "Paramecia",
+  "rarity": "Rara",
+  "power": "Porta",
+  "description": "Permite gerar portas em qualquer superficie",
+  "current_user": "Blueno",
+  "previous_users": [],
+  "price": 440000000,
+  "available": false,
+  "keywords": [
+   "porta",
+   "dimencao",
+   "abertura",
+   "Paramecia"
+  ],
+  "locations": [
+   "Water 7",
+   "Enies Lobby"
+  ],
+  "lore": "Blueno usou o poder dessa fruta para prestar serviços a CP9",
+  "curiosities": [
+   "É possível criar portas independente da espesurra e/ou resistência da superficie",
+   "É possível criar portas até mesmo no ar",
+   "Após atravessar uma porta é possível acessar uma outra dimensão própria da fruta",
+   "É possível percorrer caminhos longos em instantes atraves dessa outra dimensão",
+   "Quando se está nessa outra dimensão o usuario fica totalmente indetectavel, tornando-a muito eficaz para espionagem"
+  ],
+  "first_appearance": "Water 7",
+  "destructive_power": 29,
+  "defense_rating": 65,
+  "speed_rating": 71,
+  "image_url": "https://i.imgur.com/14fxcpF.jpeg",
+  "fighting_styles": [
+   "Melhor mobilidade",
+   "Alta defesa",
+   "Combate bruto"
+  ]
+ },
+ {
+  "id": "neko-neko-leopard",
+  "name": "Neko Neko no Mi, Modelo: Leopardo",
+  "japanese_name": "ネコネコの実、モデロ：レオパルド",
+  "type": "Zoan",
+  "rarity": "Muito Rara",
+  "power": "Leopardo",
+  "description": "Permite que o usuario se tranforme em um Leopardo",
+  "current_user": "Rob Lucci",
+  "previous_users": [],
+  "price": 560000000,
+  "available": false,
+  "keywords": [
+   "leopardo",
+   "predador",
+   "carnivoro",
+   "Zoan"
+  ],
+  "locations": [
+   "Water 7",
+   "Enies Lobby"
+  ],
+  "lore": "Lucci, usou o poder dessa fruta para prestar serviços a CP9 / CP0",
+  "curiosities": [
+   "Diferente de muitos usuários de Zoan que perdem a consciência para o instinto animal ao despertar, Lucci manteve sua personalidade e intelecto intactos",
+   "Uma Zoan do tipo carnívora que são naturalmente mais agressivas e predispostas ao combate físico do que as Zoans comuns ou herbívoras",
+   "Lucci combinou o poder da fruta com suas habilidades de luta",
+   "Em sua forma hibrida o usuario fica maior, mais forte e com maior poder de recuperação",
+   "Uma das Zoans mais velozes"
+  ],
+  "first_appearance": "Water 7",
+  "destructive_power": 78,
+  "defense_rating": 51,
+  "speed_rating": 81,
+  "image_url": "https://i.imgur.com/nznffKA.png",
+  "fighting_styles": [
+   "Melhor mobilidade",
+   "Alta defesa",
+   "Combate bruto",
+   "Velocidade"
+  ]
+ },
+ {
+  "id": "inu-inu-lobo",
+  "name": "Inu Inu no Mi, Modelo: Lobo",
+  "japanese_name": "イヌイヌの実, Modelo: lobo",
+  "type": "Zoan",
+  "rarity": "Muito Rara",
+  "power": "Lobo",
+  "description": "Permite que o usuario se tranforme em um Lobo",
+  "current_user": "Jabra",
+  "previous_users": [],
+  "price": 515000000,
+  "available": false,
+  "keywords": [
+   "lobo",
+   "predador",
+   "carnivoro",
+   "Zoan"
+  ],
+  "locations": [
+   "Enies Lobby"
+  ],
+  "lore": "Lucci, usou o poder dessa fruta para prestar serviços a CP9",
+  "curiosities": [
+   "Uma fruta que permite que o usuario se tranforme em um Lobo por completo, ou uma forma híbrida que se assemelha a um lobisomem",
+   "Uma Zoan do tipo carnívora que são naturalmente mais agressivas e predispostas ao combate físico do que as Zoans comuns ou herbívoras",
+   "Uma Zoan muito parecida com a Neko Neko no Mi, Modelo: Leopardo, execeto na sua velocidade que é menor"
+  ],
+  "first_appearance": "Enies Lobby",
+  "destructive_power": 75,
+  "defense_rating": 50,
+  "speed_rating": 76,
+  "image_url": "https://i.imgur.com/4pZth1F.jpeg",
+  "fighting_styles": [
+   "Melhor mobilidade",
+   "Alta defesa",
+   "Combate bruto",
+   "Velocidade"
+  ]
+ },
+ {
+  "id": "awa-awa",
+  "name": "Awa Awa no Mi",
+  "japanese_name": "アワアワの実",
+  "type": "Paramecia",
+  "rarity": "Rara",
+  "power": "Bolhas de Sabão",
+  "description": "Permite o usuario criar e controlar bolhas de sabão",
+  "current_user": "Kalifa",
+  "previous_users": [],
+  "price": 465000000,
+  "available": false,
+  "keywords": [
+   "bolhas",
+   "sabão",
+   "lavar",
+   "Paramecia",
+   "escorregadio"
+  ],
+  "locations": [
+   "Enies Lobby"
+  ],
+  "lore": "Kalifa, ganhou essa fruta de presente de Spandam em Enies Lobby",
+  "curiosities": [
+   "Além de limpar sujeira, as bolhas podem \"limpar\" o poder e a energia do oponente, deixando-o fraco e drenado",
+   "Quando a pessoa é totalmente \"limpa\" pelas bolhas, ela mal consegue se manter de pé e mal consegue segurar objetos, por conta de seus membros estarem muito escorregadios",
+   "O usuario pode criar uma camada protetora com as bolhas de sabão",
+   "Fruta fraca contra água"
+  ],
+  "first_appearance": "Enies Lobby",
+  "destructive_power": 47,
+  "defense_rating": 72,
+  "speed_rating": 55,
+  "image_url": "https://i.imgur.com/m870HZx.jpeg",
+  "fighting_styles": [
+   "Combate bruto"
+  ]
+ },
+ {
+  "id": "ushi-ushi-girafa",
+  "name": "Ushi Ushi no Mi, Modelo: Girafa",
+  "japanese_name": "ウシウシの実、モデル：ギラファ",
+  "type": "Zoan",
+  "rarity": "Rara",
+  "power": "Girafa",
+  "description": "Permite que o usuario se tranforme em uma Girafa",
+  "current_user": "Kaku",
+  "previous_users": [],
+  "price": 435000000,
+  "available": false,
+  "keywords": [
+   "girafa",
+   "pescoço",
+   "pescoco",
+   "Zoan",
+   "herbivoro"
+  ],
+  "locations": [
+   "Enies Lobby"
+  ],
+  "lore": "Kaku, ganhou essa fruta de presente de Spandam em Enies Lobby",
+  "curiosities": [
+   "Uma fruta que permite o usuario se transformar em uma girafa por completo, ou uma forma híbrida",
+   "Uma Zoan do tipo herbivora, sendo menos agressiva que as do tipo carnívoras",
+   "O usuario pode usar seu grande pescoço como um estilingue para ataque",
+   "Kaku, demonstrou que pode deixar seu corpo de girafa em uma forma cubica e combinar com a técnica Tekkai para aprimorar sua defesa"
+  ],
+  "first_appearance": "Enies Lobby",
+  "destructive_power": 60,
+  "defense_rating": 63,
+  "speed_rating": 45,
+  "image_url": "https://i.imgur.com/xjvro1Q.jpeg",
+  "fighting_styles": [
+   "Combate bruto",
+   "Alta defesa"
+  ]
+ },
+ {
+  "id": "sube-sube",
+  "name": "Sube Sube no Mi",
+  "japanese_name": "すべすべの実",
+  "type": "Paramecia",
+  "rarity": "Comum",
+  "power": "Escorregar",
+  "description": "Garante a capacidade de escorregar tudo para a pele",
+  "current_user": "Alvida",
+  "previous_users": [],
+  "price": 275000000,
+  "available": false,
+  "keywords": [
+   "escorregar",
+   "escorregadio",
+   "Paramecia"
+  ],
+  "locations": [
+   "Loguetown",
+   "Jaya",
+   "Zou"
+  ],
+  "lore": "Alivida, comeu essa fruta depois de ser derrotada por Luffy em Romance Dawn",
+  "curiosities": [
+   "Uma fruta que garante a capacidade de escorregar tudo para a pele, como ataques, balanços de espada deixando a pele e o corpo ilesos",
+   "Após Alvida comer essa fruta, o formato físico de seu corpo mudou, deixando-a mais magra e perdendo a obesidade",
+   "O usuario pode usar seus pés como patins quando está descalço e em alta velocidade"
+  ],
+  "first_appearance": "Loguetown",
+  "destructive_power": 18,
+  "defense_rating": 50,
+  "speed_rating": 72,
+  "image_url": "https://i.imgur.com/Xa2obNa.png",
+  "fighting_styles": [
+   "Melhor mobilidade",
+   "Velocidade"
+  ]
+ },
+ {
+  "id": "sabi-sabi",
+  "name": "Sabi Sabi no Mi",
+  "japanese_name": "サビサビの実",
+  "type": "Paramecia",
+  "rarity": "Rara",
+  "power": "Enferrujar",
+  "description": "Permite oxidar metais",
+  "current_user": "Shu",
+  "previous_users": [],
+  "price": 370000000,
+  "available": false,
+  "keywords": [
+   "enferrujar",
+   "oxidar",
+   "Paramecia",
+   "oxidação"
+  ],
+  "locations": [
+   "Enies Lobby"
+  ],
+  "lore": "Shu, com o poder dessa fruta ajudou a combater os chapéus de palha durante o Buster Call em Enies Lobby",
+  "curiosities": [
+   "Fruta que permite enferrujar até mesmo carne humana com o toque",
+   "Uma fruta muito versátil para combates com inimigos que usam arma corpo a corpo",
+   "Shu, conseguiu enferrujar e quebrar uma das espadas de Zoro"
+  ],
+  "first_appearance": "Enies Lobby",
+  "destructive_power": 61,
+  "defense_rating": 59,
+  "speed_rating": 17,
+  "image_url": "https://i.imgur.com/lATup8I.jpeg",
+  "fighting_styles": [
+   "Alta defesa",
+   "Combate bruto"
+  ]
+ },
+ {
+  "id": "ber-beri",
+  "name": "Beri Beri no Mi",
+  "japanese_name": "ベリベリの実",
+  "type": "Paramecia",
+  "rarity": "Rara",
+  "power": "Orbes / Esferas",
+  "description": "Permite separar o corpo em várias partes esféricas",
+  "current_user": "Nenhum",
+  "previous_users": [
+   "Very Good"
+  ],
+  "price": 450000000,
+  "available": true,
+  "keywords": [
+   "separar",
+   "separação",
+   "Paramecia",
+   "separacao",
+   "orbes",
+   "esferas"
+  ],
+  "locations": [
+   "Enies Lobby"
+  ],
+  "lore": "Very Good, com o poder dessa fruta ajudou a combater os chapéus de palha durante o Buster Call em Enies Lobby",
+  "curiosities": [
+   "Fruta muita parecida com a Bara Bara no Mi",
+   "Quando as orbes são separadas do corpo, ficam flutuando em volta da \"orbe principal\" (cabeça)",
+   "Por mais que as orbes flutuem, cada uma delas possui um peso considerável, e o usuario pode fazê-las cair quando desejar",
+   "Uma fruta imune a ataques físicos contundentes, como socos, mas não se sabe se é imune a tiros e/ou cortesDisponível no mercado negro por 450 milhões de Berries"
+  ],
+  "first_appearance": "Enies Lobby",
+  "destructive_power": 50,
+  "defense_rating": 50,
+  "speed_rating": 60,
+  "image_url": "https://i.imgur.com/hJAqDsR.jpeg",
+  "fighting_styles": [
+   "Combate bruto"
+  ]
+ },
+ {
+  "id": "suke-suke",
+  "name": "Suke Suke no Mi",
+  "japanese_name": "スケスケの実",
+  "type": "Paramecia",
+  "rarity": "Muito Rara",
+  "power": "Invisibilidade",
+  "description": "Permite o usuario se tornar invisível",
+  "current_user": "Shiryu",
+  "previous_users": [
+   "Absalom"
+  ],
+  "price": 420000000,
+  "available": false,
+  "keywords": [
+   "invisivel",
+   "invisibilidade",
+   "Paramecia",
+   "furtividade"
+  ],
+  "locations": [
+   "Thriller Bark"
+  ],
+  "lore": "Absalom, o antigo dono, usava essa fruta em Thriller Bark. Mais tarde ela foi roubada por Shiryu",
+  "curiosities": [
+   "Essa fruta dá a habilidade do usuario se tornar invisível, assim como qualquer coisa que toca",
+   "Uma das melhores frutas para espionagem / investigações",
+   "Uma fruta com alta defesa em questão de evasão e não resistência"
+  ],
+  "first_appearance": "Thriller Bark",
+  "destructive_power": 35,
+  "defense_rating": 70,
+  "speed_rating": 30,
+  "image_url": "https://i.imgur.com/kzOatol.jpeg",
+  "fighting_styles": [
+   "Combate bruto",
+   "Alta defesa"
+  ]
+ },
+ {
+  "id": "horo-horo",
+  "name": "Horo Horo no Mi",
+  "japanese_name": "ホロホロの実",
+  "type": "Paramecia",
+  "rarity": "Muito Rara",
+  "power": "Fantasma",
+  "description": "Permite que o usuario ganhe características de um fantasma",
+  "current_user": "Perona",
+  "previous_users": [],
+  "price": 545000000,
+  "available": false,
+  "keywords": [
+   "fantasma",
+   "atravessar paredes",
+   "Paramecia",
+   "intangibilidade"
+  ],
+  "locations": [
+   "Thriller Bark",
+   "Ilha Kuralgana",
+   "Arquipélago de Sabaody"
+  ],
+  "lore": "Perona, usou essa fruta para servir a Gecko Moria em Thriller Bark",
+  "curiosities": [
+   "Com essa fruta o usuario é capaz de atravessar paredes, invocar fantasmas e voar",
+   "Os fantasmas criados podem explodir com um estalar de dedos do ussuario",
+   "O usuario pode ouvir tudo que seus fantasmas ouvemÉ possível criar uma projeção astral de si mesma, o que não pode ser prejudicado por qualquer meio. Ela pode passar através de objetos sólidos nesta forma, embora ela não possa danificá-los, e ela pode mudar de tamanho. No entanto, enquanto ela está fazendo isso, seu verdadeiro corpo permanece inconsciente e vulnerável. "
+  ],
+  "first_appearance": "Thriller Bark",
+  "destructive_power": 52,
+  "defense_rating": 58,
+  "speed_rating": 52,
+  "image_url": "https://i.imgur.com/avRn4a7.jpeg",
+  "fighting_styles": [
+   "Luta de longe",
+   "Melhor mobilidade"
+  ]
+ },
+ {
+  "id": "jiki-jiki",
+  "name": "Jiki Jiki no Mi",
+  "japanese_name": "ジキジキの実",
+  "type": "Paramecia",
+  "rarity": "Muito Rara",
+  "power": "Magnetismo",
+  "description": "Permite o usuario controlar livremente qualquer tipo de metal",
+  "current_user": "Eustass Kid",
+  "previous_users": [],
+  "price": 720000000,
+  "available": false,
+  "keywords": [
+   "magnetismo",
+   "metal",
+   "Paramecia",
+   "campos magneticos",
+   "metalico"
+  ],
+  "locations": [
+   "Arquipélago de Sabaody",
+   "Wano"
+  ],
+  "lore": "Kid, usou essa fruta para conseguir chegar ao Novo Mundo",
+  "curiosities": [
+   "A fruta se manifesta em 2 habilidades diferentes, uma sendo a repulsão do metal e outra a atração",
+   "Kid, pode usar seu poder para criar dois braços de metais gigantes",
+   "Kid, pode criar um escudo usando metal que é capaz de refletir raios laser",
+   "Fruta inutil em ambientes sem a presença de metal"
+  ],
+  "first_appearance": "Arquipélago de Sabaody",
+  "destructive_power": 79,
+  "defense_rating": 81,
+  "speed_rating": 45,
+  "image_url": "https://i.imgur.com/Az9Pf5I.jpeg",
+  "fighting_styles": [
+   "Combate bruto",
+   "Alta defesa",
+   "Controle elemental"
+  ]
+ },
+ {
+  "id": "ryu-ryu-alossauro",
+  "name": "Ryu Ryu no Mi, Modelo: Alossauro",
+  "japanese_name": "リュウリュウの実 モデル：アロサウロ",
+  "type": "Zoan",
+  "rarity": "Mítica",
+  "power": "Dinossauro",
+  "description": "Permite que o usuario se transforme em um Dinossauro",
+  "current_user": "X Drake",
+  "previous_users": [],
+  "price": 740000000,
+  "available": false,
+  "keywords": [
+   "dinossauro",
+   "ancestral",
+   "Zoan",
+   "pre historico",
+   "rex"
+  ],
+  "locations": [
+   "Arquipélago de Sabaody",
+   "Wano"
+  ],
+  "lore": "X Drake, usou essa fruta para conseguir chegar ao Novo Mundo",
+  "curiosities": [
+   "Uma fruta que permite que o usuario se torne um Dinossauro híbrido ou um Dinossauro por completo",
+   "Na forma de Dinossauro o usuario ganha garras e dentes afiados",
+   "Uma mordida na forma de Dinossauro pode arrancar facilmente a cabeça de um Pacifista",
+   "Uma ótima forma de se lutar totalmente transformado, é usando sua cauda como um chicote"
+  ],
+  "first_appearance": "Arquipélago de Sabaody",
+  "destructive_power": 78,
+  "defense_rating": 63,
+  "speed_rating": 45,
+  "image_url": "https://i.imgur.com/W3VBJr5.jpeg",
+  "fighting_styles": [
+   "Combate bruto",
+   "Melhor mobilidade"
+  ]
+ },
+ {
+  "id": "toshi-toshi",
+  "name": "Toshi Toshi no Mi",
+  "japanese_name": "トシトシの実",
+  "type": "Paramecia",
+  "rarity": "Muito Rara",
+  "power": "Manipulação da Idade",
+  "description": "Permite o usuario envelhecer ou rejuvenescer a si mesmo e/ou outras pessoas",
+  "current_user": "Jewelry Bonney",
+  "previous_users": [],
+  "price": 690000000,
+  "available": false,
+  "keywords": [
+   "envelhecer",
+   "rejuvenescer",
+   "Paramecia",
+   "controle temporal",
+   "corpo"
+  ],
+  "locations": [
+   "Arquipélago de Sabaody",
+   "Egg Head"
+  ],
+  "lore": "Bonney, usou essa fruta para conseguir chegar ao Novo Mundo",
+  "curiosities": [
+   "Mesmo envelhecendo alguém drasticamente, a Toshi Toshi no Mi não concede automaticamente conhecimento, técnicas ou maturidade mental, apenas altera o estado físico do corpo",
+   "Além das batalhas, essa fruta é considerada uma das mais valiosas para infiltração, espionagem e manipulação social, já que permite alterar a aparência etária de pessoas e do próprio usuário",
+   "Diferente de frutas focadas em explosões ou força bruta, a Toshi Toshi no Mi é considerada uma das akuma no mi mais letais em mãos inteligentes, pois pode incapacitar um inimigo sem causar destruição visível"
+  ],
+  "first_appearance": "Arquipélago de Sabaody",
+  "destructive_power": 61,
+  "defense_rating": 70,
+  "speed_rating": 50,
+  "image_url": "https://i.imgur.com/JpfJvPy.jpeg",
+  "fighting_styles": [
+   "Combate bruto"
+  ]
+ },
+ {
+  "id": "shiro-shiro",
+  "name": "Shiro Shiro no Mi",
+  "japanese_name": "シロシロの実",
+  "type": "Paramecia",
+  "rarity": "Rara",
+  "power": "Castelo",
+  "description": "Permite que o corpo do usuario se torne um castelo",
+  "current_user": "Capone Gang Bege",
+  "previous_users": [],
+  "price": 410000000,
+  "available": false,
+  "keywords": [
+   "castelo",
+   "fortaleza",
+   "Paramecia"
+  ],
+  "locations": [
+   "Arquipélago de Sabaody",
+   "Zou",
+   "Whole Cake"
+  ],
+  "lore": "Capone, usou essa fruta para conseguir chegar ao Novo Mundo",
+  "curiosities": [
+   "Essa fruta permite que a parte interna do usuario se torne uma fortaleza / castelo",
+   "O usuario pode abrigar dentro de si, soldados, canhões, cavalos etc",
+   "Uma fruta inutil sem a ajuda de terceiros"
+  ],
+  "first_appearance": "Arquipélago de Sabaody",
+  "destructive_power": 38,
+  "defense_rating": 75,
+  "speed_rating": 22,
+  "image_url": "https://i.imgur.com/EHBO05i.jpeg",
+  "fighting_styles": [
+   "Luta de longe"
+  ]
+ },
+ {
+  "id": "oto-oto",
+  "name": "Oto Oto no Mi",
+  "japanese_name": "オトオトの実",
+  "type": "Paramecia",
+  "rarity": "Muito Rara",
+  "power": "Música",
+  "description": "Permite o usuario transformar partes de seu corpo em instrumentos musicais",
+  "current_user": "Scratchmen Apoo",
+  "previous_users": [],
+  "price": 560000000,
+  "available": false,
+  "keywords": [
+   "musica",
+   "música",
+   "Paramecia",
+   "instrumentos",
+   "sonoro",
+   "sonoros"
+  ],
+  "locations": [
+   "Arquipélago de Sabaody",
+   "Wano"
+  ],
+  "lore": "Apoo, usou essa fruta para conseguir chegar ao Novo Mundo",
+  "curiosities": [
+   "Essa fruta permite que transformar várias partes do corpo em instrumentos (por exemplo, sua mandíbula em um címbalo, seu peito em um tambor, seus dentes em teclas de piano, ou seus braços em um saxofone)",
+   "Ao tocar notas específicas, o usuario pode liberar ondas sonoras que podem causar efeitos hipnóticos, ou danos físicos de dentro pra fora",
+   "Uma fruta versátil para emboscadas e / ou ataques surpresas",
+   "A fruta se torna inútil se o adversário cobre os ouvidos, pois não conseguirá ouvir as melodias tocadas"
+  ],
+  "first_appearance": "Arquipélago de Sabaody",
+  "destructive_power": 68,
+  "defense_rating": 43,
+  "speed_rating": 27,
+  "image_url": "https://i.imgur.com/yrznp9v.jpeg",
+  "fighting_styles": [
+   "Luta de longe"
+  ]
+ },
+ {
+  "id": "wara-wara",
+  "name": "Wara Wara no Mi",
+  "japanese_name": "ワラワラの実",
+  "type": "Paramecia",
+  "rarity": "Muito Rara",
+  "power": "Palha",
+  "description": "Permite o usuario criar e manipular palha",
+  "current_user": "Nenhum",
+  "previous_users": [
+   "Basil Hawkins"
+  ],
+  "price": 610000000,
+  "available": true,
+  "keywords": [
+   "palha",
+   "espantoso",
+   "Paramecia",
+   "espantosos",
+   "bonecos",
+   "vodu"
+  ],
+  "locations": [
+   "Arquipélago de Sabaody",
+   "Wano"
+  ],
+  "lore": "Hawkins, usou essa fruta para conseguir chegar ao Novo Mundo",
+  "curiosities": [
+   "Essa fruta permite o usuario se cobrir de palha e fazer personagens de palha espantosos",
+   "Ao criar um boneco de palha vodu, o usuario é capaz de redirecionar quaisquer danos físicos infligidos a outra pessoa, deixando-o ileso, mas forçando sua vítima a receber o dano que ele teria tomado",
+   "Essa fruta é capaz de amaldiçoar inimigos",
+   "Uma fruta muito boa em questão defensiva, pelos bonecos \"absorverem o dano\"",
+   "Hawkins, foi capaz de resisitir a diversos ataques consecutivos de Kizaru com essa fruta"
+  ],
+  "first_appearance": "Arquipélago de Sabaody",
+  "destructive_power": 62,
+  "defense_rating": 82,
+  "speed_rating": 31,
+  "image_url": "https://i.imgur.com/ZivvvpP.jpeg",
+  "fighting_styles": [
+   "Alta defesa"
+  ]
+ },
+ {
+  "id": "mero-mero",
+  "name": "Mero Mero no Mi",
+  "japanese_name": "メロメロの実",
+  "type": "Paramecia",
+  "rarity": "Mítica",
+  "power": "Amor",
+  "description": "Permite transformar as pessoas em estátuas de pedra, desde que elas a desejem",
+  "current_user": "Boa Hancock",
+  "previous_users": [],
+  "price": 900000000,
+  "available": false,
+  "keywords": [
+   "petrificação",
+   "pedra",
+   "Paramecia",
+   "amor",
+   "desejo",
+   "coração"
+  ],
+  "locations": [
+   "Amazon Lily",
+   "Impel Down",
+   "Mary Geoise",
+   "Marineford"
+  ],
+  "lore": "Hancock, foi forçada a comer essa fruta quando foi feita de escrava em Mary Geoise",
+  "curiosities": [
+   "Apesar da fama, a Mero Mero no Mi não depende exclusivamente da aparência física do usuário. O poder funciona sempre que o alvo sente desejo, atração, admiração ou fascínio seja pela beleza, carisma, intimidação ou presença",
+   "A transformação em pedra não leva em conta resistência física ou durabilidade, tornando a fruta extremamente perigosa até contra inimigos muito mais fortes",
+   "Mesmo sem causar destruição em larga escala, a Mero Mero no Mi é considerada uma das frutas mais eficientes para finalizar batalhas rapidamente, sendo temida até por usuários de alto nível"
+  ],
+  "first_appearance": "Amazon Lily",
+  "destructive_power": 81,
+  "defense_rating": 72,
+  "speed_rating": 40,
+  "image_url": "https://i.imgur.com/jCsmxwK.jpeg",
+  "fighting_styles": [
+   "Alta defesa",
+   "Combate bruto"
+  ]
+ },
+ {
+  "id": "hebi-hebi-anaconda",
+  "name": "Hebi Hebi no Mi, Modelo: Anaconda",
+  "japanese_name": "ヘビヘビの実 モデル：アナコンダ",
+  "type": "Zoan",
+  "rarity": "Rara",
+  "power": "Anaconda",
+  "description": "Permite o ususario se transformar em uma anaconda",
+  "current_user": "Boa Sandersonia",
+  "previous_users": [],
+  "price": 500000000,
+  "available": false,
+  "keywords": [
+   "Anaconda",
+   "cobra",
+   "Zoan",
+   "serpente",
+   "rastejar",
+   "verde"
+  ],
+  "locations": [
+   "Amazon Lily",
+   "Mary Geoise"
+  ],
+  "lore": "Sandersonia, foi forçada a comer essa fruta quando foi feita de escrava em Mary Geoise",
+  "curiosities": [
+   "Uma Akuma no Mi que permite que o usuario se transforme em uma anaconda gigante",
+   "Uma fruta muito parecida com a Hebi Hebi no Mi, Modelo: King Cobra",
+   "Apesar de se transformar em uma anaconda, não se sabe se é possível injetar veneno usando suas presas"
+  ],
+  "first_appearance": "Amazon Lily",
+  "destructive_power": 66,
+  "defense_rating": 73,
+  "speed_rating": 55,
+  "image_url": "https://i.imgur.com/i8bQlsA.jpeg",
+  "fighting_styles": [
+   "Alta defesa",
+   "Combate bruto",
+   "Melhor mobilidade"
+  ]
+ },
+ {
+  "id": "hebi-hebi-cobra",
+  "name": "Hebi Hebi no Mi, Modelo: King Cobra",
+  "japanese_name": "ヘビヘビの実 モデル：キングコブラ",
+  "type": "Zoan",
+  "rarity": "Rara",
+  "power": "Cobra",
+  "description": "Permite o ususario se transformar em uma cobra-rei",
+  "current_user": "Boa Marigold",
+  "previous_users": [],
+  "price": 515000000,
+  "available": false,
+  "keywords": [
+   "Anaconda",
+   "cobra",
+   "Zoan",
+   "serpente",
+   "rastejar",
+   "amarelo"
+  ],
+  "locations": [
+   "Amazon Lily",
+   "Mary Geoise"
+  ],
+  "lore": "Marigold, foi forçada a comer essa fruta quando foi feita de escrava em Mary Geoise",
+  "curiosities": [
+   "Fruta focada em letalidade, usando veneno extremamente perigoso em vez de força bruta",
+   "Tem preço maior que a Anaconda por encerrar combates mais rápido e com mais eficiência",
+   "Possui um estilo de luta agressivo e rápido, ideal para confrontos diretos"
+  ],
+  "first_appearance": "Amazon Lily",
+  "destructive_power": 70,
+  "defense_rating": 68,
+  "speed_rating": 62,
+  "image_url": "https://i.imgur.com/O9uy5kA.jpeg",
+  "fighting_styles": [
+   "Alta defesa",
+   "Combate bruto",
+   "Melhor mobilidade"
+  ]
+ },
+ {
+  "id": "fuwa-fuwa",
+  "name": "Fuwa Fuwa no Mi",
+  "japanese_name": "ふわふわの実",
+  "type": "Paramecia",
+  "rarity": "Mítica",
+  "power": "Levitação",
+  "description": "Permite controlar e levitar objetos",
+  "current_user": "Shiki, o Leão Dourado",
+  "previous_users": [],
+  "price": 870000000,
+  "available": false,
+  "keywords": [
+   "levitar",
+   "levitação",
+   "Paramecia",
+   "gravidade",
+   "flutuar",
+   "flutuação"
+  ],
+  "locations": [
+   "Impel Down"
+  ],
+  "lore": "Antes da fuga de Luffy a Impel Down, Shiiki tinha sido a única pessoa a conseguir escapar, cortando suas próprias pernas e usando o poder de sua fruta",
+  "curiosities": [
+   "A Fuwa Fuwa no Mi não cria peso ou pressão ela apenas remove a gravidade dos objetos tocados",
+   "Foi uma das poucas Akuma no Mi capazes de manter grandes massas de terra flutuando por longos períodos",
+   "Seu verdadeiro poder está no domínio do campo de batalha, não na destruição direta",
+   "Nas mãos de alguém inteligente, pode ser mais perigosa que frutas focadas apenas em força bruta"
+  ],
+  "first_appearance": "Impel Down",
+  "destructive_power": 82,
+  "defense_rating": 78,
+  "speed_rating": 73,
+  "image_url": "https://i.imgur.com/zKHHicP.jpeg",
+  "fighting_styles": [
+   "Melhor mobilidade",
+   "Alta defesa",
+   "Velocidade"
+  ]
+ },
+ {
+  "id": "gabu-gabu",
+  "name": "Gabu Gabu no Mi",
+  "japanese_name": "ガブガブの実",
+  "type": "Paramecia",
+  "rarity": "Rara",
+  "power": "Álcool",
+  "description": "Permite o usuario produzir álcool",
+  "current_user": "Vasco Shot",
+  "previous_users": [],
+  "price": 580000000,
+  "available": false,
+  "keywords": [
+   "álcool",
+   "combustão",
+   "Paramecia",
+   "combustao",
+   "embriagar",
+   "alcoólico"
+  ],
+  "locations": [
+   "Impel Down",
+   "Marineford"
+  ],
+  "lore": "Vasco Shot, comeu essa fruta antes de ser levado para Impel Down. Tempos depois, ele foi libertado por Teach",
+  "curiosities": [
+   "A Gabu Gabu no Mi não depende de força física, seu maior risco vem de explosões alcoólicas e incêndios em larga escala",
+   "O álcool gerado pode embriagar inimigos, dificultando coordenação e tornando confrontos em grupo extremamente favoráveis ao usuário",
+   "O próprio corpo do usuário pode se tornar altamente inflamável, transformando o campo de batalha em uma zona instável e mortal"
+  ],
+  "first_appearance": "Marineford",
+  "destructive_power": 70,
+  "defense_rating": 52,
+  "speed_rating": 43,
+  "image_url": "https://i.imgur.com/IywbO4E.jpeg",
+  "fighting_styles": [
+   "Combate bruto",
+   "Luta de longe"
+  ]
+ },
+ {
+  "id": "deka-deka",
+  "name": "Deka Deka no Mi",
+  "japanese_name": "デカデカの実",
+  "type": "Paramecia",
+  "rarity": "Muito Rara",
+  "power": "Crescimento Colossal",
+  "description": "Permite o usuario aumentar seu tamanho corporal de forma extrema",
+  "current_user": "Sanjuan Wolf",
+  "previous_users": [],
+  "price": 1020000000,
+  "available": false,
+  "keywords": [
+   "colossal",
+   "gigantismo",
+   "Paramecia",
+   "gigante",
+   "grande",
+   "maior"
+  ],
+  "locations": [
+   "Impel Down",
+   "Marineford"
+  ],
+  "lore": "Sanjuan Wolf, comeu essa fruta antes de ser levado para Impel Down. Tempos depois, ele foi libertado por Teach",
+  "curiosities": [
+   "O usuário pode aumentar ou reduzir seu tamanho livremente, não ficando gigante o tempo todo",
+   "Em batalhas de larga escala, o usuário pode destruir cidades e frotas inteiras apenas se movendo",
+   "mesmo usuários dessa fruta podem ser contidos com Kairoseki, o que limita drasticamente seu tamanho",
+   "Seu preço ultrapassa 1 bilhão de berries devido ao potencial de devastação em guerras e invasões em larga escala"
+  ],
+  "first_appearance": "Marineford",
+  "destructive_power": 91,
+  "defense_rating": 86,
+  "speed_rating": 25,
+  "image_url": "https://i.imgur.com/jXlyXEB.jpeg",
+  "fighting_styles": [
+   "Combate bruto",
+   "Alta defesa"
+  ]
+ },
+ {
+  "id": "inu-inu-raposa",
+  "name": "Inu Inu no Mi, Modelo: Kyubi no Kitsune",
+  "japanese_name": "イヌイヌの実 モデル：キュウビのキツネ",
+  "type": "Zoan",
+  "rarity": "Mítica",
+  "power": "Rasposa de 9 Caudas",
+  "description": "Permite que o usuario se transforme em uma raposa de 9 caudas",
+  "current_user": "Catarina Devon",
+  "previous_users": [],
+  "price": 1450000000,
+  "available": false,
+  "keywords": [
+   "raposa",
+   "9 caudas",
+   "Zoan",
+   "nove caudas",
+   "cauda",
+   "caudas",
+   "disfarce"
+  ],
+  "locations": [
+   "Impel Down",
+   "Marineford"
+  ],
+  "lore": "Catarina, comeu essa fruta antes de ser levado para Impel Down. Tempos depois, ele foi libertado por Teach",
+  "curiosities": [
+   "Essa fruta permite se transformar em uma raposa de nove caudas. Com esse poder, o usaurio pode se transformar em outras pessoas",
+   "Diferente da Mane Mane no Mi, a Kyubi no Kitsune permite assumir identidades sem contato físico, com transformações muito mais naturais",
+   "O usuário pode imitar não só a aparência, mas também a presença e comportamento, tornando a infiltração quase perfeita",
+   "Uma fruta que também pode ser usada para combates, por conta de suas garras, presas e força acima da média",
+   "Seu preço elevado se justifica porque a fruta permite infiltrar, manipular e derrubar governos inteiros sem iniciar uma única batalha direta"
+  ],
+  "first_appearance": "Marineford",
+  "destructive_power": 69,
+  "defense_rating": 72,
+  "speed_rating": 72,
+  "image_url": "https://i.imgur.com/U5AFOFp.jpeg",
+  "fighting_styles": [
+   "Melhor mobilidade"
+  ]
+ },
+ {
+  "id": "shima-shima",
+  "name": "Shima Shima no Mi",
+  "japanese_name": "シマシマの実",
+  "type": "Paramecia",
+  "rarity": "Mítica",
+  "power": "Ilha",
+  "description": "Permite ao usuário fundir seu corpo com uma ilha inteira",
+  "current_user": "Avalo Pizarro",
+  "previous_users": [],
+  "price": 1900000000,
+  "available": false,
+  "keywords": [
+   "ilha",
+   "ilhas",
+   "Paramecia",
+   "controle",
+   "controlar",
+   "terreno",
+   "terrenos"
+  ],
+  "locations": [
+   "Impel Down",
+   "Marineford"
+  ],
+  "lore": "Pizarro, comeu essa fruta antes de ser levado para Impel Down. Tempos depois, ele foi libertado por Teach",
+  "curiosities": [
+   "Permite fundir o corpo do usuário ao terreno, transformando uma ilha inteira em uma extensão de si mesmo",
+   "Fundido à ilha, o usuário pode moldar o ambiente, criar ataques gigantes e sentir tudo que acontece no território",
+   "Fora da ilha controlada, o poder da fruta cai drasticamente, tornando o usuário muito mais vulnerável",
+   "Seu preço é tão alto porque a fruta permite dominar, defender ou destruir ilhas inteiras sozinha, sendo considerada uma arma de guerra de nível imperial"
+  ],
+  "first_appearance": "Marineford",
+  "destructive_power": 92,
+  "defense_rating": 88,
+  "speed_rating": 7,
+  "image_url": "https://i.imgur.com/cACRAx1.jpeg",
+  "fighting_styles": [
+   "Alta defesa",
+   "Combate bruto",
+   "Luta de longe"
+  ]
+ },
+ {
+  "id": "horu-horu",
+  "name": "Horu Horu no Mi",
+  "japanese_name": "ホルホルの実",
+  "type": "Paramecia",
+  "rarity": "Rara",
+  "power": "Hormônios",
+  "description": "Permite controlar os hormônios do corpo humano",
+  "current_user": "Emporio Ivankov",
+  "previous_users": [],
+  "price": 480000000,
+  "available": false,
+  "keywords": [
+   "hormônios",
+   "hormonios",
+   "Paramecia",
+   "hormônio",
+   "hormônios",
+   "genero",
+   "fisico"
+  ],
+  "locations": [
+   "Impel Down",
+   "Marineford",
+   "Ilha Momoiro"
+  ],
+  "lore": "Ivankov, comeu essa fruta para ajudar Dragon e o exercito revolucionário",
+  "curiosities": [
+   "Essa fruta permite controlar não só os hormônios corporais do usuario, mas de outras pessoas também",
+   "É possível mudar todos os aspectos físicos, tais como: sexo, crescimento, pigmento da pele, e muitas outras coisas",
+   "Também é possível \"enganar\" o corpo fadigado com os hormônios, permitindo que o usuario lute por mais tempo",
+   "Uma pessoa a beira da morte pode ser salva com a ajuda dos hormônios, porem a sua vontade de viver deve ser grande, e caso isso seja feito, um grande tempo de vida da pessoa sera perdido"
+  ],
+  "first_appearance": "Impel Down",
+  "destructive_power": 34,
+  "defense_rating": 46,
+  "speed_rating": 52,
+  "image_url": "https://i.imgur.com/M4XPBQl.jpeg",
+  "fighting_styles": [
+   "Melhor mobilidade"
+  ]
+ },
+ {
+  "id": "choki-choki",
+  "name": "Choki Choki no Mi",
+  "japanese_name": "チョキチョキの実",
+  "type": "Paramecia",
+  "rarity": "Rara",
+  "power": "Tesoura",
+  "description": "Permite transformar partes do seu corpo em tesouras",
+  "current_user": "Inazuma",
+  "previous_users": [],
+  "price": 415000000,
+  "available": false,
+  "keywords": [
+   "tesoura",
+   "tesouras",
+   "Paramecia",
+   "corte",
+   "cortes"
+  ],
+  "locations": [
+   "Impel Down",
+   "Marineford",
+   "Ilha Momoiro"
+  ],
+  "lore": "Inazuma, com o poder dessa fruta, ajudou na fuga de Luffy e Ivankov a Impel Down",
+  "curiosities": [
+   "Essa fruta permite transformar partes do corpo do usuario em tesouras",
+   "As tesouras podem cortar qualquer material sólido, por mais resistente que seja, incluindo pedra e metal",
+   "Também pode manipular qualquer coisa que corte com suas tesouras como se fosse feita de papel",
+   "É possível manipular o terreno; cortando o chão em tiras, ele pode atacar seu oponente arremessando-as contra ele. Ele também pode erguê-las, criando uma parede protetora"
+  ],
+  "first_appearance": "Impel Down",
+  "destructive_power": 63,
+  "defense_rating": 60,
+  "speed_rating": 31,
+  "image_url": "https://i.imgur.com/43PmjPY.jpeg",
+  "fighting_styles": [
+   "Melhor mobilidade",
+   "Combate bruto"
+  ]
+ },
+ {
+  "id": "kira-kira",
+  "name": "Kira Kira no Mi",
+  "japanese_name": "キラキラの実",
+  "type": "Paramecia",
+  "rarity": "Muito Rara",
+  "power": "Diamante",
+  "description": "Permite transformar o corpo em diamente",
+  "current_user": "Jozu",
+  "previous_users": [],
+  "price": 950000000,
+  "available": false,
+  "keywords": [
+   "diamante",
+   "diamantes",
+   "Paramecia",
+   "rigidez",
+   "duro",
+   "defesa"
+  ],
+  "locations": [
+   "Marineford"
+  ],
+  "lore": "Jozu, era um dos comandantes do Barba Branca e ajudou na guerra de Marineford",
+  "curiosities": [
+   "O corpo de diamante concede uma das maiores defesas físicas entre todas as Akuma no Mi, sendo capaz de resistir a ataques de alto nível e armamentos avançados",
+   "Apesar da defesa absurda, o usuário perde agilidade e aceleração, já que o corpo se torna mais pesado e rígido ao se transformar em diamante",
+   "A fruta não concede habilidades elementais ou de longo alcance, fazendo com que seu alto poder dependa diretamente da força e técnica do usuário",
+   "Seu preço elevado se justifica pelo fato de que pouquíssimas Akuma no Mi oferecem invulnerabilidade quase total sem exigir despertar ou condições especiais"
+  ],
+  "first_appearance": "Marineford",
+  "destructive_power": 81,
+  "defense_rating": 95,
+  "speed_rating": 49,
+  "image_url": "https://i.imgur.com/ulG9Ird.jpeg",
+  "fighting_styles": [
+   "Alta defesa",
+   "Combate bruto"
+  ]
+ },
+ {
+  "id": "woshu-woshu",
+  "name": "Woshu Woshu no Mi",
+  "japanese_name": "ウォシュウォシュの実",
+  "type": "Paramecia",
+  "rarity": "Rara",
+  "power": "Lavar",
+  "description": "Permite literalmente \"lavar e pendurar para secar\"",
+  "current_user": "Tsuru",
+  "previous_users": [],
+  "price": 465000000,
+  "available": false,
+  "keywords": [
+   "lavar",
+   "pendurar",
+   "Paramecia",
+   "secar",
+   "roupa",
+   "limpar"
+  ],
+  "locations": [
+   "Marineford",
+   "Jaya"
+  ],
+  "lore": "Tsuru, é uma das figuras mais velhas da Marinha, e conseguiu seu titulo de Vice-Almirante com a ajuda dessa fruta",
+  "curiosities": [
+   "Essa fruta permite o usuario literalmente lavar e pendurar pessoas e objetos, como se fossem roupas",
+   "Vilões que são \"lavados\" ficam com seu coração mais \"limpo\", conseguindo assim tirar por um tempo parte de sua maldade",
+   "Uma fruta que tem alguma semelhança com a Awa Awa no Mi"
+  ],
+  "first_appearance": "Jaya",
+  "destructive_power": 48,
+  "defense_rating": 70,
+  "speed_rating": 25,
+  "image_url": "https://i.imgur.com/TnWdney.jpeg",
+  "fighting_styles": [
+   "Alta defesa"
+  ]
+ },
+ {
+  "id": "numa-numa",
+  "name": "Numa Numa no Mi",
+  "japanese_name": "沼沼の実",
+  "type": "Logia",
+  "rarity": "Muito Rara",
+  "power": "Pântano",
+  "description": "Permite criar, controlar e transformar o corpo em um \"pântano\"",
+  "current_user": "Caribou",
+  "previous_users": [],
+  "price": 1050000000,
+  "available": false,
+  "keywords": [
+   "pântano",
+   "pantano",
+   "Logia",
+   "lama",
+   "movediça",
+   "movedica"
+  ],
+  "locations": [
+   "Arquipélago de Sabaody",
+   "Ilha dos Homens-Peixe",
+   "Wano"
+  ],
+  "lore": "Caribou, usou essa fruta para chegar ao Novo Mundo",
+  "curiosities": [
+   "O usuario consegue armazenar pessoas e objetos dentro de seu corpo de pântano",
+   "Por mais que seja chamada de a fruta do pântano, se parece mais com uma areia movediça",
+   "Frequentemente chamada de a Logia mais fraca, essa fama vem do usuário não do poder real da fruta"
+  ],
+  "first_appearance": "Arquipélago de Sabaody",
+  "destructive_power": 72,
+  "defense_rating": 88,
+  "speed_rating": 34,
+  "image_url": "https://i.imgur.com/vNePy87.jpeg",
+  "fighting_styles": [
+   "Alta defesa",
+   "Controle elemental",
+   "Combate bruto"
+  ]
+ },
+ {
+  "id": "mato-mato",
+  "name": "Mato Mato no Mi",
+  "japanese_name": "マトマトの実",
+  "type": "Paramecia",
+  "rarity": "Muito Rara",
+  "power": "Projétil Perseguidor",
+  "description": "Permite tornar a pessoa tocada um \"alvo\"",
+  "current_user": "Nenhum",
+  "previous_users": [
+   "Vander Decken IX"
+  ],
+  "price": 585000000,
+  "available": true,
+  "keywords": [
+   "alvo",
+   "perseguidor",
+   "Paramecia",
+   "perseguição",
+   "teleguiado"
+  ],
+  "locations": [
+   "Ilha dos Homens-Peixe"
+  ],
+  "lore": "Decken, usou essa fruta para tentar sequestar Shirahoshi",
+  "curiosities": [
+   "O usuario pode tornar até duas pessoas como seus alvos, tocando-as com suas mãos direita e esquerda",
+   "Caso o usuario já tenha tocado uma pessoa com uma das mãos e tocar outra pessoa com essa mesma mão, a pessoa anterior deixara de ser seu alvo",
+   "O usuario pode pegar \"carona\" nos objetos lançados, porem com a consciência que eles estão indo a ultima pessoa que o usuario tocou",
+   "Os objetos podem ser lançados da maior distancia possível, eles iram até o ultimo alvo marcado, até atingilo, ou colidirem com uma parede / obejto sólido",
+   "Uma fruta muito boa contra pessoas \"comuns\" ou pessoa que não possuam Haki da Observação",
+   "Disponível no mercado negro por 585 milhões de Berries"
+  ],
+  "first_appearance": "Ilha dos Homens-Peixe",
+  "destructive_power": 64,
+  "defense_rating": 44,
+  "speed_rating": 69,
+  "image_url": "https://i.imgur.com/er5wGGL.jpeg",
+  "fighting_styles": [
+   "Luta de longe",
+   "Melhor mobilidade"
+  ]
+ },
+ {
+  "id": "poke-poke",
+  "name": "Poke Poke no Mi",
+  "japanese_name": "ポケポケの実",
+  "type": "Paramecia",
+  "rarity": "Comum",
+  "power": "Bolsos",
+  "description": "Permite criar bolsos pelo corpo",
+  "current_user": "Blamenco",
+  "previous_users": [],
+  "price": 300000000,
+  "available": false,
+  "keywords": [
+   "bolsos",
+   "bolso",
+   "Paramecia",
+   "armazenar",
+   "armazenagem"
+  ],
+  "locations": [
+   "Novo Mundo",
+   "Marineford"
+  ],
+  "lore": "Blamenco, usou essa fruta para ajudar Barba Branca na Guerra de Marineford",
+  "curiosities": [
+   "Permite o usuario criar infinitos bolsos em qualquer parte de seu corpo",
+   "Os objetos armazenados dentro dos bolsos podem ser maiores que o da abertura, pois os objetos encolhem ao serem colocoados dentro dos bolsos",
+   "Uma fruta péssima para combates, mas muito útil para contrabandistas e mercadores"
+  ],
+  "first_appearance": "Marineford",
+  "destructive_power": 20,
+  "defense_rating": 20,
+  "speed_rating": 15,
+  "image_url": "https://i.imgur.com/cSFjdPb.jpeg",
+  "fighting_styles": []
+ },
+ {
+  "id": "tama-tama",
+  "name": "Tama Tama no Mi",
+  "japanese_name": "タマタマの実",
+  "type": "Zoan",
+  "rarity": "Muito Rara",
+  "power": "Ovo",
+  "description": "Faz com que sua composição corporal se assemelhe à de um ovo",
+  "current_user": "Tamago",
+  "previous_users": [],
+  "price": 770000000,
+  "available": false,
+  "keywords": [
+   "ovo",
+   "renascer",
+   "Zoan",
+   "regenera",
+   "regeneração",
+   "regeneracao"
+  ],
+  "locations": [
+   "Ilha dos Homens-Peixe",
+   "Dressrosa",
+   "Zou",
+   "Whole Cake"
+  ],
+  "lore": "Tamago, perdeu seu olho esquerdo em uma batalha com pedro em Whole Cake",
+  "curiosities": [
+   "Sempre que sua casca é destruída, o usuário retorna mais forte, passando por até três estágios evolutivos",
+   "Se o terceiro estágio for derrotado, o usuário não morre, mas retorna à sua forma inicial, reiniciando o ciclo",
+   "O usuário é praticamente imortal em batalha, a única forma real de matá-lo é destruindo sua gema, que fica exposta quando o ovo é quebrado"
+  ],
+  "first_appearance": "Ilha dos Homens-Peixe",
+  "destructive_power": 67,
+  "defense_rating": 83,
+  "speed_rating": 48,
+  "image_url": "https://i.imgur.com/0Mk4qrj.jpeg",
+  "fighting_styles": [
+   "Alta defesa",
+   "Combate bruto"
+  ]
+ },
+ {
+  "id": "kame-kame",
+  "name": "Kame Kame no Mi",
+  "japanese_name": "カメカメの実",
+  "type": "Zoan",
+  "rarity": "Rara",
+  "power": "Tartaruga",
+  "description": "Permite se transformar em uma tartaruga",
+  "current_user": "Pekoms",
+  "previous_users": [],
+  "price": 450000000,
+  "available": false,
+  "keywords": [
+   "tartaruga",
+   "casca",
+   "Zoan",
+   "resistencia",
+   "resistente"
+  ],
+  "locations": [
+   "Ilha dos Homens-Peixe",
+   "Dressrosa",
+   "Zou",
+   "Whole Cake"
+  ],
+  "lore": "Pekoms nasceu em Zou e faz parte da tribo Mink. Anos depois ele se juntou aos piratas da Big Mom",
+  "curiosities": [
+   "Uma fruta que permite que o usuario se torne uma tartaruga por completo, ou uma tartaruga híbrida",
+   "Uma fruta que se destaca por sua alta defesa, por conta de seu casco espesso",
+   "É possível se esconder dentro de seu casco, aguentando ainda mais ataques",
+   "Foi demonstrado que a alta espessura foi capaz de aguentar ataques de uma Logia",
+   "Fruta muito ruim em questão de mobilidade / velocidade"
+  ],
+  "first_appearance": "Episódio 572",
+  "destructive_power": 42,
+  "defense_rating": 88,
+  "speed_rating": 15,
+  "image_url": "https://i.imgur.com/B3EF1yw.jpeg",
+  "fighting_styles": [
+   "Alta defesa"
+  ]
+ },
+ {
+  "id": "soru-soru",
+  "name": "Soru Soru no Mi",
+  "japanese_name": "ソルソルの実",
+  "type": "Paramecia",
+  "rarity": "Única",
+  "power": "Almas",
+  "description": "Permite que o usuário manipule e interaja livremente com almas humanas",
+  "current_user": "Big Mom",
+  "previous_users": [],
+  "price": 4850000000,
+  "available": false,
+  "keywords": [
+   "alma",
+   "almas",
+   "Paramecia",
+   "controle"
+  ],
+  "locations": [
+   "Whole Cake"
+  ],
+  "lore": "Big Mom, comeu essa fruta ainda criança",
+  "curiosities": [
+   "Permite retirar, dividir e transferir almas, criando seres vivos chamados Homies",
+   "Zeus, Prometheus e outros Homies existem graças ao poder da fruta, não são entidades naturais",
+   "A fruta é mais eficaz contra pessoas que sentem medo do usuário, falhando contra alvos sem temor",
+   "O usuário pode fortalecer o próprio corpo ao incorporar fragmentos da própria alma",
+   "O usuário também é capaz de retirar anos de vida das pessoas",
+   "Seu poder destrutivo é extremo, permitindo transformar almas em armas, criaturas e fenômenos capazes de devastar cidades inteiras"
+  ],
+  "first_appearance": "Episódio 880",
+  "destructive_power": 92,
+  "defense_rating": 91,
+  "speed_rating": 74,
+  "image_url": "https://i.imgur.com/gd2Pfqn.jpeg",
+  "fighting_styles": [
+   "Alta defesa",
+   "Melhor mobilidade",
+   "Luta de longe",
+   "Combate bruto",
+   "Controle elemental"
+  ]
+ },
+ {
+  "id": "gasu-gasu",
+  "name": "Gasu Gasu no Mi",
+  "japanese_name": "ガスガスの実",
+  "type": "Logia",
+  "rarity": "Mítica",
+  "power": "Gás",
+  "description": "Permite ao usuário criar, controlar e se transformar em gás",
+  "current_user": "Caesar Clown",
+  "previous_users": [],
+  "price": 2800000000,
+  "available": false,
+  "keywords": [
+   "gas",
+   "gás",
+   "Logia",
+   "gasoso",
+   "gasosa",
+   "venenoso"
+  ],
+  "locations": [
+   "Punk Hazard",
+   "Dressrosa",
+   "Zou",
+   "Whole Cake"
+  ],
+  "lore": "Caesar é um grande cientista que trabalhou por muitos anos para o Governo Mundial. Anos depois ele explodiu a ilha de Punk Hazard",
+  "curiosities": [
+   "O usuario pode criar, controlar e transformar seu corpo em vários gases químicos",
+   "É possível remover por completo o oxigênio em uma certa área ao seu redor, fazendo assim com que seus oponentes morram asfixiados",
+   "O usuario é vulnerável contra fogo, mas isso pode ser evitado, removendo o oxigênio do ambiente",
+   "Também é possível criar gases venenosos e / ou com alta combustão",
+   "O usuario também pode absorver outros gases, tornando-se maior",
+   "Uma fruta execelente para espionagem e / ou fugas inesperadas, pois com o seu corpo gasoso é possível adentrar em lugares que uma pessoa normal não conseguiria",
+   "O usuario é capaz de voar quando se está em sua forma gasosa",
+   "Com essa fruta é possível respirar qualquer tipo de gás venenoso / tóxico sem problemas"
+  ],
+  "first_appearance": "Episódio 582",
+  "destructive_power": 90,
+  "defense_rating": 90,
+  "speed_rating": 82,
+  "image_url": "https://i.imgur.com/1Y2ADuH.jpeg",
+  "fighting_styles": [
+   "Alta defesa",
+   "Melhor mobilidade",
+   "Velocidade",
+   "Combate bruto",
+   "Controle elemental"
+  ]
+ },
+ {
+  "id": "yuki-yuki",
+  "name": "Yuki Yuki no Mi",
+  "japanese_name": "ユキユキの実",
+  "type": "Logia",
+  "rarity": "Muito Rara",
+  "power": "Neve",
+  "description": "Permite ao usuário criar, controlar e transformar seu corpo em Neve",
+  "current_user": "Nenhum",
+  "previous_users": [
+   "Monet"
+  ],
+  "price": 1500000000,
+  "available": true,
+  "keywords": [
+   "neve",
+   "neves",
+   "Logia",
+   "iglu",
+   "barreiras",
+   "gelado"
+  ],
+  "locations": [
+   "Punk Hazard"
+  ],
+  "lore": "Monet, foi por muito tempo assistente de Caesar em Punk Hazard",
+  "curiosities": [
+   "O usuario pode comprimir e solidificar neve, permitindo-lhe criar barreiras de neve resistentes, lâminas de neve semelhantes a gelo e poderosos ataques de neve com impacto",
+   "É possível criar paredes de neve incrivelmente resistentes que foram capaz de conter Luffy",
+   "Monet, ao solidificar suas penas com neve, ela podia usá-las como lâminas afiadas, semelhante a gelo",
+   "Ao Abraçar um oponente, é possível incapacita-lo, fazendo-o adormecer e assim sucumbindo a hipotermia",
+   "Monet, era capaz de produzir enormes tempestades de neve em ambientes fechadoo e fundindo seu corpo a neve, ganhava enorme vantagem sobre os adversários",
+   "Fruta disponível no mercado negro por 1 bilhão e meio de Berries"
+  ],
+  "first_appearance": "Episódio 607",
+  "destructive_power": 85,
+  "defense_rating": 88,
+  "speed_rating": 75,
+  "image_url": "https://i.imgur.com/8WMl2xh.jpeg",
+  "fighting_styles": [
+   "Alta defesa",
+   "Melhor mobilidade",
+   "Velocidade",
+   "Controle elemental"
+  ]
+ },
+ {
+  "id": "bane-bane",
+  "name": "Bane Bane no Mi",
+  "japanese_name": "ベインベインの実",
+  "type": "Paramecia",
+  "rarity": "Rara",
+  "power": "Mola",
+  "description": "Permite transformar seu corpo e membros em molas",
+  "current_user": "Bellamy",
+  "previous_users": [],
+  "price": 405000000,
+  "available": false,
+  "keywords": [
+   "mola",
+   "molas",
+   "Paramecia",
+   "impulso",
+   "salto",
+   "saltar"
+  ],
+  "locations": [
+   "Jaya",
+   "Skypiea",
+   "Dressrosa"
+  ],
+  "lore": "Bellamy, se achava invencível com sua fruta, mas tudo mudou quando Doflamingo apareceu em Jaya, local que Bellamy comandava",
+  "curiosities": [
+   "O usuario pode criar molas em qualquer parte de seus corpo",
+   "Bellamy, transforma suas pernas em molas, permitindo-lhe saltar com grande velocidade, altura, distância e força",
+   "Ele também transforma seu braço em uma mola, conseguindo comprimi-lo e liberá-lo no momento do contato, resultando em um soco muito poderoso",
+   "Uma excelente fruta para combates em ambientes fechados, ou com muitas superficies ao redor, mas quase inútil em locais planos"
+  ],
+  "first_appearance": "Episódio 150",
+  "destructive_power": 68,
+  "defense_rating": 30,
+  "speed_rating": 81,
+  "image_url": "https://i.imgur.com/Bkwbg5y.jpeg",
+  "fighting_styles": [
+   "Alta defesa",
+   "Melhor mobilidade",
+   "Combate bruto"
+  ]
+ },
+ {
+  "id": "buki-buki",
+  "name": "Buki Buki no Mi",
+  "japanese_name": "ブキブキの実",
+  "type": "Paramecia",
+  "rarity": "Rara",
+  "power": "Armamento",
+  "description": "Permite alterar qualquer parte do corpo para qualuqer tipo de arma",
+  "current_user": "Baby 5",
+  "previous_users": [],
+  "price": 590000000,
+  "available": false,
+  "keywords": [
+   "arma",
+   "armas",
+   "Paramecia",
+   "armamento",
+   "lâminas",
+   "laminas",
+   "míssil",
+   "missil",
+   "foice"
+  ],
+  "locations": [
+   "Punk Hazard",
+   "Dressrosa"
+  ],
+  "lore": "Baby 5 foi abandonada por sua mãe quando ainda era bem pequena. Anos depois ela foi acolhida pelos piratas Donquixote",
+  "curiosities": [
+   "O usuario transformar qualquer parte de seu corpo em literalmente qualquer arma de fogo ou arma branca",
+   "O usuario pode moldar o seu corpo inteiro para virar uma única arma",
+   "Baby 5, usou muito essa fruta com a ajuda de Buffalo, ela se transformava inteiramente em uma espada gigante ou canhão e Buffalo a empunhava"
+  ],
+  "first_appearance": "Episódio 608",
+  "destructive_power": 81,
+  "defense_rating": 47,
+  "speed_rating": 35,
+  "image_url": "https://i.imgur.com/aGZixnK.jpeg",
+  "fighting_styles": [
+   "Luta de longe",
+   "Combate bruto"
+  ]
+ },
+ {
+  "id": "guru-guru",
+  "name": "Guru Guru no Mi",
+  "japanese_name": "グルグルの実",
+  "type": "Paramecia",
+  "rarity": "Rara",
+  "power": "Hélices",
+  "description": "Permite transformar os membros em hélices",
+  "current_user": "Buffalo",
+  "previous_users": [],
+  "price": 410000000,
+  "available": false,
+  "keywords": [
+   "hélices",
+   "helices",
+   "Paramecia",
+   "hélice",
+   "helice",
+   "rotativo",
+   "voar"
+  ],
+  "locations": [
+   "Punk Hazard",
+   "Dressrosa"
+  ],
+  "lore": "Buffalo ainda era pequeno quando se juntou aos piratas Donquixote",
+  "curiosities": [
+   "Buffalo, demonstrou o poder dessa fruta transformando suas pernas, braços e cabeça em hélices",
+   "Após transformar seus membros em hélices, o usuario pode literalmente voar",
+   "Devido ao seu grande tamanho, Buffalo, conseguia carregar pessoas em suas costas enquanto voava, servindo de transporte",
+   "Não se sabe se as hélices criadas são afiadas"
+  ],
+  "first_appearance": "Episódio 608",
+  "destructive_power": 48,
+  "defense_rating": 42,
+  "speed_rating": 83,
+  "image_url": "https://i.imgur.com/DfgYRuI.jpeg",
+  "fighting_styles": [
+   "Melhor mobilidade",
+   "Velocidade"
+  ]
+ },
+ {
+  "id": "beta-beta",
+  "name": "Beta Beta no Mi",
+  "japanese_name": "ベタベタの実",
+  "type": "Paramecia",
+  "rarity": "Muito Rara",
+  "power": "Muco",
+  "description": "Permite criar e controlar muco",
+  "current_user": "Trebol",
+  "previous_users": [],
+  "price": 715000000,
+  "available": false,
+  "keywords": [
+   "muco",
+   "adesivo",
+   "Paramecia",
+   "pegajoso",
+   "grudar",
+   "imobilizar",
+   "imobilização"
+  ],
+  "locations": [
+   "Dressrosa"
+  ],
+  "lore": "Trebol, se tornou um dos 3 oficias da familia Donquixote, após Doflamingo assumir o trono em Dressrosa",
+  "curiosities": [
+   "O muco criado com essa fruta é altamente inflamável, a ponto de explodir ao contato de uma simples faísca",
+   "Além de inflamável o muco é muito pegajoso, sendo assim, pode ser usado para grudar paredes, tetos e objetos e forte suficiente para aguentar o peso de navios cargueiros",
+   "É possível sufocar os adversários, pretendendo-os com o muco",
+   "Trebol, usa o muco como \"roupa\" em volta de seu corpo magro, sendo assim, ele pode confundir os adversários, fazendo-os pensar que seu corpo é maior do que parece",
+   "O ponto ruim dessa fruta é sua mobilidade, pois o muco deixa o usuario mais lento que o normal"
+  ],
+  "first_appearance": "Episódio 629",
+  "destructive_power": 76,
+  "defense_rating": 76,
+  "speed_rating": 17,
+  "image_url": "https://i.imgur.com/DSzGM9k.jpeg",
+  "fighting_styles": [
+   "Luta de longe",
+   "Alta defesa"
+  ]
+ },
+ {
+  "id": "hira-hira",
+  "name": "Hira Hira no Mi",
+  "japanese_name": "ヒラヒラの実",
+  "type": "Paramecia",
+  "rarity": "Muito Rara",
+  "power": "Tecido",
+  "description": "Permite alterar a propriedade de objetos, fazendo-os parecer tecidos",
+  "current_user": "Diamante",
+  "previous_users": [],
+  "price": 800000000,
+  "available": false,
+  "keywords": [
+   "tecido",
+   "plano",
+   "Paramecia",
+   "flexível",
+   "maleável",
+   "dobrável"
+  ],
+  "locations": [
+   "Dressrosa"
+  ],
+  "lore": "Diamante, se tornou um dos 3 oficias da familia Donquixote, após Doflamingo assumir o trono em Dressrosa",
+  "curiosities": [
+   "Ao toque o usuario pode tornar qualquer objeto plano, flexível e dobrável, semelhante a uma bandeira",
+   "Mesmo quando os objetos ganham propriedades semelhante a uma bandeira, suas caracteristicas originais se mantem",
+   "Foi demonstrado que as laminas uasadas por diamante, podem se tornar flexíveis como um chicote, fazendo assim elas se esticarem",
+   "Diamante, consegue deixar seu corpo com essas características, fazendo-o ficar maleavel e flexível",
+   "Ele também usava uma chapa de metal extremamente grossa como capa, podendo carregar facilmente em suas costas, mas ainda mantendo a rigidez do metal",
+   "É possível deixar até mesmo o campo de batalha flexível. Diamante, demonstrou isso em uma campo de girassóis",
+   "O usuario consegue deixar coisas grandes com essas características, como casas, navios, castelos etc",
+   "Uma fruta ótima para batalhas com objetos ao redor, ou se o usuario já está com alguma arma, mas em locais planos e sem posse de uma arma, a fruta se torna bem ruim"
+  ],
+  "first_appearance": "Episódio 668",
+  "destructive_power": 81,
+  "defense_rating": 85,
+  "speed_rating": 55,
+  "image_url": "https://i.imgur.com/cCmtNpu.jpeg",
+  "fighting_styles": [
+   "Luta de longe",
+   "Alta defesa",
+   "Melhor mobilidade",
+   "Combate bruto"
+  ]
+ },
+ {
+  "id": "ishi-ishi",
+  "name": "Ishi Ishi no Mi",
+  "japanese_name": "イシイシの実",
+  "type": "Paramecia",
+  "rarity": "Muito Rara",
+  "power": "Pedra",
+  "description": "Permite assimilar o corpo a qualquer pedra com a qual entre em contato",
+  "current_user": "Pica",
+  "previous_users": [],
+  "price": 1600000000,
+  "available": false,
+  "keywords": [
+   "pedra",
+   "rocha",
+   "Paramecia",
+   "golem"
+  ],
+  "locations": [
+   "Dressrosa"
+  ],
+  "lore": "Pica, se tornou um dos 3 oficias da familia Donquixote, após Doflamingo assumir o trono em Dressrosa",
+  "curiosities": [
+   "O usuário pode se fundir completamente a estruturas de pedra, tornando ataques diretos extremamente difíceis e ganhando vantagem absoluta em terrenos urbanos ou montanhosos",
+   "Mesmo não sendo uma Logia, a Ishi Ishi no Mi permite causar destruição massiva, colapsando prédios, ruas e formações rochosas com facilidade",
+   "Essa fruta tem defesa extremamente alta, por literalmente o usuario conseguir se fundir com pedra e poder mudar o local de seu corpo na estrutura de pedra que se fundir",
+   "Fruta ruim em questão de mobilidade, pois o movimento depende de mover a estrutura por completo",
+   "Enquanto a Shima Shima no Mi atua em uma escala territorial maior, a Ishi Ishi no Mi se destaca pelo controle preciso e pela resistência absurda, sendo mais eficiente em combates diretos e prolongados"
+  ],
+  "first_appearance": "Episódio 669",
+  "destructive_power": 88,
+  "defense_rating": 91,
+  "speed_rating": 18,
+  "image_url": "https://i.imgur.com/cDn9tC9.jpeg",
+  "fighting_styles": [
+   "Alta defesa",
+   "Combate bruto"
+  ]
+ },
+ {
+  "id": "ato-ato",
+  "name": "Ato Ato no Mi",
+  "japanese_name": "アトアトの実",
+  "type": "Paramecia",
+  "rarity": "Rara",
+  "power": "Arte",
+  "description": "Permite transformar pessoas e objetos em arte",
+  "current_user": "Giolla",
+  "previous_users": [],
+  "price": 520000000,
+  "available": false,
+  "keywords": [
+   "arte",
+   "abstrata",
+   "Paramecia",
+   "distorcido",
+   "distorcida",
+   "colorido",
+   "colorida",
+   "obras",
+   "dimensão",
+   "dimensao"
+  ],
+  "locations": [
+   "Dressrosa"
+  ],
+  "lore": "Giolla, encontrou Dellinger abandonado há muito tempo atrás e resolveu cria-lo como seu filho. Tempos depois os dois entraram para a familía Donquixote",
+  "curiosities": [
+   "Qualquer arma, ferramenta ou veículo transformado em arte pela Ato Ato no Mi deixa de funcionar, servindo apenas como uma obra artística",
+   "O usuário pode criar uma dimensão própria, onde tudo assume a forma de arte, permitindo moldar o ambiente de acordo com sua visão artística",
+   "O verdadeiro potencial da fruta depende da imaginação e expressão artística do usuário, sendo mais eficaz para controle e manipulação do que para combate direto"
+  ],
+  "first_appearance": "Episódio 635",
+  "destructive_power": 61,
+  "defense_rating": 46,
+  "speed_rating": 43,
+  "image_url": "https://i.imgur.com/SZIp48G.jpeg",
+  "fighting_styles": [
+   "Luta de longe"
+  ]
+ },
+ {
+  "id": "sui-sui",
+  "name": "Sui Sui no Mi",
+  "japanese_name": "スイスイの実",
+  "type": "Paramecia",
+  "rarity": "Comum",
+  "power": "Nadar",
+  "description": "Permite nadar em superfícies",
+  "current_user": "Senor Pink",
+  "previous_users": [],
+  "price": 250000000,
+  "available": false,
+  "keywords": [
+   "nadar",
+   "natação",
+   "Paramecia",
+   "natacao",
+   "distorcida",
+   "colorido",
+   "colorida",
+   "obras",
+   "dimensão",
+   "dimensao"
+  ],
+  "locations": [
+   "Dressrosa"
+  ],
+  "lore": "Senor Pink, passou a se vestiver de bebe, por conta de sua esposa que perdeu o filho",
+  "curiosities": [
+   "Com essa fruta, o usuario ganha a capacidade de nadar em qualquer tipo de superficie, incluindo chão, paredes e até mesmo pessoas",
+   "Uma fruta que não foi destinada a combate, apenas para ataques surpresa e fugas rápidas",
+   "Se o usuario que consumiu a fruta não saber nadar, a fruta se torna inútil, pois a fruta não dá a capacidade de nadar ao usuario"
+  ],
+  "first_appearance": "Episódio 664",
+  "destructive_power": 22,
+  "defense_rating": 38,
+  "speed_rating": 62,
+  "image_url": "https://i.imgur.com/rIEmp73.jpeg",
+  "fighting_styles": [
+   "Melhor mobilidade"
+  ]
+ },
+ {
+  "id": "ton-ton",
+  "name": "Ton Ton no Mi",
+  "japanese_name": "トントンの実",
+  "type": "Paramecia",
+  "rarity": "Comum",
+  "power": "Toneladas",
+  "description": "Permite alterar o peso corporal para toneladas",
+  "current_user": "Machvise",
+  "previous_users": [],
+  "price": 340000000,
+  "available": false,
+  "keywords": [
+   "toneladas",
+   "peso",
+   "Paramecia",
+   "esmagar"
+  ],
+  "locations": [
+   "Dressrosa"
+  ],
+  "lore": "Machvise, comeu essa fruta ainda jovem, muitas pessoas tentaram o matar para conseguir esse poder, então Machvise foi forçado a passar sua vida fugindo",
+  "curiosities": [
+   "Uma fruta praticamente idêntica a Kilo Kilo no Mi, com exceção que essa consegue alterar o peso do usuario para toneladas, enquanto a Kilo Kilo permite o mudar o peso máximo para 10 mil quilos",
+   "Assim como a Kilo Kilo, mudar o peso corporal não altera a aparencia física do usuario",
+   "O estilo de luta de Machvise é idêntico a de Ms.Valentine. Ficando extremamente leve para flutuar, se posicionar em cima de seus inimigos e aumentar seu peso para esmaga-los",
+   "Machvise, foi capaz de quebrar o osso de um gigante ao cair em cima dele com o pode",
+   "Seu preço é um pouco maior que a Kilo Kilo no Mi, pelo fato do usaurio conseguir ficar mais pesado"
+  ],
+  "first_appearance": "Episódio 667",
+  "destructive_power": 50,
+  "defense_rating": 5,
+  "speed_rating": 55,
+  "image_url": "https://i.imgur.com/R4PRlCe.jpeg",
+  "fighting_styles": [
+   "Melhor mobilidade",
+   "Combate bruto"
+  ]
+ },
+ {
+  "id": "pamu-pamu",
+  "name": "Pamu Pamu no Mi",
+  "japanese_name": "パムパムの実",
+  "type": "Paramecia",
+  "rarity": "Rara",
+  "power": "Rompimento",
+  "description": "Permite fazer objetos e partes do próprio corpo incharem e explodirem",
+  "current_user": "Gladius",
+  "previous_users": [],
+  "price": 620000000,
+  "available": false,
+  "keywords": [
+   "explosao",
+   "explosão",
+   "Paramecia",
+   "ruptura",
+   "inchar",
+   "explodir"
+  ],
+  "locations": [
+   "Dressrosa"
+  ],
+  "lore": "Gladius, foi um dos primeiros membros da família Donquixote",
+  "curiosities": [
+   "Diferente da Bomu Bomu, a Pamu Pamu no Mi permite explosões mais estratégicas e controladas, tornando o usuário mais eficiente em combate tático",
+   "Quando um objeto é inflado e explode, seus estilhaços são lançados em alta velocidade, podendo ser tão fatais quanto a explosão em si",
+   "O usuário pode inflar partes do próprio corpo até o limite, causando explosões diretas sem necessariamente se autodestruir",
+   "Em espaços confinados, a Pamu Pamu no Mi se torna extremamente mortal, já que explosões controladas e fragmentos ricocheteiam, reduzindo as chances de fuga do inimigo"
+  ],
+  "first_appearance": "Episódio 653",
+  "destructive_power": 78,
+  "defense_rating": 70,
+  "speed_rating": 22,
+  "image_url": "https://i.imgur.com/2yVmdy5.jpeg",
+  "fighting_styles": [
+   "Luta de longe",
+   "Combate bruto"
+  ]
+ },
+ {
+  "id": "zushi-zushi",
+  "name": "Zushi Zushi no Mi",
+  "japanese_name": "ズシズシの実",
+  "type": "Paramecia",
+  "rarity": "Mítica",
+  "power": "Gravidade",
+  "description": "Permite manipular forças gravitacionais",
+  "current_user": "Fujitora",
+  "previous_users": [],
+  "price": 2900000000,
+  "available": false,
+  "keywords": [
+   "gravidade",
+   "gravitacionais",
+   "Paramecia",
+   "pressão",
+   "pressao",
+   "esmagar"
+  ],
+  "locations": [
+   "Dressrosa"
+  ],
+  "lore": "Fujitora, se tornou um oficial da Marinha logo após Aokiji ser derrotado por Akainu e sair da Marinha",
+  "curiosities": [
+   "A Zushi Zushi no Mi é superior a Fuwa Fuwa no Mi, pois não apenas remove a gravidade dos objetos, mas controla, intensifica e direciona a força gravitacional, tornando seu poder muito mais ofensivo e opressivo",
+   "O usuário pode manipular a gravidade em grandes distâncias, sendo capaz de afetar áreas gigantescas e até ilhas inteiras com seu poder",
+   "A gravidade pode ser usada de forma defensiva, repelindo ataques e projéteis ao distorcer o espaço ao redor do usuário",
+   "O usuário pode atrair objetos com força extrema, incluindo meteoritos vindos do espaço sideral, transformando o céu em uma arma",
+   "O usuário pode remover a gravidade dos inimigos, fazendo com que flutuem e fiquem completamente vulneráveis, enquanto mantém sua própria gravidade normalmente, permitindo atacar, se mover e finalizar adversários sem resistência"
+  ],
+  "first_appearance": "Episódio 631",
+  "destructive_power": 92,
+  "defense_rating": 85,
+  "speed_rating": 77,
+  "image_url": "https://i.imgur.com/aCaZsC2.jpeg",
+  "fighting_styles": [
+   "Luta de longe",
+   "Combate bruto",
+   "Melhor mobilidade",
+   "Velocidade",
+   "Alta defesa"
+  ]
+ },
+ {
+  "id": "ori-ori",
+  "name": "Ori Ori no Mi",
+  "japanese_name": "オリオリの実",
+  "type": "Paramecia",
+  "rarity": "Rara",
+  "power": "Aprisionamento",
+  "description": "Permite imobilizar, restringir movimentos e neutralizar o oponente",
+  "current_user": "Hina",
+  "previous_users": [],
+  "price": 460000000,
+  "available": false,
+  "keywords": [
+   "aprisonar",
+   "aprisionamento",
+   "Paramecia",
+   "algemas",
+   "neutralizar",
+   "prisao",
+   "prisão"
+  ],
+  "locations": [
+   "Alabasta",
+   "Marineford"
+  ],
+  "lore": "Hina, adentrou a Marinha junto a Smoker, enquanto ela era um exemplo brilhante, Smoker era um encrenqueiro",
+  "curiosities": [
+   "Essa fruta tem duas utilizações, uma é quando Hina atravessa seu braço pelo oponente e cria um anel de ferro em volta dele, deixando-o imobilizado",
+   "A segunda é que ela pode criar barras de metal espessas com suas mãos, fazendo assim uma gaiola gigante para aprisionar inimigos",
+   "O metal criado com essa fruta é bem espesso, mas pode ser menos eficiente contra usuarios que possuam Haki do Armamento",
+   "Uma ótima fruta para ataques surpresas, ou contra inimigos que não conhecem sua funcionalidade"
+  ],
+  "first_appearance": "Episódio 130",
+  "destructive_power": 42,
+  "defense_rating": 76,
+  "speed_rating": 28,
+  "image_url": "https://i.imgur.com/u2ZQnDf.jpeg",
+  "fighting_styles": [
+   "Combate bruto",
+   "Alta defesa"
+  ]
+ },
+ {
+  "id": "shari-shari",
+  "name": "Shari Shari no Mi",
+  "japanese_name": "シャリシャリの実",
+  "type": "Paramecia",
+  "rarity": "Comum",
+  "power": "Rodas",
+  "description": "Permite transformar os membros em rodas",
+  "current_user": "Nenhum",
+  "previous_users": [
+   "Sharinguru"
+  ],
+  "price": 310000000,
+  "available": true,
+  "keywords": [
+   "rodas",
+   "roda",
+   "Paramecia",
+   "giro",
+   "girar",
+   "cortante",
+   "corte"
+  ],
+  "locations": [
+   "Enies Lobby"
+  ],
+  "lore": "Sharinguru, com o poder dessa fruta, ajudou a combater os chapéus de palha durante o Buster Call em Enies Lobby",
+  "curiosities": [
+   "Essa fruta permite o usuario transfomar seus braços e pernas em rodas giratórias cortantes",
+   "Essa fruta pode usada para locomoção em linha reta e superfícies planas, mas muito ruim em terrenos irregulares e curvas",
+   "Por mais que as rodas giratórias sejam cortantes, se provaram ser pouco efiente contra Franky que é um ciborgue, então pode-se denominar que essa fruta seja praticamente inútil contra usuarios que possuam Haki do Armamento",
+   "Seu formato e cor remetem muito a Yami Yami no mi",
+   "Disponível no mercado negro por 310 mihões de Berries"
+  ],
+  "first_appearance": "Episódio 310",
+  "destructive_power": 40,
+  "defense_rating": 32,
+  "speed_rating": 62,
+  "image_url": "https://i.imgur.com/TXSJSBX.jpeg",
+  "fighting_styles": [
+   "Melhor mobilidade"
+  ]
+ },
+ {
+  "id": "gir-giro",
+  "name": "Giro Giro no Mi",
+  "japanese_name": "ギロギロの実",
+  "type": "Paramecia",
+  "rarity": "Muito Rara",
+  "power": "Olhar",
+  "description": "Permite ver através de objetos sólidos e em grandes distâncias",
+  "current_user": "Viola",
+  "previous_users": [],
+  "price": 1250000000,
+  "available": false,
+  "keywords": [
+   "visao",
+   "visão",
+   "Paramecia",
+   "ler",
+   "mentes",
+   "ler mentes",
+   "distancia"
+  ],
+  "locations": [
+   "Dressrosa"
+  ],
+  "lore": "Quando Doflamingo roubou o trono de Dressrosa, ele concordou em poupar a vida de Viola, com a condição que ela entrasse para a família Donquixote",
+  "curiosities": [
+   "Além de permitir que o usuario veja através de objetos sólidos, ele pode ver através de vestimentas, sendo capaz de identificar armas escondidas, armadilhas ou intenções hostis instantaneamente",
+   "O grande poder dessa fruta, é que ela permite ver a mente e memória das pessoa, tornando-se impossível de mentir",
+   "Além disso, o usuario consegue enxergar a 4 mil quilômetros de distância, sendo capaz de detectar exércitos, frotas e ameaças muito antes de qualquer confronto começar",
+   "Viola demonstrou que também consegue usar essa fruta para combate, quando ela chora, consegue deixar suas lagrimas gigantes e em forma de baleias revestidas com Haki do Armamento, fazendo assim com elas esmaguem seus oponentes",
+   "Uma fruta que não é recomendada para batalhas, mas é sem dúvida uma das melhores para interrogatórios e investigação",
+   "Seu formato e cor, remetem bastante a Gomu Gomu no Mi"
+  ],
+  "first_appearance": "Episódio 630",
+  "destructive_power": 42,
+  "defense_rating": 38,
+  "speed_rating": 25,
+  "image_url": "https://i.imgur.com/4OmPdW5.jpeg",
+  "fighting_styles": []
+ },
+ {
+  "id": "uma-uma",
+  "name": "Uma Uma no Mi",
+  "japanese_name": "うまうまの実",
+  "type": "Zoan",
+  "rarity": "Comum",
+  "power": "Cavalo",
+  "description": "Permite que o usuario se transforme em um cavalo",
+  "current_user": "Pierre",
+  "previous_users": [],
+  "price": 170000000,
+  "available": false,
+  "keywords": [
+   "cavalo",
+   "transporte",
+   "Zoan",
+   "carga",
+   "transportes",
+   "cavalgar",
+   "coice"
+  ],
+  "locations": [
+   "Skypiea"
+  ],
+  "lore": "Pierre é um pássaro da ilha de Skypiea que comeu a fruta do cavalo, tornando-se uma espécie de pegasus",
+  "curiosities": [
+   "Uma fruta Zoan comum que permite que o usuario se torne um cavalo por inteiro ou um cavalo hibrido",
+   "Essa fruta é mais recomendada para tarefas do dia a dia, como: carga, transporte e tarefas auxiliares",
+   "Ela se destaca mais pela sua velocidade, que é acima de um humano comum"
+  ],
+  "first_appearance": "Episódio 153",
+  "destructive_power": 28,
+  "defense_rating": 40,
+  "speed_rating": 55,
+  "image_url": "https://i.imgur.com/v89a6HS.jpeg",
+  "fighting_styles": [
+   "Melhor mobilidade"
+  ]
+ },
+ {
+  "id": "uma-uma-pegasus",
+  "name": "Uma Uma no Mi, Modelo: Pegasus",
+  "japanese_name": "ウマウマの実 モデル：ペガサス",
+  "type": "Zoan",
+  "rarity": "Mítica",
+  "power": "Pegasus",
+  "description": "Permite que o usuario se transforme em um Pegasus",
+  "current_user": "Stronger",
+  "previous_users": [],
+  "price": 700000000,
+  "available": false,
+  "keywords": [
+   "cavalo",
+   "transporte",
+   "Zoan",
+   "carga",
+   "transportes",
+   "cavalgar",
+   "coice",
+   "velocidade"
+  ],
+  "locations": [
+   "Jaya",
+   "Ilha Banaro",
+   "Marineford"
+  ],
+  "lore": "Stronger, é o cavalo de Doc Q",
+  "curiosities": [
+   "Essa fruta concede praticamente as mesmas habilidades de um cavalo comum (Uma Uma no Mi), porém com um diferencial crucial: o usuário ganha asas, permitindo voo e mobilidade aérea",
+   "Apesar de ser classificada como uma Zoan Mítica, seus poderes são mais focados em locomoção e suporte, não apresentando habilidades destrutivas ou sobrenaturais comparáveis a outras zoans míticas",
+   "Seu verdadeiro potencial depende quase totalmente do usuário: em mãos experientes, o voo pode garantir vantagem estratégica, mas em combate direto ela oferece poucos recursos ofensivos por si só"
+  ],
+  "first_appearance": "Episódio 1063",
+  "destructive_power": 42,
+  "defense_rating": 48,
+  "speed_rating": 85,
+  "image_url": "https://i.imgur.com/3Hq31pf.jpeg",
+  "fighting_styles": [
+   "Melhor mobilidade",
+   "Velocidade"
+  ]
+ },
+ {
+  "id": "nui-nui",
+  "name": "Nui Nui no Mi",
+  "japanese_name": "ヌイヌイの実",
+  "type": "Paramecia",
+  "rarity": "Comum",
+  "power": "Costurar",
+  "description": "Permite que o usuario costurar literalmente qualquer coisa",
+  "current_user": "Leo",
+  "previous_users": [],
+  "price": 240000000,
+  "available": false,
+  "keywords": [
+   "costurar",
+   "costura",
+   "Paramecia",
+   "agulha"
+  ],
+  "locations": [
+   "Dressrosa"
+  ],
+  "lore": "Leo usou o poder dessa fruta para ajudar a reconquistar Dressrosa, junto aos Tontatta e os chapéus de palha",
+  "curiosities": [
+   "O usuário pode costurar qualquer tipo de objeto ou superfície, incluindo pessoas, roupas, armas e até partes do ambiente, desde que consiga alcançar o alvo",
+   "Apesar do poder da fruta, o usuário precisa carregar uma agulha para usar a habilidade, sem ela, a Nui Nui no Mi simplesmente não funciona",
+   "A fruta tende a ser pouco eficaz contra adversários com Haki do Armamento, já que o Haki pode resistir ou anular a costura direta no corpo",
+   "Leo tira grande vantagem dessa fruta por ser um Tontatta: pequeno, extremamente rápido e difícil de detectar. Em um usuário humano comum, a fruta pode se tornar bem menos eficiente",
+   "O verdadeiro potencial da Nui Nui no Mi está em captura, sabotagem e suporte, sendo muito mais perigosa em emboscadas do que em combates diretos"
+  ],
+  "first_appearance": "Episódio 641",
+  "destructive_power": 38,
+  "defense_rating": 22,
+  "speed_rating": 48,
+  "image_url": "https://i.imgur.com/XvzvnWP.jpeg",
+  "fighting_styles": []
+ },
+ {
+  "id": "chiyu-chiyu",
+  "name": "Chiyu Chiyu no Mi",
+  "japanese_name": "チユチユの実",
+  "type": "Paramecia",
+  "rarity": "Muito Rara",
+  "power": "Curar",
+  "description": "Permite curar instantaneamente quaisquer lesões de qualquer ser vivo",
+  "current_user": "Mansherry",
+  "previous_users": [],
+  "price": 780000000,
+  "available": false,
+  "keywords": [
+   "curar",
+   "cura",
+   "Paramecia",
+   "sarar",
+   "restaurar",
+   "restauração",
+   "restauracao"
+  ],
+  "locations": [
+   "Dressrosa"
+  ],
+  "lore": "Mansherry, usou essa fruta para curar todo o povo de Dressrosa",
+  "curiosities": [
+   "A Chiyu Chiyu no Mi permite curar ferimentos graves instantaneamente, mas o processo consome a energia vital do usuário, tornando o uso excessivo extremamente perigoso",
+   "Mesmo sendo uma fruta sem poder ofensivo, ela é considerada uma das mais valiosas em guerras, pois um único usuário pode manter um exército inteiro lutando",
+   "Mansherry é a usuária perfeita dessa fruta: por ser uma Tontatta pequena e veloz, consegue alcançar aliados feridos rapidamente, algo que um humano comum teria muito mais dificuldade em fazer",
+   "A alta defesa da fruta não se deve por resistência física, mas sim pelo fato de poder curar ferimentos instantaneamente"
+  ],
+  "first_appearance": "Episódio 714",
+  "destructive_power": 18,
+  "defense_rating": 85,
+  "speed_rating": 25,
+  "image_url": "https://i.imgur.com/Am0i0iR.jpeg",
+  "fighting_styles": [
+   "Alta defesa"
+  ]
+ },
+ {
+  "id": "mushi-mushi-kabuto",
+  "name": "Mushi Mushi no Mi, Modelo: Kabutomushi",
+  "japanese_name": "ムシムシの実 モデル：カブトムシ",
+  "type": "Zoan",
+  "rarity": "Comum",
+  "power": "Besouro-Rinoceronte",
+  "description": "Permite que o usuario se transforme em um besouro-rinoceronte",
+  "current_user": "Kabu",
+  "previous_users": [],
+  "price": 85000000,
+  "available": false,
+  "keywords": [
+   "besouro",
+   "besouro-rinoceronte",
+   "Zoan",
+   "rinoceronte"
+  ],
+  "locations": [
+   "Dressrosa"
+  ],
+  "lore": "Kabu, usou o poder dessa fruta para ajudar a reconquistar Dressrosa, junto aos Tontattas e os chapéus de palha",
+  "curiosities": [
+   "Uma Zoan comum que permite que o usuario se torne um besouro-rinoceronte por completo, ou uma forma hibrida",
+   "Apesar de ser uma Zoan de inseto, a fruta não reduz o tamanho do usuário, um humano continua com porte humano, apenas adquirindo características de um besouro-rinoceronte",
+   "Kabu tira muito mais proveito dessa fruta por ser um Tontatta, já que seu corpo pequeno e leve faz com que o voo, a força proporcional e a mobilidade sejam muito mais eficientes do que em um humano comum",
+   "O exoesqueleto do besouro oferece resistência natural, permitindo ao usuário suportar impactos físicos maiores, mesmo sendo uma Zoan considerada simples e de baixo poder ofensivo"
+  ],
+  "first_appearance": "Episódio 648",
+  "destructive_power": 22,
+  "defense_rating": 47,
+  "speed_rating": 18,
+  "image_url": "https://i.imgur.com/lTdX54c.jpeg",
+  "fighting_styles": []
+ },
+ {
+  "id": "mushi-mushi-suzume",
+  "name": "Mushi Mushi no Mi, Modelo: Suzumebachi",
+  "japanese_name": "ムシムシの実 モデル：雀蜂",
+  "type": "Zoan",
+  "rarity": "Comum",
+  "power": "Vespa",
+  "description": "Permite que o usuario se transforme em uma vespa",
+  "current_user": "Bian",
+  "previous_users": [],
+  "price": 90000000,
+  "available": false,
+  "keywords": [
+   "vespa",
+   "voar",
+   "Zoan",
+   "ferrão",
+   "ferrao"
+  ],
+  "locations": [
+   "Dressrosa"
+  ],
+  "lore": "Bian, usou o poder dessa fruta para ajudar a reconquistar Dressrosa, junto aos Tontattas e os chapéus de palha",
+  "curiosities": [
+   "Uma Zoan comum que permite que o usuario se torne uma vespa por completo, ou uma forma hibrida",
+   "Assim como a Mushi Mushi no Mi, Modelo: Kabutomushi, Um humano que consome essa fruta não encolhe até o tamanho de uma vespa, mantendo seu porte original mesmo na forma transformada",
+   "O usuário ganha um segundo par de braços e um ferrão, que podem ser usados para ataques rápidos, intimidação ou apoio em combate",
+   "Bian possui grande vantagem com essa Akuma no Mi, pois por ser uma Tontatta pequena e ágil, consegue explorar ao máximo a velocidade e a mobilidade aérea da fruta"
+  ],
+  "first_appearance": "Episódio 648",
+  "destructive_power": 25,
+  "defense_rating": 12,
+  "speed_rating": 55,
+  "image_url": "https://i.imgur.com/g7xhIq0.jpeg",
+  "fighting_styles": []
+ },
+ {
+  "id": "susu-susu",
+  "name": "Susu Susu no Mi",
+  "japanese_name": "ススススの実",
+  "type": "Logia",
+  "rarity": "Muito Rara",
+  "power": "Fuligem",
+  "description": "Permite criar, controlar e transformar seu corpo em fuligem à vontade",
+  "current_user": "Karasu",
+  "previous_users": [],
+  "price": 2300000000,
+  "available": false,
+  "keywords": [
+   "fuligem",
+   "corvos",
+   "Logia",
+   "preto",
+   "preta",
+   "voar",
+   "espionar",
+   "espionagem"
+  ],
+  "locations": [
+   "Base do Exercito Revolucionário"
+  ],
+  "lore": "Karasu, com a ajuda dessa fruta, ajudou o exercito revolucionário",
+  "curiosities": [
+   "Uma Logia que permite o usuario transformar o seu corpo em fuligem, Karasu molda essa fuligem para parecer corvos",
+   "Os corvos de fuligem criados por Karasu voam em alta velocidade e podem transmitir informações para aliados",
+   "Os corvos também podem ser usados para combate, desarmando diversos inimigos em massa e cada corvo é capaz de carregar uma pessoa de porte médio nas costas",
+   "Uma excelente fruta para espionagem, por conta da fuligem em forma de corvos e para locomoção também, sendo uma das Logias mais velozes"
+  ],
+  "first_appearance": "Episódio 648",
+  "destructive_power": 78,
+  "defense_rating": 85,
+  "speed_rating": 89,
+  "image_url": "https://i.imgur.com/F4yYXEo.jpeg",
+  "fighting_styles": [
+   "Luta de longe",
+   "Melhor mobilidade",
+   "Alta defesa",
+   "Velocidade",
+   "Controle elemental"
+  ]
+ },
+ {
+  "id": "zou-zou-mamute",
+  "name": "Zou Zou no Mi, Modelo: Mamute",
+  "japanese_name": "ゾウゾウの実 モデル：マンモス",
+  "type": "Zoan",
+  "rarity": "Muito Rara",
+  "power": "Mamute",
+  "description": "Permite que o usuario se torne um Mamute",
+  "current_user": "Jack",
+  "previous_users": [],
+  "price": 1300000000,
+  "available": false,
+  "keywords": [
+   "mamute",
+   "ancestral",
+   "Zoan",
+   "pelos",
+   "tromba",
+   "marfim",
+   "presas",
+   "presas de marfim"
+  ],
+  "locations": [
+   "Dressrosa",
+   "Zou",
+   "Wano"
+  ],
+  "lore": "Jack se tornou subordinado de Kaido com ajuda dessa fruta. Tempos depois ele devastou Zou em busca de Raizo",
+  "curiosities": [
+   "Essa fruta permite que o usuario se torne um Mamute por completo ou uma forma hibrida",
+   "Possui um alto poder destrutivo e defesa por conta de sua pele extremamente grossa, porem deixa a desejar na questão de mobilidade",
+   "Jack, consegue destruir edifícios com muita facilidade usando suas presas de marfim e tromba",
+   "Uma fruta muito útil em baixas temperaturas, por conta de seus pelos grossos",
+   "Na forma híbrida, Jack pode empunhar suas próprias presas de marfim e desembainhá-las, transformando-as em duas lâminas afiadas para combate corpo a corpo"
+  ],
+  "first_appearance": "Episódio 757",
+  "destructive_power": 86,
+  "defense_rating": 88,
+  "speed_rating": 28,
+  "image_url": "https://i.imgur.com/5LPPUOq.jpeg",
+  "fighting_styles": [
+   "Alta defesa",
+   "Combate bruto"
+  ]
+ },
+ {
+  "id": "uo-uo-seiryu",
+  "name": "Uo Uo no Mi, Modelo: Seiryu",
+  "japanese_name": "ウオウオの実 モデル：セイリュウ",
+  "type": "Zoan",
+  "rarity": "Única",
+  "power": "Dragão Azura",
+  "description": "Permite que o usuario se torne um Dragão Azura",
+  "current_user": "Kaido",
+  "previous_users": [],
+  "price": 5000000000,
+  "available": false,
+  "keywords": [
+   "dragao",
+   "dragão",
+   "Zoan",
+   "escamas",
+   "azul",
+   "fogo"
+  ],
+  "locations": [
+   "Novo Mundo",
+   "Wano"
+  ],
+  "lore": "Kaido, se tornou um dos 4 imperadores graças a essa fruta",
+  "curiosities": [
+   "Essa fruta permite que o usuario se torne um Dragão Azura por completo ou uma forma hibrida",
+   "Na forma de dragão, Kaido pode cuspir fogo, liberar relâmpagos ao rugir, lançar lâminas de vento invisíveis ao soprar e criar furacões gigantes apenas girando seu corpo no ar",
+   "O usuário pode criar nuvens flamejantes colossais, usadas para se mover livremente pelos céus, sendo essas nuvens poderosas o suficiente para erguer uma ilha inteira do mar",
+   "Quando transformado por completo, o dragão gerado por essa fruta atinge dimensões equivalentes a uma pequena cidade, dominando completamente o campo de batalha",
+   "A pele coberta por escamas de dragão concede uma defesa absurda, tornando o usuário praticamente imune a ataques convencionais e extremamente resistente até mesmo contra haki avançado",
+   "Mesmo em sua forma híbrida, o usuário mantém força, resistência e poder destrutivo em níveis monstruosos, combinando técnica de combate com poder bruto de um dragão lendário",
+   "A Uo Uo no Mi, Modelo: Seiryu é considerada uma das Akuma no Mi mais perigosas do mundo, capaz de transformar um único usuário em uma calamidade capaz de mudar o destino de guerras inteiras"
+  ],
+  "first_appearance": "Episódio 912",
+  "destructive_power": 98,
+  "defense_rating": 99,
+  "speed_rating": 78,
+  "image_url": "https://i.imgur.com/CtMtsig.jpeg",
+  "fighting_styles": [
+   "Alta defesa",
+   "Combate bruto",
+   "Luta de longe",
+   "Melhor mobilidade",
+   "Velocidade"
+  ]
+ },
+ {
+  "id": "jake-jake",
+  "name": "Jake Jake no Mi",
+  "japanese_name": "ジェイクジェイクの実",
+  "type": "Paramecia",
+  "rarity": "Rara",
+  "power": "Jaqueta",
+  "description": "Permite a ele ser vestido por qualquer humano, animal ou monstro",
+  "current_user": "Kelly Funk",
+  "previous_users": [],
+  "price": 430000000,
+  "available": false,
+  "keywords": [
+   "jaqueta",
+   "vestido",
+   "Paramecia",
+   "vestimenta",
+   "roupa"
+  ],
+  "locations": [
+   "Dressrosa"
+  ],
+  "lore": "Kelly, lutou ao lado de seu irmão Bobby no Coliseu Corrida",
+  "curiosities": [
+   "Essa fruta da a capacidade do usuario literalmente virar um casaco para que os outros possam vesti-lo",
+   "Se não houver alguém para vestir o \"casaco\" essa fruta se torna inútil",
+   "Ao vestir o casaco as forças de ambos os usuarios se juntam, porem se quem estiver usando o \"casco\" for derrotado, o usuario da fruta também é",
+   "Quem assume o controle do corpo é quem está vestindo a roupa e não o usuario da fruta",
+   "Uma fruta útil para momentos em que ambos os usuarios estão encurralados, ou contra adversários que não conhecem essa fruta"
+  ],
+  "first_appearance": "Episódio 645",
+  "destructive_power": 45,
+  "defense_rating": 40,
+  "speed_rating": 30,
+  "image_url": "https://i.imgur.com/C1PKXpu.png",
+  "fighting_styles": [
+   "Combate bruto"
+  ]
+ },
+ {
+  "id": "nagi-nagi",
+  "name": "Nagi Nagi no Mi",
+  "japanese_name": "ナギナギの実",
+  "type": "Paramecia",
+  "rarity": "Rara",
+  "power": "Silêncio",
+  "description": "Permite criar um campo onde ele pode controlar e anular os sons",
+  "current_user": "Nenhum",
+  "previous_users": [
+   "Rosinante (Corazon)"
+  ],
+  "price": 520000000,
+  "available": true,
+  "keywords": [
+   "Silêncio",
+   "Silencio",
+   "Paramecia",
+   "som",
+   "sons",
+   "barulho",
+   "anular",
+   "furtivo",
+   "furtividade"
+  ],
+  "locations": [
+   "Ilha Minion"
+  ],
+  "lore": "Corazon, usou o poder dessa fruta para roubar a Ope Ope no Mi",
+  "curiosities": [
+   "Essa fruta da a capacidade do usuario anular literalmente todos os sons do ambiente que passa, isso inclui sons de batimento cardiacos, sopros, janelas quebradas etc",
+   "Com um estalar de dedos o usuario pode criar uma bolha anti som, assim todos que estiverem do lado de fora da bolha não escutaram nenhum som vindo de dentro da bolha",
+   "Uma fruta que definitivamente não dá vantagem em batalhas, mas é uma das mais úteis para espionagem, infiltração, ataques furtivos, roubos e sequestros",
+   "Seu formato e cor remetem bastante a Gomu Gomu no Mi",
+   "Disponível no mercado negro por 520 milhões de Berries"
+  ],
+  "first_appearance": "Episódio 703",
+  "destructive_power": 25,
+  "defense_rating": 30,
+  "speed_rating": 35,
+  "image_url": "https://i.imgur.com/4gf14oG.jpeg",
+  "fighting_styles": []
+ },
+ {
+  "id": "fude-fude",
+  "name": "Fude Fude no Mi",
+  "japanese_name": "フデフデの実",
+  "type": "Paramecia",
+  "rarity": "Rara",
+  "power": "Desenhos",
+  "description": "Permite criar tinta e fazer imagens criadas com essa tinta assumirem uma forma tridimensional e animada",
+  "current_user": "Kanjuro",
+  "previous_users": [],
+  "price": 525000000,
+  "available": false,
+  "keywords": [
+   "desenho",
+   "desenhos",
+   "Paramecia",
+   "tinta",
+   "tridimensional",
+   "animado",
+   "animada"
+  ],
+  "locations": [
+   "Dressrosa"
+  ],
+  "lore": "Orochi, um dos parentes de Kanjuro, deu essa fruta de presente a ele",
+  "curiosities": [
+   "Qualquer coisa que o usuario desenhar com essa fruta, se torna tridimensional e ganha vida",
+   "O poder real dessa fruta depende totalmente dos talentos artísticos do usuario, pois se os desenhos forem realistas, o resultado final (animado) também será realista",
+   "Um exemplo é quando Kanjuro faz um desenho mal feito de um pássaro. Quando o pássaro se tornou animado ele mal conseguia voar",
+   "Assim como o usuario da Nui Nui no mi precisa carregar uma agulha para costurar as coisas, o usuario da Fude Fude no mi precisa carregar um pincel para fazer os desenhos, do contrario a fruta se torna inútil",
+   "Essa fruta pode ser muito útil para construir escadas, pontes, armas simples, mas tudo depende da criatividade e talento do usuario"
+  ],
+  "first_appearance": "Episódio 691",
+  "destructive_power": 40,
+  "defense_rating": 35,
+  "speed_rating": 30,
+  "image_url": "https://i.imgur.com/P8gEKWn.jpeg",
+  "fighting_styles": [
+   "Melhor mobilidade",
+   "Combate bruto"
+  ]
+ },
+ {
+  "id": "maki-maki",
+  "name": "Maki Maki no Mi",
+  "japanese_name": "マキマキの実",
+  "type": "Paramecia",
+  "rarity": "Rara",
+  "power": "Pergaminhos",
+  "description": "Permite criar e manipular pergaminhos",
+  "current_user": "Raizo",
+  "previous_users": [],
+  "price": 440000000,
+  "available": false,
+  "keywords": [
+   "pergaminho",
+   "pergaminhos",
+   "Paramecia",
+   "armazena",
+   "armazenar"
+  ],
+  "locations": [
+   "Zou",
+   "Wano"
+  ],
+  "lore": "Raizo, foi parar em Zou depois de se separar de kin´emon e Kanjuro. Mais tarde a tribo Mink o escondeu de Jack",
+  "curiosities": [
+   "A Maki Maki no Mi permite armazenar ataques e objetos dentro de pergaminhos, devolvendo-os depois exatamente como foram recebidos",
+   "O verdadeiro poder da fruta está na preparação: quanto mais pergaminhos prontos o usuário tiver antes da luta, mais perigoso ele se torna",
+   "Apesar de não aumentar força ou velocidade, a fruta é extremamente eficaz contra inimigos imprudentes, que acabam sendo derrotados pelo próprio ataque"
+  ],
+  "first_appearance": "Episódio 1073",
+  "destructive_power": 42,
+  "defense_rating": 70,
+  "speed_rating": 25,
+  "image_url": "https://i.imgur.com/9jeCjNV.jpeg",
+  "fighting_styles": [
+   "Alta defesa",
+   "Combate bruto",
+   "Luta de longe"
+  ]
+ },
+ {
+  "id": "fuka-fuka",
+  "name": "Fuka Fuka no Mi",
+  "japanese_name": "フカフカの実",
+  "type": "Paramecia",
+  "rarity": "Comum",
+  "power": "vestimentas",
+  "description": "Permite criar vestimentas a partir de objetos simples",
+  "current_user": "Kin´emon",
+  "previous_users": [],
+  "price": 120000000,
+  "available": false,
+  "keywords": [
+   "roupa",
+   "roupas",
+   "Paramecia",
+   "vestimenta",
+   "vestimentas",
+   "trajes",
+   "traje"
+  ],
+  "locations": [
+   "Punk Hazard",
+   "Dressrosa",
+   "Zou",
+   "Wano"
+  ],
+  "lore": "Kin´emon, foi a busca de Momonosuke depois de ele ter sido capturado e levado a Punk Hazard",
+  "curiosities": [
+   "Essa fruta permite criar todo tipo de traje e vestimenta, como: roupas comuns, agasalhos, armaduras, fantasias etc",
+   "As roupas podem ser criadas colocando uma pedra ou folha acima da cabeça e com um comando do usuario",
+   "Uma fruta inútil para combate, mas se destaca em questão de infiltrações, fugas, missões furtivas etc",
+   "Após o usuarios e / ou pessoas com os trajes retirarem as roupas, elas somem automaticamente"
+  ],
+  "first_appearance": "Episódio 588",
+  "destructive_power": 10,
+  "defense_rating": 23,
+  "speed_rating": 24,
+  "image_url": "https://i.imgur.com/renQSsW.jpeg",
+  "fighting_styles": []
+ },
+ {
+  "id": "sara-sara-axolote",
+  "name": "Sara Sara no Mi, Modelo: Axolote",
+  "japanese_name": "さらさらの実 モデロ：アホローテ",
+  "type": "Zoan",
+  "rarity": "Comum",
+  "power": "Axolote",
+  "description": "Permite o usuario se transformar em um axolote",
+  "current_user": "Nenhum",
+  "previous_users": [
+   "Smiley"
+  ],
+  "price": 40000000,
+  "available": true,
+  "keywords": [
+   "axalote",
+   "fraco",
+   "Zoan",
+   "fraca"
+  ],
+  "locations": [
+   "Punk Hazard"
+  ],
+  "lore": "Essa fruta foi comida por Smiley, uma criatura criada por Caesar Clown, mais tarde ela foi morta ao comer um doce envenenado especial",
+  "curiosities": [
+   "Essa fruta permite o usuario se transformar em um axolote por completo ou uma forma hibrida",
+   "Mesmo que um usuario consiga se transformar em um animal aquático, ele NÃO ganha a capacidade de nadar",
+   "Mesmo sendo uma Zoan, os ganhos físicos são mínimos, oferecendo apenas uma resistência corporal levemente maior que a de um humano comum",
+   "O seu formato é identico a Hito Hito no Mi, Modelo: Daibutsu, se diferenciando apenas pela cor",
+   "Uma das frutas mais baratas, estando disponível no mercado negro por 40 milhões de Berries"
+  ],
+  "first_appearance": "Episódio 594",
+  "destructive_power": 2,
+  "defense_rating": 6,
+  "speed_rating": 9,
+  "image_url": "https://i.imgur.com/aFTbbZC.jpeg",
+  "fighting_styles": []
+ },
+ {
+  "id": "mira-mira",
+  "name": "Mira Mira no Mi",
+  "japanese_name": "ミラミラの実",
+  "type": "Paramecia",
+  "rarity": "Muito Rara",
+  "power": "Espelhos",
+  "description": "Permite o usuario criar e manipular espelhos",
+  "current_user": "Charlotte Brûlée",
+  "previous_users": [],
+  "price": 1015000000,
+  "available": false,
+  "keywords": [
+   "espelho",
+   "espelhos",
+   "Paramecia",
+   "dimensão",
+   "dimensao",
+   "absorver",
+   "refletir"
+  ],
+  "locations": [
+   "Whole Cake"
+  ],
+  "lore": "Brûlée, usou essa fruta para tentar deter os chapéus de palha em Whole Cake",
+  "curiosities": [
+   "Essa fruta permite que o usuario crie e manipule qualquer espelho existente e / ou criado por ele",
+   "O usuario tem acesso a uma dimensão própria da fruta, chamado de \"Mirro-World\" que é possível acessar ao passar por qualquer espelho",
+   "Foi demonstrado que o usuario consegue transformar animais em \"cópias\", imagens espelhadas de diferentes pessoas",
+   "Ao que parece, o usuario pode usar seus espelhos para refletir os ataques contra seus oponentes, semelhante a Maki Maki no Mi",
+   "Aparente o usuario também consegue refletir as habilidades de Akuma no Mi",
+   "Uma fruta que não foi feita para combate bruto, mas é ótima para fugas inesperadas, ataques furtivos, defesa de ataques a longa distencia, melhor mobilidade no campo de batalha etc"
+  ],
+  "first_appearance": "Episódio 790",
+  "destructive_power": 60,
+  "defense_rating": 75,
+  "speed_rating": 80,
+  "image_url": "https://i.imgur.com/7jkHKwu.jpeg",
+  "fighting_styles": [
+   "Melhor mobilidade",
+   "Alta defesa",
+   "Velocidade"
+  ]
+ },
+ {
+  "id": "bisu-bisu",
+  "name": "Bisu Bisu no Mi",
+  "japanese_name": "ビスビスの実",
+  "type": "Paramecia",
+  "rarity": "Muito Rara",
+  "power": "Biscoitos",
+  "description": "Permite gerar e manipular biscoitos à vontade",
+  "current_user": "Charlotte Cracker",
+  "previous_users": [],
+  "price": 1600000000,
+  "available": false,
+  "keywords": [
+   "biscoito",
+   "biscoitos",
+   "Paramecia",
+   "exercito",
+   "defesa",
+   "soldado",
+   "soldados"
+  ],
+  "locations": [
+   "Whole Cake"
+  ],
+  "lore": "Cracker, usou essa fruta para tentar deter os chapéus de palha em Whole Cake",
+  "curiosities": [
+   "Com essa fruta o usuario consegue criar soldados biscoitos que são incrivelmente resistentes, que foram capazes que aguentar os socos de Luffy no Gear 2 e 3",
+   "O usuario pode fazer quantos soldados biscoitos quiser apenas batendo as mãos, criando-se assim um exercito inteiro com rapidez e facilidade",
+   "Além de uma alta resistência, os soldados biscoito também possuem um alto poder de ataque, sendo capazes de usar até mesmo o Haki do Armamento (caso o usuario possua) para atacar seus oponentes",
+   "Também é possível que o usuario habite dentro dos soldados, usando-os de armadura e ficando menos vulnerável",
+   "Uma fruta fraca em ambientes úmidos e / ou durante a chuva, pois os biscoitos ficam molhados e perdem a sua alta durabilidade",
+   "Cracker, foi capaz de gerar soldados bicoito a noite inteira para brigar com Luffy"
+  ],
+  "first_appearance": "Episódio 796",
+  "destructive_power": 84,
+  "defense_rating": 92,
+  "speed_rating": 40,
+  "image_url": "https://i.imgur.com/P1UfTmL.jpeg",
+  "fighting_styles": [
+   "Combate bruto",
+   "Alta defesa"
+  ]
+ },
+ {
+  "id": "pero-pero",
+  "name": "Pero Pero no Mi",
+  "japanese_name": "ペロペロの実",
+  "type": "Paramecia",
+  "rarity": "Muito Rara",
+  "power": "Doces",
+  "description": "Permite criar e manipular doces",
+  "current_user": "Charlotte Perospero",
+  "previous_users": [],
+  "price": 1250000000,
+  "available": false,
+  "keywords": [
+   "doce",
+   "doces",
+   "Paramecia",
+   "imobilizar",
+   "defesa",
+   "caramelo"
+  ],
+  "locations": [
+   "Whole Cake"
+  ],
+  "lore": "Perospero, usou essa fruta para tentar deter os chapéus de palha em Whole Cake",
+  "curiosities": [
+   "Essa fruta permite o usuario criar e manipular doces a vontade",
+   "O doce criado pelo usuario é incrivelmente duro, sendo capaz de segurar até mesmo um návio inteiro",
+   "Uma fruta muito boa em questão de mobilidade, pois o usuario consegue criar escadas, rampas ou pontes de doce",
+   "O usuario consegue imobilizar seus inimigos usando o doce, e depois fazer com que o doce percorra seus corpos até infiltrar por suas bocas ou narinas, fazendo com eles morram asfixiados ou morram com doce em seus orgãos",
+   "Perospero, demonstrou que consegue usar seu doce para atravessar o oceano, fazendo uma espécie criatura feita de caramelo endurecido que conseguia flutuar na água",
+   "Ele também consegue usar o doce para criar armas e foi capaz de criar até mesmo um braço doce depois de perde-lo",
+   "Uma fruta que perde para o fogo / calor, pois seu doce não consegue endurecer"
+  ],
+  "first_appearance": "Episódio 811",
+  "destructive_power": 82,
+  "defense_rating": 85,
+  "speed_rating": 71,
+  "image_url": "https://i.imgur.com/hoCZFZs.jpeg",
+  "fighting_styles": [
+   "Combate bruto",
+   "Alta defesa",
+   "Luta de longe",
+   "Melhor mobilidade"
+  ]
+ },
+ {
+  "id": "bata-bata",
+  "name": "Bata Bata no Mi",
+  "japanese_name": "バタバタの実",
+  "type": "Paramecia",
+  "rarity": "Muito Rara",
+  "power": "Doces",
+  "description": "Permite criar e manipular Manteiga",
+  "current_user": "Charlotte Galette",
+  "previous_users": [],
+  "price": 325000000,
+  "available": false,
+  "keywords": [
+   "Manteiga",
+   "substância",
+   "Paramecia",
+   "imobilizar",
+   "substancia"
+  ],
+  "locations": [
+   "Whole Cake"
+  ],
+  "lore": "Galette, usou essa fruta para tentar deter os chapéus de palha em Whole Cake",
+  "curiosities": [
+   "Essa fruta permite o usuario criar e manipular Mateiga",
+   "Foi demonstrado que o usuario é capaz de usar a manteiga para imobilizar seus inimigos",
+   "Assim como a Pero Pero no Mi, a Bata Bata no Mi perde o calor, impossibilitando a manteiga de enrijecer",
+   "Porem em ambientes frios / gelados, a fruta se torna um pouco mais eficaz, pois neles a manteiga se endurece mais rápido"
+  ],
+  "first_appearance": "Episódio 811",
+  "destructive_power": 47,
+  "defense_rating": 53,
+  "speed_rating": 25,
+  "image_url": "https://i.imgur.com/x7Rqqks.jpeg",
+  "fighting_styles": [
+   "Luta de longe"
+  ]
+ },
+ {
+  "id": "boku-boku",
+  "name": "Boku Boku no Mi",
+  "japanese_name": "ボクボクの実",
+  "type": "Paramecia",
+  "rarity": "Rara",
+  "power": "Livros",
+  "description": "Permite manipular Livros",
+  "current_user": "Charlotte Mont-d´Or",
+  "previous_users": [],
+  "price": 475000000,
+  "available": false,
+  "keywords": [
+   "livro",
+   "livros",
+   "Paramecia",
+   "mundo",
+   "ilusao",
+   "ilusão",
+   "aprisionar",
+   "aprisionamento"
+  ],
+  "locations": [
+   "Whole Cake"
+  ],
+  "lore": "Mont-d´Or, usou essa fruta para tentar deter os chapéus de palha em Whole Cake",
+  "curiosities": [
+   "O usuário pode colocar inimigos sob a ilusão de estarem dentro do cenário de um livro, com um livro aberto pairando sobre eles habilidade conhecida como \"Mundo dos Livros\"",
+   "Os livros podem voar livremente, permitindo que o usuário os utilize como plataformas ou apoio para os pés, aumentando sua mobilidade no campo de batalha",
+   "É possível aprisionar pessoas inteiras dentro dos livros, como foi demonstrado quando Luffy e Nami foram capturados por essa habilidade",
+   "A fruta possui uma grande vulnerabilidade ao fogo, já que os livros podem ser facilmente queimados e destruídos",
+   "A Buku Buku no Mi se destaca por vencer batalhas sem trocar golpes, neutralizando inimigos por controle mental e aprisionamento em vez de força bruta"
+  ],
+  "first_appearance": "Episódio 810",
+  "destructive_power": 45,
+  "defense_rating": 50,
+  "speed_rating": 65,
+  "image_url": "https://i.imgur.com/LUiUU9b.jpeg",
+  "fighting_styles": [
+   "Melhor mobilidade",
+   "Luta de longe"
+  ]
+ },
+ {
+  "id": "kuri-kuri",
+  "name": "Kuri Kuri no Mi",
+  "japanese_name": "クリクリの実",
+  "type": "Paramecia",
+  "rarity": "Rara",
+  "power": "Creme",
+  "description": "Permite gerar e manipular grandes quantidades de creme",
+  "current_user": "Nenhum",
+  "previous_users": [
+   "Charlotte Opera"
+  ],
+  "price": 600000000,
+  "available": true,
+  "keywords": [
+   "creme",
+   "queimar",
+   "Paramecia",
+   "queimadura",
+   "açucar",
+   "acucar"
+  ],
+  "locations": [
+   "Whole Cake"
+  ],
+  "lore": "Opera, usou essa fruta para tentar deter os chapéus de palha em Whole Cake",
+  "curiosities": [
+   "O açúcar concentrado do creme pode causar queimaduras químicas quando entra em contato direto com a pele, funcionando de forma parecida com uma corrosão lenta",
+   "O usuário pode gerar e controlar o creme constantemente, mantendo o corpo sempre coberto, o que garante proteção contínua e pressão constante no combate",
+   "O creme pode imobilizar inimigos com facilidade, envolvendo corpos inteiros e dificultando movimentos, respiração e reação",
+   "Apesar de parecer inofensiva à primeira vista, a fruta se torna extremamente perigosa em lutas prolongadas, onde o acúmulo de creme vira uma vantagem decisiva",
+   "Disponível no mercado negro por 600 milhões de Berries"
+  ],
+  "first_appearance": "Episódio 810",
+  "destructive_power": 65,
+  "defense_rating": 64,
+  "speed_rating": 50,
+  "image_url": "https://i.imgur.com/WYw2KZz.jpeg",
+  "fighting_styles": [
+   "Melhor mobilidade",
+   "Combate bruto"
+  ]
+ },
+ {
+  "id": "shibo-shibo",
+  "name": "Shibo Shibo no Mi",
+  "japanese_name": "シボシボの実",
+  "type": "Paramecia",
+  "rarity": "Muito Rara",
+  "power": "Espremer",
+  "description": "Permite transmitir e remover líquidos de pessoas e objetos",
+  "current_user": "Charlotte Smoothie",
+  "previous_users": [],
+  "price": 710000000,
+  "available": false,
+  "keywords": [
+   "espremer",
+   "espreme",
+   "Paramecia",
+   "líquidos",
+   "liquidos",
+   "líquido",
+   "liquido",
+   "torcer",
+   "suco"
+  ],
+  "locations": [
+   "Whole Cake"
+  ],
+  "lore": "Smoothie, usou essa fruta para tentar deter os chapéus de palha em Whole Cake",
+  "curiosities": [
+   "Além de drenar líquidos de pessoas e objetos, a fruta permite absorver esses líquidos no próprio corpo, aumentando tamanho, peso e força temporariamente",
+   "Os líquidos acumulados podem ser liberados em rajadas concentradas, funcionando como projéteis de alto impacto",
+   "A capacidade de retirar líquidos do corpo permite extrair venenos ou toxinas, como Smoothie fez ao retirar o veneno de Reiju",
+   "Quanto mais líquido disponível ao redor, mais perigosa a fruta se torna, transformando o ambiente em munição"
+  ],
+  "first_appearance": "Episódio 812",
+  "destructive_power": 77,
+  "defense_rating": 49,
+  "speed_rating": 40,
+  "image_url": "https://i.imgur.com/KENtcrh.jpeg",
+  "fighting_styles": [
+   "Luta de longe",
+   "Combate bruto",
+   "Alta defesa"
+  ]
+ },
+ {
+  "id": "memo-memo",
+  "name": "Memo Memo no Mi",
+  "japanese_name": "メモメモの実",
+  "type": "Paramecia",
+  "rarity": "Rara",
+  "power": "Manipulação de memórias",
+  "description": "Permite manipular, substituir excluir qualquer memória de qualquer pessoa",
+  "current_user": "Charlotte Pudding",
+  "previous_users": [],
+  "price": 530000000,
+  "available": false,
+  "keywords": [
+   "memória",
+   "memoria",
+   "Paramecia",
+   "memórias",
+   "memorias",
+   "alterar",
+   "manipular",
+   "excluir",
+   "substituir"
+  ],
+  "locations": [
+   "Whole Cake"
+  ],
+  "lore": "Pudding usou o poder dessa fruta para alterar as memórias de Reiju",
+  "curiosities": [
+   "Essa fruta permite alterar ou excluir qualquer tipo de memória da vitima, para isso o usuario literalmente enfia a mão dentro da cabeça da vitima e puxa suas memória que se assemelham a um rolo de filme e com o auxilio de uma tesoura o usuario recorta e altera ou excluiu as memórias",
+   "A parte ruim dessa fruta é justamente precisar enfiar a mão dentro da cabeça da vitima, precisando captura-la, imboliza-la ou desacorda-la",
+   "Mais uma das frutas que não foram feitas para batalhas, mas muito útil para investigações ou manipulação",
+   "Sem uma tesoura ou objeto cortante em mãos é impossível alterar a memoria da vitima"
+  ],
+  "first_appearance": "Episódio 818",
+  "destructive_power": 23,
+  "defense_rating": 25,
+  "speed_rating": 18,
+  "image_url": "https://i.imgur.com/sdpYGkf.jpeg",
+  "fighting_styles": []
+ },
+ {
+  "id": "netsu-netsu",
+  "name": "Netsu Netsu no Mi",
+  "japanese_name": "ネツネツの実",
+  "type": "Paramecia",
+  "rarity": "Muito Rara",
+  "power": "Calor",
+  "description": "Permite ao usuário emanar o calor de seu corpo",
+  "current_user": "Charlotte Oven",
+  "previous_users": [],
+  "price": 840000000,
+  "available": false,
+  "keywords": [
+   "calor",
+   "temperatura",
+   "Paramecia",
+   "aquecer",
+   "aquecimento",
+   "quente"
+  ],
+  "locations": [
+   "Whole Cake"
+  ],
+  "lore": "Oven, usou essa fruta para tentar deter os chapéus de palha em Whole Cake",
+  "curiosities": [
+   "A Netsu Netsu no Mi permite que o usuário emane altíssimas temperaturas de qualquer parte do corpo, transformando socos, chutes e até o simples contato físico em algo extremamente perigoso",
+   "Mesmo sem se defender ativamente, o calor emitido cria uma barreira natural, tornando quase impossível encostar no usuário sem sofrer queimaduras ou dor intensa",
+   "Adversários com Haki do Armamento conseguem tocar o usuário com mais facilidade, porém ainda sentem o calor, o que exige resistência e controle para manter o combate",
+   "Além do dano direto, a fruta favorece lutas longas: o calor constante cansa, desidrata e pressiona o inimigo, fazendo a Netsu Netsu no Mi brilhar em batalhas de atrito"
+  ],
+  "first_appearance": "Episódio 834",
+  "destructive_power": 82,
+  "defense_rating": 79,
+  "speed_rating": 58,
+  "image_url": "https://i.imgur.com/yJIgRps.jpeg",
+  "fighting_styles": [
+   "Combate bruto",
+   "Alta defesa"
+  ]
+ },
+ {
+  "id": "hoya-hoya",
+  "name": "Hoya Hoya no Mi",
+  "japanese_name": "ホヤホヤの実",
+  "type": "Paramecia",
+  "rarity": "Muito Rara",
+  "power": "Gênio",
+  "description": "Permite ao usuário invocar um Gênio de seu corpo",
+  "current_user": "Charlotte Daifuku",
+  "previous_users": [],
+  "price": 1150000000,
+  "available": false,
+  "keywords": [
+   "gênio",
+   "genio ",
+   "Paramecia",
+   "invoca",
+   "invocar"
+  ],
+  "locations": [
+   "Whole Cake"
+  ],
+  "lore": "Daifuku, usou essa fruta para tentar deter os chapéus de palha em Whole Cake",
+  "curiosities": [
+   "O usuario literalmente invoca um gênio esfregando sua barriga, como uma lâmpada mágica",
+   "O gênio é invocado empunhando uma lâmina, que ele utiliza como principal arma de combate, demonstrando alto domínio em lutas corpo a corpo",
+   "A força do gênio é absurda, tendo sido capaz de bater de frente com Sanji e até cortar navios ao meio com facilidade, mostrando poder destrutivo em larga escala",
+   "O gênio levita constantemente, o que garante uma grande vantagem de mobilidade, permitindo ataques aéreos e dificultando contra-ataques diretos",
+   "O usuário não precisa lutar diretamente, podendo deixar todo o combate nas mãos do gênio; caso seja um combatente experiente, pode assumir a luta para finalizar um inimigo já desgastado",
+   "O usuário não recebe aumento de atributos físicos, ganhando apenas a habilidade de invocar o gênio, o que torna a força da fruta altamente dependente da invocação",
+   "As estatisticas de power, defense e speed são referente ao gênio e não ao usuario em si"
+  ],
+  "first_appearance": "Episódio 833",
+  "destructive_power": 87,
+  "defense_rating": 81,
+  "speed_rating": 73,
+  "image_url": "https://i.imgur.com/VZVlw2n.jpeg",
+  "fighting_styles": [
+   "Combate bruto",
+   "Alta defesa",
+   "Luta de longe",
+   "Melhor mobilidade"
+  ]
+ },
+ {
+  "id": "wapu-wapu",
+  "name": "Wapu Wapu no Mi",
+  "japanese_name": "ワプワプの実",
+  "type": "Paramecia",
+  "rarity": "Mítica",
+  "power": "Teletransportar",
+  "description": "Permite teletransportar a si mesmo ou outras pessoas de um lugar para outro",
+  "current_user": "Van Augur",
+  "previous_users": [],
+  "price": 2100000000,
+  "available": false,
+  "keywords": [
+   "teletransportar",
+   "teleporte ",
+   "Paramecia"
+  ],
+  "locations": [
+   "Egghead"
+  ],
+  "lore": "Augur, obteve esse poder em algum momento durante ou após o timeskip de dois anos",
+  "curiosities": [
+   "Essa fruta possui um alcance limitiado para o teletransporte, mas pode ser expandido com treinamento",
+   "Seu alto Defense Rating se deve pela esquiva defensiva",
+   "Seu poder destruitivo é definido pelo usuario, pois se for um usuario fraco, a fruta serve \"apenas\" para esquivas rápidas e defensivas",
+   "Augur, pode usar essa fruta para ganhar vatangens estratégicas de posicionamento, para assim utilizar seu rifle a longa distancia"
+  ],
+  "first_appearance": "Episódio 1093",
+  "destructive_power": 69,
+  "defense_rating": 94,
+  "speed_rating": 97,
+  "image_url": "https://i.imgur.com/LS9PxYN.jpeg",
+  "fighting_styles": [
+   "Velocidade",
+   "Melhor mobilidade"
+  ]
+ },
+ {
+  "id": "kuku-kuku",
+  "name": "Kuku Kuku no Mi",
+  "japanese_name": "ククククの実",
+  "type": "Paramecia",
+  "rarity": "Comum",
+  "power": "Alimento",
+  "description": "Permite transformar qualquer objeto em alimento",
+  "current_user": "Streusen",
+  "previous_users": [],
+  "price": 200000000,
+  "available": false,
+  "keywords": [
+   "comida",
+   "alimento",
+   "Paramecia",
+   "nutritivo",
+   "nutritiva",
+   "fome",
+   "refeição",
+   "refeicao"
+  ],
+  "locations": [
+   "Whole Cake"
+  ],
+  "lore": "Streusen, foi o primeiro membro dos piratas da Big Mom",
+  "curiosities": [
+   "O usuário pode transformar literalmente qualquer coisa em comida, desde pedra até madeira, desde que use algo cortante para fazer a conversão",
+   "Os objetos transformados não mantêm o gosto do material original a comida resultante costuma ter um sabor bem mediano ou até ruim",
+   "É uma fruta perfeita para situações precárias, evitando a fome de grupos inteiros em cenários de escassez, guerra ou isolamento",
+   "Apesar de fraca em combate, a Kuku Kuku no Mi é uma das frutas mais valiosas para logística, capaz de sustentar frotas, vilas ou exércitos por longos períodos"
+  ],
+  "first_appearance": "Episódio 832",
+  "destructive_power": 11,
+  "defense_rating": 14,
+  "speed_rating": 5,
+  "image_url": "https://i.imgur.com/2q3JBOj.jpeg",
+  "fighting_styles": []
+ },
+ {
+  "id": "gocha-gocha",
+  "name": "Gocha Gocha no Mi",
+  "japanese_name": "ゴチャゴチャの実",
+  "type": "Paramecia",
+  "rarity": "Rara",
+  "power": "Fundir",
+  "description": "Permite ao usuário se fundir com outras pessoas",
+  "current_user": "Charlotte Newshi",
+  "previous_users": [],
+  "price": 490000000,
+  "available": false,
+  "keywords": [
+   "fundir",
+   "fundição",
+   "Paramecia",
+   "fundicao",
+   "junção",
+   "juncao",
+   "tamanho",
+   "fusão",
+   "fusao"
+  ],
+  "locations": [
+   "Whole Cake"
+  ],
+  "lore": "Streusen, foi o primeiro membro dos piratas da Big Mom",
+  "curiosities": [
+   "O usuário pode se fundir com até 9 pessoas para formar uma única entidade, não há confirmação se é possível ultrapassar esse limite",
+   "Ao se fundir, o tamanho e a força física aumentam drasticamente, tornando a entidade final muito mais destrutiva",
+   "Sem pessoas disponíveis para a fusão, a fruta praticamente não tem utilidade em combate",
+   "Quanto mais pessoas fazem parte da fusão, mais lento e chamativo o corpo se torna, virando um alvo maior para ataques concentrados"
+  ],
+  "first_appearance": "Episódio 832",
+  "destructive_power": 78,
+  "defense_rating": 74,
+  "speed_rating": 35,
+  "image_url": "https://i.imgur.com/5C68Yn1.jpeg",
+  "fighting_styles": [
+   "Alta defesa",
+   "Combate bruto"
+  ]
+ },
+ {
+  "id": "tori-tori-albatroz",
+  "name": "Tori Tori no Mi, Modelo: Albatroz",
+  "japanese_name": "トリトリの実 モデロ：アルバトロス",
+  "type": "Zoan",
+  "rarity": "Rara",
+  "power": "Albatroz",
+  "description": "Permite se transformar em um albatroz híbrido ou um albatroz completo",
+  "current_user": "Morgans",
+  "previous_users": [],
+  "price": 450000000,
+  "available": false,
+  "keywords": [
+   "albatroz",
+   "pássaro",
+   "Zoan",
+   "passaro",
+   "ave",
+   "voo",
+   "voar"
+  ],
+  "locations": [
+   "Whole Cake"
+  ],
+  "lore": "Morgans é o presidente do Jornal Econômico Mundial e um dos imperadores do Submundo",
+  "curiosities": [
+   "Morgans não é capaz de voar usando essa fruta, mas tudo indica que isso é uma limitação pessoal do usuário, qualquer outro portador da fruta conseguiria voar normalmente",
+   "É considerada a mais fraca entre todas as Tori Tori no Mi,",
+   "Apesar de fraca em combate, é excelente para reconhecimento, espionagem e longas viagens aéreas, graças ao grande porte e resistência do albatroz",
+   "Como toda Zoan, a fruta aumenta a resistência física e vitalidade do usuário, mesmo não oferecendo grande poder ofensivo"
+  ],
+  "first_appearance": "Episódio 830",
+  "destructive_power": 31,
+  "defense_rating": 40,
+  "speed_rating": 70,
+  "image_url": "https://i.imgur.com/L5NVG46.jpeg",
+  "fighting_styles": [
+   "Melhor mobilidade",
+   "Velocidade"
+  ]
+ },
+ {
+  "id": "batto-batto",
+  "name": "Batto Batto no Mi",
+  "japanese_name": "ばっとばっとの実",
+  "type": "Zoan",
+  "rarity": "Rara",
+  "power": "Morcego",
+  "description": "Permite se transformar em um morcego",
+  "current_user": "Stussy",
+  "previous_users": [],
+  "price": 470000000,
+  "available": false,
+  "keywords": [
+   "morcego",
+   "asas",
+   "Zoan",
+   "sugar",
+   "sangue",
+   "voo",
+   "voar"
+  ],
+  "locations": [
+   "Whole Cake",
+   "Egg Head"
+  ],
+  "lore": "Stussy se juntou a Cipher Pol ainda nova. Mais tarde vimos sua primeira missão a festa do chá da Big Mom",
+  "curiosities": [
+   "Essa fruta permite que o usuario se torne um morcego por completo ou uma forma híbrida",
+   "A fruta concede visão noturna avançada e audição extremamente apurada, tornando o usuário ideal para reconhecimento, vigilância e missões furtivas",
+   "É possível sugar o sangue dos adversários, mas a técnica é difícil de usar em combate direto, pois exige aproximação extrema e deixa o usuário vulnerável",
+   "Ao se transformar completamente em morcego, o usuário ganha alta camuflagem durante a noite, sendo facilmente confundido com um morcego comum no ambiente escuro",
+   "A fruta oferece poucos buffs de combate, fazendo com que sua real eficiência dependa quase totalmente da inteligência, estratégia e nível do usuário"
+  ],
+  "first_appearance": "Episódio 830",
+  "destructive_power": 41,
+  "defense_rating": 45,
+  "speed_rating": 77,
+  "image_url": "https://i.imgur.com/GZesN1F.jpeg",
+  "fighting_styles": [
+   "Melhor mobilidade",
+   "Velocidade"
+  ]
+ },
+ {
+  "id": "oshi-oshi",
+  "name": "Oshi Oshi no Mi",
+  "japanese_name": "オシオシの実",
+  "type": "Paramecia",
+  "rarity": "Rara",
+  "power": "Empurrão",
+  "description": "Permite que afaste qualquer substância",
+  "current_user": "Morley",
+  "previous_users": [],
+  "price": 580000000,
+  "available": false,
+  "keywords": [
+   "afastar",
+   "empurrar",
+   "Paramecia",
+   "afaste",
+   "empurrando"
+  ],
+  "locations": [
+   "Whole Cake",
+   "Egg Head"
+  ],
+  "lore": "Stussy se juntou a Cipher Pol ainda nova. Mais tarde vimos sua primeira missão a festa do chá da Big Mom",
+  "curiosities": [
+   "Essa fruta permite que o usuario se torne um morcego por completo ou uma forma híbrida",
+   "A fruta concede visão noturna avançada e audição extremamente apurada, tornando o usuário ideal para reconhecimento, vigilância e missões furtivas",
+   "É possível sugar o sangue dos adversários, mas a técnica é difícil de usar em combate direto, pois exige aproximação extrema e deixa o usuário vulnerável",
+   "Ao se transformar completamente em morcego, o usuário ganha alta camuflagem durante a noite, sendo facilmente confundido com um morcego comum no ambiente escuro",
+   "A fruta oferece poucos buffs de combate, fazendo com que sua real eficiência dependa quase totalmente da inteligência, estratégia e nível do usuário"
+  ],
+  "first_appearance": "Episódio 880",
+  "destructive_power": 65,
+  "defense_rating": 70,
+  "speed_rating": 58,
+  "image_url": "https://i.imgur.com/Z8KpJnk.jpeg",
+  "fighting_styles": [
+   "Melhor mobilidade",
+   "Combate bruto"
+  ]
+ },
+ {
+  "id": "kobu-kobu",
+  "name": "Kobu Kobu no Mi",
+  "japanese_name": "コブコブの実",
+  "type": "Paramecia",
+  "rarity": "Rara",
+  "power": "Encorajar",
+  "description": "Permite que encoraje e convença as pessoas a lutar, aumentando sua determinação e força física",
+  "current_user": "Belo Betty",
+  "previous_users": [],
+  "price": 540000000,
+  "available": false,
+  "keywords": [
+   "encorajar",
+   "motivar",
+   "Paramecia",
+   "motivação",
+   "motivacao",
+   "convença",
+   "convenca",
+   "convencer"
+  ],
+  "locations": [
+   "Reino Lulusia",
+   "Ilha Momoiro",
+   "Base do exercito revolucionário"
+  ],
+  "lore": "Betty, encorajou os cidadãos do Reino Lulusia a lutar contra os piratas Barba Rosa",
+  "curiosities": [
+   "A fruta encoraja as pessoas a lutarem; quem escolhe lutar tem sua determinação e força física temporariamente aumentadas",
+   "O poder não cria obediência nem manipula vontades, apenas incentiva cada um a lutar pelo que acredita ser certo",
+   "Em batalhas 1v1, o impacto é quase nulo, seu verdadeiro valor aparece em guerras, revoltas e conflitos em massa",
+   "Sem carisma ou causa justa, o poder perde efeito, a fruta amplifica liderança, não substitui um bom líder",
+   "Seu poder varia conforme a quantidade de pessoas há em volta do usuario"
+  ],
+  "first_appearance": "Episódio 880",
+  "destructive_power": 35,
+  "defense_rating": 30,
+  "speed_rating": 58,
+  "image_url": "https://i.imgur.com/Lrv1hOq.jpeg",
+  "fighting_styles": [
+   "Combate bruto"
+  ]
+ },
+ {
+  "id": "kibi-kibi",
+  "name": "Kibi Kibi no Mi",
+  "japanese_name": "吉備吉備の実",
+  "type": "Paramecia",
+  "rarity": "Muito Rara",
+  "power": "Dango",
+  "description": "Permite ao usuário criar \"dangos\" de sua bochecha",
+  "current_user": "Tama",
+  "previous_users": [],
+  "price": 900000000,
+  "available": false,
+  "keywords": [
+   "dangos",
+   "dango",
+   "Paramecia",
+   "controle",
+   "domar",
+   "comida",
+   "bolinho",
+   "manipulação",
+   "manipulacao"
+  ],
+  "locations": [
+   "Wano"
+  ],
+  "lore": "Cerca de 3 a 4 anos atrás antes de Luffy chegar a Wano, Tama criou um vinculo com os piratas do Ace e queria sair ao mar junto a eles",
+  "curiosities": [
+   "O animal que comer os \"dangos\" criados por Tama, se torna leal a ela, obedecendo aos seus comandos",
+   "Os dangos não controlam pessoas normais, o efeito é focado em animais e usuários Zoan",
+   "É possível controlar usuários Zoan, mas a duração do efeito diminui conforme a força e o Haki do alvo",
+   "O tempo de obediência varia conforme a resistência do alvo, podendo ser quebrado mais rápido por oponentes poderosos",
+   "O ponto mais fraco da fruta é conseguir que o animal ou usuário Zoan consuma o kibi dango, o que pode ser bem difícil em combate real",
+   "O verdadeiro valor da fruta aparece em guerras com muitas criaturas ou Zoans. Em duelos, seu impacto é limitado"
+  ],
+  "first_appearance": "Episódio 893",
+  "destructive_power": 64,
+  "defense_rating": 35,
+  "speed_rating": 40,
+  "image_url": "https://i.imgur.com/9YXoXjZ.jpeg",
+  "fighting_styles": []
+ },
+ {
+  "id": "toki-toki",
+  "name": "Toki Toki no Mi",
+  "japanese_name": "トキトキの実",
+  "type": "Paramecia",
+  "rarity": "Mítica",
+  "power": "Tempo",
+  "description": "Permite ao usuário enviar a si mesmo e aos outros para frente no tempo",
+  "current_user": "Nenhum",
+  "previous_users": [
+   "Kozuki Toki"
+  ],
+  "price": 2300000000,
+  "available": true,
+  "keywords": [
+   "tempo",
+   "futuro",
+   "Paramecia",
+   "viajar",
+   "viagem"
+  ],
+  "locations": [
+   "Wano"
+  ],
+  "lore": "Toki, comeu essa Akuma no Mi durante o século perdido e chegou nos dias atuais através da viagem no tempo",
+  "curiosities": [
+   "A fruta permite viajar apenas para frente no tempo, voltar ao passado é impossível!",
+   "Cada uso pode levar o usuário até 20 anos para o futuro de uma vez",
+   "O usuário pode transportar aliados e terceiros para o futuro junto com ele",
+   "Seus atributos de defense e speed vêm de esquivas temporais, não de resistência física ou agilidade real",
+   "Mesmo após a morte do usuário, as pessoas enviadas ao futuro continuam lá",
+   "É uma fruta excelente para escapar de derrotas certas, mas quase inútil para vencer combates diretos",
+   "Disponível no mercado negro por 2 bilhões e 300 milhões de Berries"
+  ],
+  "first_appearance": "Episódio 910",
+  "destructive_power": 15,
+  "defense_rating": 88,
+  "speed_rating": 86,
+  "image_url": "https://i.imgur.com/CtKjWqL.jpeg",
+  "fighting_styles": [
+   "Melhor mobilidade",
+   "Alta defesa",
+   "Velocidade"
+  ]
+ },
+ {
+  "id": "juku-juku",
+  "name": "Juku Juku no mi",
+  "japanese_name": "ジュクジュクの実",
+  "type": "Paramecia",
+  "rarity": "Rara",
+  "power": "Amadurecer",
+  "description": "Permite ao usuário amadurecer e decair objetos inanimados",
+  "current_user": "Shinobu",
+  "previous_users": [],
+  "price": 370000000,
+  "available": false,
+  "keywords": [
+   "amadurecer",
+   "maduro",
+   "Paramecia",
+   "decomposição",
+   "decomposicao",
+   "shinobu"
+  ],
+  "locations": [
+   "Wano"
+  ],
+  "lore": "Há mais de 20 anos, Shinobu era uma protegida de Kin´emon.",
+  "curiosities": [
+   "A fruta permite decompor ou amadurecer apenas coisas inanimadas, não funcionando em seres vivos",
+   "Ela lembra a Sabi Sabi no Mi, porém é menos versátil, já que seus efeitos não funcionam em pessoas",
+   "Usar o poder no chão pode transformá-lo em um sumidouro, permitindo ao usuário afundar para escapar de ataques",
+   "Armas, escudos e estruturas podem ser enfraquecidos ou destruídos rapidamente, mudando o rumo de combates em ambientes fechados"
+  ],
+  "first_appearance": "Episódio 924",
+  "destructive_power": 55,
+  "defense_rating": 60,
+  "speed_rating": 26,
+  "image_url": "https://i.imgur.com/MMyXDtc.jpeg",
+  "fighting_styles": [
+   "Melhor mobilidade",
+   "Combate bruto"
+  ]
+ },
+ {
+  "id": "hebi-hebi-yamata",
+  "name": "Hebi Hebi no Mi, Modelo: Yamata no Orochi",
+  "japanese_name": "ヘビヘビの実、モデロ：ヤマタノオロチ",
+  "type": "Zoan",
+  "rarity": "Mítica",
+  "power": "Yamata no Orochi",
+  "description": "Permite ao usuário se transformar em um dragão serpentino de oito cabeças",
+  "current_user": "Nenhum",
+  "previous_users": [
+   "Kurozumi Orochi"
+  ],
+  "price": 1800000000,
+  "available": true,
+  "keywords": [
+   "serpente",
+   "dragão",
+   "Zoan",
+   "serpentino",
+   "oito cabeças",
+   "oito cabecas",
+   "durabilidade",
+   "Orochi",
+   "Kurozumi"
+  ],
+  "locations": [
+   "Wano"
+  ],
+  "lore": "Orochi tomou o trono de Wano após matar Oden com a ajuda de Kaido",
+  "curiosities": [
+   "Essa fruta permite o usuario se transformar em uma versão híbrida e completa do Yamata no Orochi, um dragão serpentino de oito cabeças",
+   "Mesmo se o usuario perder uma de suas 8 cabeças, não siginifica que ele irá morrer",
+   "Apesar de ser uma Zoan mítica, a fruta se destaca mais em resistência do que em poder ofensivo real",
+   "O tamanho enorme da forma completa torna o usuário muito fácil de acertar, especialmente contra inimigos rápidos",
+   "Com tantas cabeças e um corpo gigantesco, a fruta perde bastante em agilidade, dificultando perseguições e esquivas rápidas",
+   "Disponível no mercado negro por 1 bilhão e 800 milhões de Berries"
+  ],
+  "first_appearance": "Episódio 927",
+  "destructive_power": 80,
+  "defense_rating": 86,
+  "speed_rating": 39,
+  "image_url": "https://i.imgur.com/Q53dRjI.jpeg",
+  "fighting_styles": [
+   "Combate bruto",
+   "Alta defesa"
+  ]
+ },
+ {
+  "id": "ryu-ryu-epinossauro",
+  "name": "Ryu Ryu no Mi, Modelo: Espinossauro",
+  "japanese_name": "リュウリュウの実 モデル：エスピノサウロ",
+  "type": "Zoan",
+  "rarity": "Muito Rara",
+  "power": "Espinossauro",
+  "description": "Permite ao usuário se transformar em um espinossauro",
+  "current_user": "Page One",
+  "previous_users": [],
+  "price": 1200000000,
+  "available": false,
+  "keywords": [
+   "epinossauro",
+   "dinossauro",
+   "Zoan",
+   "predador",
+   "mandíbula",
+   "mandibula",
+   "cauda",
+   "page one",
+   "page"
+  ],
+  "locations": [
+   "Wano"
+  ],
+  "lore": "Page faz parte dos Piratas das Feras, sendo seu capitão, Kaido",
+  "curiosities": [
+   "Essa fruta permite ao usuário se transformar em um espinossauro híbrido e um espinossauro completo à vontade",
+   "Ela lembra bastante a Ryu Ryu no Mi, Modelo: Alossauro, mas foca mais em força bruta e alcance do que em agilidade",
+   "O tamanho e o peso do Espinossauro tornam cada golpe um ataque de alto impacto, capaz de arremessar inimigos com facilidade",
+   "Seu corpo grande e cauda poderosa ajudam a manter o equilíbrio em terrenos instáveis, como ruínas ou áreas alagadas",
+   "O tamanho gigantesco dá poder e intimidação, mas também faz do usuário um alvo bem mais fácil de acertar por inimigos rápidos ou à distância"
+  ],
+  "first_appearance": "Episódio 923",
+  "destructive_power": 92,
+  "defense_rating": 85,
+  "speed_rating": 55,
+  "image_url": "https://i.imgur.com/HyP8bC1.jpeg",
+  "fighting_styles": [
+   "Combate bruto",
+   "Alta defesa",
+   "Melhor mobilidade"
+  ]
+ },
+ {
+  "id": "ryu-ryu-pteranodonte",
+  "name": "Ryu Ryu no Mi, Modelo: Pteranodonte",
+  "japanese_name": "リュウリュウの実 モデル：プテラノドンテ",
+  "type": "Zoan",
+  "rarity": "Muito Rara",
+  "power": "Pteranodonte",
+  "description": "Permite ao usuário se transformar em um pteranodonte",
+  "current_user": "King",
+  "previous_users": [],
+  "price": 1250000000,
+  "available": false,
+  "keywords": [
+   "pteranodonte",
+   "dinossauro",
+   "Zoan",
+   "voador",
+   "voar",
+   "bico",
+   "assas",
+   "king"
+  ],
+  "locations": [
+   "Wano"
+  ],
+  "lore": "King faz parte dos Piratas das Feras, sendo seu capitão, Kaido",
+  "curiosities": [
+   "Essa fruta permite ao usuário se transformar em um pteranodonte híbrido e um pteranodonte completo à vontade",
+   "O usuário ganha vantagem absurda em combates aéreos, podendo atacar de cima e sair de cena antes do contra-ataque",
+   "Os mergulhos em alta velocidade transformam o corpo do usuário em um projétil vivo, ótimo para ataques surpresa",
+   "Em lugares estreitos, a fruta perde parte da sua força, já que precisa de espaço para voar e manobrar"
+  ],
+  "first_appearance": "Episódio 930",
+  "destructive_power": 79,
+  "defense_rating": 75,
+  "speed_rating": 93,
+  "image_url": "https://i.imgur.com/7IVuZwd.jpeg",
+  "fighting_styles": [
+   "Combate bruto",
+   "Alta defesa",
+   "Melhor mobilidade",
+   "Velocidade"
+  ]
+ },
+ {
+  "id": "ryu-ryu-braquiossauro",
+  "name": "Ryu Ryu no Mi, Modelo: Braquiossauro",
+  "japanese_name": "リュウリュウの実 モデル：ブラキオサウロ",
+  "type": "Zoan",
+  "rarity": "Muito Rara",
+  "power": "Braquiossauro",
+  "description": "Permite ao usuário se transformar em um braquiossauro",
+  "current_user": "Queen",
+  "previous_users": [],
+  "price": 1325000000,
+  "available": false,
+  "keywords": [
+   "braquiossauro",
+   "dinossauro",
+   "Zoan",
+   "pescoço",
+   "pescoco",
+   "gigante",
+   "queen"
+  ],
+  "locations": [
+   "Wano"
+  ],
+  "lore": "Queen faz parte dos Piratas das Feras, sendo seu capitão, Kaido",
+  "curiosities": [
+   "Essa fruta permite ao usuário se transformar em um braquiossauro híbrido e um braquiossauro completo à vontade",
+   "Na transformação completa, o usuário pode chegar a cerca de 8 metros de altura, virando um colosso em combate",
+   "O pescoço enorme dá alcance para atingir ou ao menos incomodar inimigos no ar",
+   "Todo esse peso cobra seu preço: o usuário perde muita mobilidade e tem dificuldade contra alvos rápidos",
+   "Mesmo parado, o tamanho do Braquiossauro fecha caminhos, bloqueia rotas e força o inimigo a se reposicionar",
+   "Seu formato lembra muito a Ito Ito no Mi"
+  ],
+  "first_appearance": "Episódio 944",
+  "destructive_power": 92,
+  "defense_rating": 91,
+  "speed_rating": 18,
+  "image_url": "https://i.imgur.com/WtztZRW.jpeg",
+  "fighting_styles": [
+   "Combate bruto",
+   "Alta defesa"
+  ]
+ },
+ {
+  "id": "ryu-ryu-triceratops",
+  "name": "Ryu Ryu no Mi, Modelo: Triceratops",
+  "japanese_name": "リュウリュウの実、モデル：トリケラトプス",
+  "type": "Zoan",
+  "rarity": "Muito Rara",
+  "power": "Triceratops",
+  "description": "Permite ao usuário se transformar em um Triceratops",
+  "current_user": "Sasaki",
+  "previous_users": [],
+  "price": 1000000000,
+  "available": false,
+  "keywords": [
+   "triceratops",
+   "dinossauro",
+   "Zoan",
+   "chifre",
+   "chifres",
+   "sasaki"
+  ],
+  "locations": [
+   "Wano"
+  ],
+  "lore": "Sasaki faz parte dos Piratas das Feras, sendo seu capitão, Kaido",
+  "curiosities": [
+   "Essa fruta permite ao usuário se transformar em um triceratops híbrido e um triceratops completo à vontade",
+   "Os chifres permitem ataques de investida capazes de atravessar defesas inimigas",
+   "O escudo ósseo da cabeça do triceratops ajuda a absorver impactos frontais com facilidade",
+   "O corpo pesado facilita bloquear passagens e pressionar inimigos em espaços fechados",
+   "Apesar do tamanho, a mobilidade é maior que a de dinossauros gigantes, permitindo avanços constantes"
+  ],
+  "first_appearance": "Episódio 1012",
+  "destructive_power": 87,
+  "defense_rating": 89,
+  "speed_rating": 40,
+  "image_url": "https://i.imgur.com/525dfm0.jpeg",
+  "fighting_styles": [
+   "Combate bruto",
+   "Alta defesa"
+  ]
+ },
+ {
+  "id": "kumo-kumo-rosamygale",
+  "name": "Kumo Kumo no Mi, Modelo: Rosamygale Grauvogeli",
+  "japanese_name": "クモクモの実 モデル：ロザミーゲイル・グラウヴォゲリ",
+  "type": "Zoan",
+  "rarity": "Muito Rara",
+  "power": "Rosamygale Grauvogeli (Aranha)",
+  "description": "Permite ao usuário se transformar em uma Rosamygale Grauvogeli, que é uma espécie de aranha",
+  "current_user": "Black Maria",
+  "previous_users": [],
+  "price": 950000000,
+  "available": false,
+  "keywords": [
+   "rosamygale grauvaogeli",
+   "aranha",
+   "Zoan",
+   "rosamygale",
+   "grauvaogeli",
+   "black maria",
+   "maria",
+   "teia",
+   "teias"
+  ],
+  "locations": [
+   "Wano"
+  ],
+  "lore": "Black Maria faz parte dos Piratas das Feras, sendo seu capitão, Kaido",
+  "curiosities": [
+   "Essa fruta permite ao usuário se transformar em uma Rosamygale Grauvogeli híbrido e uma Rosamygale Grauvogeli completo à vontade",
+   "A teia pode ser usada para imobilizar inimigos e controlar áreas do campo de batalha",
+   "A habilidade de escalar paredes e tetos permite ataques por ângulos inesperados",
+   "A forma de aranha favorece emboscadas e armadilhas em ambientes fechados",
+   "Mesmo sem muita força bruta, a versatilidade torna a fruta perigosa em lutas prolongadas",
+   "Seu formato lembra bastante a Ito Ito no Mi"
+  ],
+  "first_appearance": "Episódio 1011",
+  "destructive_power": 72,
+  "defense_rating": 73,
+  "speed_rating": 79,
+  "image_url": "https://i.imgur.com/g9aZEsP.jpeg",
+  "fighting_styles": [
+   "Combate bruto",
+   "Alta defesa",
+   "Melhor mobilidade"
+  ]
+ },
+ {
+  "id": "neko-neko-sabre",
+  "name": "Neko Neko no Mi, Modelo: Dentes de Sabre",
+  "japanese_name": "ネコネコの実 モデロ：デンテス・ド・セイバー",
+  "type": "Zoan",
+  "rarity": "Muito Rara",
+  "power": "Tigre dentes de sabre",
+  "description": "Permite ao usuário se transformar em um tigre dentes de sabre",
+  "current_user": "Who´s-Who",
+  "previous_users": [],
+  "price": 985000000,
+  "available": false,
+  "keywords": [
+   "tigre",
+   "dentes",
+   "Zoan",
+   "dente",
+   "sabre",
+   "who´s-who",
+   "tigre dentes de sabre",
+   "felino",
+   "presas",
+   "whos who"
+  ],
+  "locations": [
+   "Wano"
+  ],
+  "lore": "who´s-who faz parte dos Piratas das Feras, sendo seu capitão, Kaido",
+  "curiosities": [
+   "Essa fruta permite ao usuário se transformar em um tigre dentes de sabre híbrido e uma tigre dentes de sabre completo à vontade",
+   "As presas gigantes do tigre dentes de sabre aumentam o poder de perfuração em ataques diretos",
+   "A forma felina favorece perseguições rápidas e caçadas em campo aberto",
+   "A mobilidade elevada permite mudar de alvo com facilidade durante o combate",
+   "Uma ótima fruta para o frio extremo, por conta de seus pelos espessos",
+   "Seu formato é identico a Zou Zou no Mi, se diferenciando apenas pela cor"
+  ],
+  "first_appearance": "Episódio 1012",
+  "destructive_power": 83,
+  "defense_rating": 77,
+  "speed_rating": 83,
+  "image_url": "https://i.imgur.com/QZRVrwm.jpeg",
+  "fighting_styles": [
+   "Combate bruto",
+   "Alta defesa",
+   "Melhor mobilidade",
+   "Velocidade"
+  ]
+ },
+ {
+  "id": "hito-hito-onyudo",
+  "name": "Hito Hito no Mi, Modelo: Onyudo",
+  "japanese_name": "ヒトヒトの実、モデル：大入道",
+  "type": "Zoan",
+  "rarity": "Mítica",
+  "power": "Onyudo",
+  "description": "Permite ao seu usuário se transformar em um onyudo, um grande yokai monge",
+  "current_user": "Onimaru",
+  "previous_users": [],
+  "price": 2100000000,
+  "available": false,
+  "keywords": [
+   "yokai",
+   "monge",
+   "Zoan",
+   "arma",
+   "armas",
+   "naginata",
+   "espada",
+   "onimaru"
+  ],
+  "locations": [
+   "Wano"
+  ],
+  "lore": "Antigo companheiro do samurai Ushimaru, Onimaru viveu por anos roubando armas dos inimigos em Wano e, ao comer a Hito Hito no Mi, Modelo: Onyudo, passou a se disfarçar como um monge yokai",
+  "curiosities": [
+   "Ao se transformar no monge Onyudo, o usuário passa a portar uma naginata e uma espada embainhada no quadril",
+   "Antes de comer a fruta, o usuário era uma raposa e ganhou fala e consciência humanas após a transformação",
+   "A forma de monge yokai impõe respeito e intimidação mesmo antes do combate começar",
+   "O tamanho da transformação facilita bloquear passagens e proteger áreas importantes",
+   "Inferior a Hito Hito no mi, modelo: Daibutsu de sengoku",
+   "Seu preço elevado se justifica por ser uma Zoan Mítica da série modelo Hito"
+  ],
+  "first_appearance": "Episódio 932",
+  "destructive_power": 84,
+  "defense_rating": 87,
+  "speed_rating": 35,
+  "image_url": "https://i.imgur.com/zhltCKW.jpeg",
+  "fighting_styles": [
+   "Combate bruto",
+   "Alta defesa"
+  ]
+ },
+ {
+  "id": "inu-inu-makami",
+  "name": "Inu Inu no Mi, Modelo: Okuchi no Makami",
+  "japanese_name": "イヌイヌの実、モデル：大口真神",
+  "type": "Zoan",
+  "rarity": "Mítica",
+  "power": "Lobo Divino",
+  "description": "Permite se transformar na forma híbrida e completa de um lobo divino",
+  "current_user": "Yamato",
+  "previous_users": [],
+  "price": 2700000000,
+  "available": false,
+  "keywords": [
+   "lobo",
+   "divino",
+   "Zoan",
+   "divina",
+   "gelo",
+   "carnivoro",
+   "predador",
+   "yamato"
+  ],
+  "locations": [
+   "Wano"
+  ],
+  "lore": "Filha de Kaidou, cresceu presa em Wano e herdou a força de um lobo guardião para lutar pela liberdade do país e seguir o legado de Oden",
+  "curiosities": [
+   "Mesmo sendo uma Zoan, essa fruta concede habilidades elementais de gelo, algo extremamente raro fora de Logias, permitindo armadura de gelo e sopro congelante",
+   "Ao se transformar, o usuário adquire instintos predatórios elevados, além de presas e garras afiadas que aumentam drasticamente o poder em combate corpo a corpo",
+   "A fruta é baseada no Okuchi no Makami, um lobo divino da mitologia japonesa conhecido como protetor espiritual de Wano",
+   "Diferente da maioria das Zoans, ela mistura força bruta com poderes elementais, criando um estilo de combate híbrido raro e extremamente versátil"
+  ],
+  "first_appearance": "Episódio 996",
+  "destructive_power": 91,
+  "defense_rating": 90,
+  "speed_rating": 89,
+  "image_url": "https://i.imgur.com/0mDcbTg.jpeg",
+  "fighting_styles": [
+   "Combate bruto",
+   "Alta defesa",
+   "Velocidade",
+   "Melhor mobilidade"
+  ]
+ },
+ {
+  "id": "mori-mori",
+  "name": "Mori Mori no Mi",
+  "japanese_name": "モリモリの実",
+  "type": "Logia",
+  "rarity": "Única",
+  "power": "Floresta",
+  "description": "Permite criar, controlar e se transformar em flora à vontade, tornando o usuário um Humano da Floresta",
+  "current_user": "Aramaki",
+  "previous_users": [],
+  "price": 3750000000,
+  "available": false,
+  "keywords": [
+   "floresta",
+   "flora",
+   "Logia",
+   "árvore",
+   "arvore",
+   "madeira",
+   "folhagem",
+   "aramaki",
+   "flores",
+   "grama",
+   "musgo",
+   "planta",
+   "raiz",
+   "raízes",
+   "raizes"
+  ],
+  "locations": [
+   "Wano"
+  ],
+  "lore": "Aramaki surgiu após a guerra de Marineford, e usa o poder da floresta para subjugar inimigos e impor a “justiça” que acredita ser necessária para manter a ordem no mundo",
+  "curiosities": [
+   "O usuário não precisa comer nem beber, pois consegue se manter apenas por fotossíntese quando há luz disponível",
+   "Ao perfurar inimigos com raízes ou galhos, o usuário pode drenar líquidos do corpo das vítimas, se hidratando e enfraquecendo o alvo ao mesmo tempo",
+   "A fruta permite criar uma flor gigante nas costas que funciona como hélice, concedendo capacidade de voo",
+   "O corpo do usuário pode se “desmontar” em madeira e raízes, permitindo reconstrução rápida após sofrer danos graves",
+   "A vegetação criada não é apenas invocada, ela cresce a partir do próprio corpo do usuário, tornando difícil separar o poder da fruta do próprio corpo físico"
+  ],
+  "first_appearance": "Episódio 1079",
+  "destructive_power": 92,
+  "defense_rating": 95,
+  "speed_rating": 80,
+  "image_url": "https://i.imgur.com/iyHqTgd.jpeg",
+  "fighting_styles": [
+   "Combate bruto",
+   "Alta defesa",
+   "Melhor mobilidade",
+   "Controle elemental",
+   "Luta de longe"
+  ]
+ },
+ {
+  "id": "inu-inu-tanuki",
+  "name": "Inu Inu no Mi Modelo:Tanuki",
+  "japanese_name": "イヌイヌの実 モデル：タヌキ",
+  "type": "Zoan",
+  "rarity": "Comum",
+  "power": "Tanuki",
+  "description": "Permite que o usuario se transforme em um tanuki",
+  "current_user": "Bunbuku",
+  "previous_users": [],
+  "price": 55000000,
+  "available": false,
+  "keywords": [
+   "tanuki",
+   "guaxinim",
+   "Zoan",
+   "bunbuku"
+  ],
+  "locations": [
+   "Wano"
+  ],
+  "lore": "Originalmente um simples jarro pertencente à família Kurozumi, Bunbuku ganhou vida ao comer a Inu Inu no Mi, Modelo: Tanuki, tornando-se um raro exemplo de objeto que adquiriu consciência",
+  "curiosities": [
+   "Permite que o usuario se transforme em um tanuki, uma espécie de guaxinim",
+   "É uma das poucas Zoans canônicas cujo modelo é um animal pequeno e não voltado para combate direto",
+   "Mesmo sendo uma Zoan comum, a fruta permite alternar entre forma de jarro e forma animal, algo impossível para objetos normais",
+   "O modelo Tanuki faz referência ao folclore japonês, onde essas criaturas são conhecidas por serem ligadas à transformação e travessuras"
+  ],
+  "first_appearance": "Episódio 894",
+  "destructive_power": 8,
+  "defense_rating": 12,
+  "speed_rating": 28,
+  "image_url": "https://i.imgur.com/jKgoXEk.jpeg",
+  "fighting_styles": [
+   "Melhor mobilidade"
+  ]
+ },
+ {
+  "id": "rako-rako",
+  "name": "Rako Rako no Mi",
+  "japanese_name": "ラコラコの実",
+  "type": "Zoan",
+  "rarity": "Comum",
+  "power": "Lontra",
+  "description": "Permite ao usuário se transformar em uma lontra-marinha híbrida e completa",
+  "current_user": "Pomsky",
+  "previous_users": [],
+  "price": 75000000,
+  "available": false,
+  "keywords": [
+   "lontra",
+   "semiaquático",
+   "Zoan",
+   "pomsky",
+   "semiaquatico"
+  ],
+  "locations": [
+   "Egghead"
+  ],
+  "lore": "Pomski utiliza a Rako Rako no Mi para assumir a forma de uma lontra-marinha, atuando como parte da força que protege os interesses da Marinha na ilha científica",
+  "curiosities": [
+   "Mesmo sendo baseada em um animal semiaquático, o usuário continua incapaz de nadar, como qualquer outro portador de Akuma no Mi. Muito parecido com a Sara Sara no Mi, Modelo: Axolote",
+   "Apesar da aparência inofensiva, a transformação concede aumento físico perceptível em força e resistência nas formas híbrida e completa",
+   "A forma híbrida mantém boa mobilidade manual, permitindo que o usuário lute sem perder totalmente a destreza humana",
+   "É uma das raras Zoans baseadas em um mamífero marinho, diferenciando-se da maioria das frutas animais terrestres comuns"
+  ],
+  "first_appearance": "Episódio 1094",
+  "destructive_power": 20,
+  "defense_rating": 24,
+  "speed_rating": 35,
+  "image_url": "https://i.imgur.com/WNhpZ4m.jpeg",
+  "fighting_styles": [
+   "Melhor mobilidade"
+  ]
+ },
+ {
+  "id": "inu-inu-hound",
+  "name": "Inu Inu no Mi, Modelo: Hound",
+  "japanese_name": "イヌイヌの実、モデル：ハウンド",
+  "type": "Zoan",
+  "rarity": "Comum",
+  "power": "Cachorro",
+  "description": "Permite ao usuário se transformar em um cão",
+  "current_user": "Hound",
+  "previous_users": [],
+  "price": 95000000,
+  "available": false,
+  "keywords": [
+   "cão",
+   "cao",
+   "Zoan",
+   "cachorro",
+   "farejar",
+   "hound"
+  ],
+  "locations": [
+   "Egghead"
+  ],
+  "lore": "Um agente pouco conhecido ligado ao Governo Mundial utilizou a Inu Inu no Mi, Modelo: Hound para ganhar habilidades de rastreamento e perseguição, tornando-se útil em missões de captura e busca de fugitivos",
+  "curiosities": [
+   "Essa fruta permite o usuario se transformar em um cão por completo ou uma forma híbrida, tornando-se um humano cão",
+   "É uma fruta extremamente parecida com a Inu Inu no Mi, Modelo: Dachshund, já que ambas permitem que o usuário se transforme em um cão e em uma forma híbrida",
+   "Por ser baseada em um cão de caça, essa fruta tende a melhorar bastante o olfato e a capacidade de rastreamento do usuário",
+   "Assim como outras Zoans caninas, ela oferece pequenos aumentos naturais de força, agilidade e resistência, mesmo não sendo uma fruta focada em combate pesado"
+  ],
+  "first_appearance": "Episódio 1111",
+  "destructive_power": 22,
+  "defense_rating": 16,
+  "speed_rating": 51,
+  "image_url": "https://i.imgur.com/bzGq7tl.jpeg",
+  "fighting_styles": [
+   "Melhor mobilidade"
+  ]
+ },
+ {
+  "id": "muchi-muchi",
+  "name": "Muchi Muchi no Mi",
+  "japanese_name": "ムチムチの実",
+  "type": "Paramecia",
+  "rarity": "Muito Rara",
+  "power": "Chicote",
+  "description": "Permite ao usuário criar chicotes a partir de objetos e usá-los para comandar qualquer coisa que acertar",
+  "current_user": "Kujaku",
+  "previous_users": [],
+  "price": 735000000,
+  "available": false,
+  "keywords": [
+   "chicote",
+   "comando",
+   "Paramecia",
+   "comandar",
+   "Kujaku"
+  ],
+  "locations": [
+   "Egghead"
+  ],
+  "lore": "Oficial da unidade secreta SWORD da Marinha, Kujaku utiliza o poder da Muchi Muchi no Mi para subjugar inimigos e controlar o campo de batalha com sua habilidade de domesticação",
+  "curiosities": [
+   "Qualquer objeto empunhado pelo usuário pode ser transformado em um chicote, não sendo limitado apenas a armas específicas",
+   "O chicote possui a habilidade incomum de “domesticar” aquilo que amarra, fazendo com que o alvo obedeça às ordens do usuário",
+   "O poder da fruta pode afetar até objetos e estruturas inanimadas, como prédios ou partes do ambiente",
+   "Diferente de muitas Paramecias ofensivas, essa fruta é mais voltada para controle e submissão do inimigo do que para destruição direta"
+  ],
+  "first_appearance": "Episódio 1080",
+  "destructive_power": 56,
+  "defense_rating": 41,
+  "speed_rating": 34,
+  "image_url": "https://i.imgur.com/ANAXO1I.jpeg",
+  "fighting_styles": [
+   "Combate Bruto"
+  ]
+ },
+ {
+  "id": "nori-nori",
+  "name": "Nori Nori no Mi",
+  "japanese_name": "ノリノリの実",
+  "type": "Paramecia",
+  "rarity": "Rara",
+  "power": "Controle",
+  "description": "Permite controlar qualquer coisa em que montar",
+  "current_user": "Bluegrass",
+  "previous_users": [],
+  "price": 480000000,
+  "available": false,
+  "keywords": [
+   "controle",
+   "controlar",
+   "Paramecia",
+   "montar",
+   "Bluegrass"
+  ],
+  "locations": [
+   "Egghead"
+  ],
+  "lore": "Uma combatente da Marinha que utiliza a Nori Nori no Mi para subjugar oponentes ao montá-los, transformando o controle direto do inimigo em sua principal vantagem tática",
+  "curiosities": [
+   "O controle só é ativado quando o usuário literalmente monta no alvo, tornando o uso altamente dependente de posicionamento",
+   "Mesmo adversários fisicamente superiores podem ser dominados, já que o poder ignora força bruta após a ativação",
+   "A fruta é extremamente eficaz em combates caóticos ou em equipe, onde fica mais fácil se aproximar sem ser percebido",
+   "Diferente de outras frutas de controle, ela exige contato físico direto e constante, o que aumenta o risco para o usuário"
+  ],
+  "first_appearance": "Episódio 1089",
+  "destructive_power": 42,
+  "defense_rating": 28,
+  "speed_rating": 36,
+  "image_url": "https://i.imgur.com/JQiK9oE.jpeg",
+  "fighting_styles": [
+   "Combate Bruto"
+  ]
+ },
+ {
+  "id": "tsu-tsu",
+  "name": "Tsutsu Tsutsu no Mi",
+  "japanese_name": "ツツツツの実",
+  "type": "Paramecia",
+  "rarity": "Comum",
+  "power": "Canhão",
+  "description": "Permite transformar partes do seu corpo em canhões",
+  "current_user": "Urban",
+  "previous_users": [],
+  "price": 310000000,
+  "available": false,
+  "keywords": [
+   "canhao",
+   "canhão",
+   "Paramecia",
+   "canhoes",
+   "canhões"
+  ],
+  "locations": [
+   "Egghead"
+  ],
+  "lore": "Um agente do submundo que utiliza a Tsu Tsu no Mi para transformar o próprio corpo em artilharia, impondo domínio em combate com disparos devastadores",
+  "curiosities": [
+   "O usuário pode transformar até objetos inanimados que esteja vestindo, como roupas ou acessórios, em canhões, como já foi visto com um chapéu",
+   "Diferente de armas comuns, os canhões gerados pelo corpo permitem disparos rápidos e consecutivos, aumentando a pressão em combate",
+   "A fruta não se limita a um único ponto, permitindo que o usuário crie múltiplos canhões simultaneamente pelo corpo",
+   "Apesar do alto poder destrutivo, sua eficácia cai bastante contra oponentes com alta resistência ou uso de haki"
+  ],
+  "first_appearance": "Episódio 1123",
+  "destructive_power": 41,
+  "defense_rating": 30,
+  "speed_rating": 30,
+  "image_url": "https://i.imgur.com/qEVxAmS.jpeg",
+  "fighting_styles": [
+   "Luta de longe"
+  ]
+ }
+]
