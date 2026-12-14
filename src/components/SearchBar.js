@@ -2,8 +2,8 @@ import React, { useState } from 'react';
 import { Search } from 'lucide-react';
 import { motion } from 'framer-motion';
 
-const SearchBar = ({ onSearch, placeholder = 'Buscar por poder, descrição...' }) => {
-  const [query, setQuery] = useState('');
+const SearchBar = ({ onSearch, initialValue = '', placeholder = 'Buscar por poder, descrição...' }) => {
+  const [query, setQuery] = useState(initialValue);
 
   const handleSubmit = (e) => {
     e.preventDefault();
