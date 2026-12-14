@@ -11,10 +11,30 @@ const Encyclopedia = () => {
   const [fruits, setFruits] = useState([]);
   const [filteredFruits, setFilteredFruits] = useState([]);
   const [loading, setLoading] = useState(true);
-  const [typeFilter, setTypeFilter] = useState('');
-  const [rarityFilter, setRarityFilter] = useState('');
-  const [availableFilter, setAvailableFilter] = useState('');
-  const [sortBy, setSortBy] = useState('');
+  // Só restaura filtros/busca se o usuário está VOLTANDO de uma fruta (o FruitCard marca isso
+  // salvando a posição do scroll). Entrando pelo menu, começa limpo.
+  const [saved] = useState(() => {
+    try {
+      if (!sessionStorage.getItem('encyclopediaScrollPosition')) return {};
+      return JSON.parse(sessionStorage.getItem('encyclopediaFilters') || '{}');
+    } catch (e) {
+      return {};
+    }
+  });
+  const [typeFilter, setTypeFilter] = useState(saved.typeFilter || '');
+  const [rarityFilter, setRarityFilter] = useState(saved.rarityFilter || '');
+  const [availableFilter, setAvailableFilter] = useState(saved.availableFilter || '');
+  const [sortBy, setSortBy] = useState(saved.sortBy || '');
+  const [searchQuery, setSearchQuery] = useState(saved.searchQuery || '');
+
+  useEffect(() => {
+    try {
+      sessionStorage.setItem(
+        'encyclopediaFilters',
+        JSON.stringify({ typeFilter, rarityFilter, availableFilter, sortBy, searchQuery })
+      );
+    } catch (e) {}
+  }, [typeFilter, rarityFilter, availableFilter, sortBy, searchQuery]);
 
   useEffect(() => {
     fetchFruits();
@@ -28,13 +48,13 @@ const Encyclopedia = () => {
       setTimeout(() => {
         window.scrollTo(0, parseInt(savedScrollPosition, 10));
         sessionStorage.removeItem('encyclopediaScrollPosition');
-      }, 100);
+      }, 150);
     }
   }, [loading]);
 
   useEffect(() => {
     applyFilters();
-  }, [fruits, typeFilter, rarityFilter, availableFilter, sortBy]);
+  }, [fruits, typeFilter, rarityFilter, availableFilter, sortBy, searchQuery]);
 
   const fetchFruits = async () => {
     setLoading(true);
@@ -50,6 +70,17 @@ const Encyclopedia = () => {
 
   const applyFilters = () => {
     let filtered = [...fruits];
+
+    const q = searchQuery.trim().toLowerCase();
+    if (q) {
+      filtered = filtered.filter(
+        (fruit) =>
+          fruit.name.toLowerCase().includes(q) ||
+          fruit.power.toLowerCase().includes(q) ||
+          fruit.description.toLowerCase().includes(q) ||
+          (fruit.keywords || []).some((k) => k.toLowerCase().includes(q))
+      );
+    }
 
     if (typeFilter) {
       filtered = filtered.filter(f => f.type === typeFilter);
@@ -76,22 +107,7 @@ const Encyclopedia = () => {
     setFilteredFruits(filtered);
   };
 
-  const handleSearch = (query) => {
-    if (!query) {
-      setFilteredFruits(fruits);
-      return;
-    }
-
-    const searchLower = query.toLowerCase();
-    const filtered = fruits.filter(
-      (fruit) =>
-        fruit.name.toLowerCase().includes(searchLower) ||
-        fruit.power.toLowerCase().includes(searchLower) ||
-        fruit.description.toLowerCase().includes(searchLower) ||
-        fruit.keywords.some((k) => k.toLowerCase().includes(searchLower))
-    );
-    setFilteredFruits(filtered);
-  };
+  const handleSearch = (query) => setSearchQuery(query || '');
 
   return (
     <div className="min-h-screen relative z-10">
@@ -118,7 +134,7 @@ const Encyclopedia = () => {
         >
           <div className="bg-background-secondary/80 backdrop-blur-md border border-brand-parchment/20 rounded-2xl p-6">
             <div className="mb-6">
-              <SearchBar onSearch={handleSearch} placeholder="Buscar na enciclopédia..." />
+              <SearchBar onSearch={handleSearch} initialValue={searchQuery} placeholder="Buscar na enciclopédia..." />
             </div>
 
             <div className="flex items-center space-x-2 mb-4">
