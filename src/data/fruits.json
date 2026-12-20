@@ -79,7 +79,7 @@
   "first_appearance": "Episódio 04",
   "destructive_power": 92,
   "defense_rating": 91,
-  "speed_rating": 85,
+  "speed_rating": 93,
   "image_url": "https://i.imgur.com/z80uFql.jpeg",
   "fighting_styles": [
    "Combate bruto",
@@ -205,7 +205,7 @@
   "first_appearance": "Episódio 393",
   "destructive_power": 93,
   "defense_rating": 93,
-  "speed_rating": 100,
+  "speed_rating": 99,
   "image_url": "https://i.imgur.com/yYqnjZl.jpeg",
   "fighting_styles": [
    "Luta de longe",
@@ -332,7 +332,7 @@
   "first_appearance": "Episódio 398",
   "destructive_power": 85,
   "defense_rating": 87,
-  "speed_rating": 88,
+  "speed_rating": 97,
   "image_url": "https://i.imgur.com/b2DourR.jpeg",
   "fighting_styles": [
    "Luta de longe",
@@ -644,7 +644,7 @@
   "first_appearance": "Episódio 463",
   "destructive_power": 85,
   "defense_rating": 96,
-  "speed_rating": 90,
+  "speed_rating": 95,
   "image_url": "https://i.imgur.com/j7uyr20.jpeg",
   "fighting_styles": [
    "Velocidade",
@@ -729,7 +729,7 @@
   "first_appearance": "Episódio 368",
   "destructive_power": 87,
   "defense_rating": 90,
-  "speed_rating": 86,
+  "speed_rating": 96,
   "image_url": "https://i.imgur.com/26ANSfZ.jpeg",
   "fighting_styles": [
    "Melhor mobilidade",
@@ -1666,7 +1666,7 @@
   "first_appearance": "Water 7",
   "destructive_power": 29,
   "defense_rating": 65,
-  "speed_rating": 71,
+  "speed_rating": 95,
   "image_url": "https://i.imgur.com/14fxcpF.jpeg",
   "fighting_styles": [
    "Melhor mobilidade",
@@ -4052,7 +4052,7 @@
   "first_appearance": "Episódio 912",
   "destructive_power": 98,
   "defense_rating": 99,
-  "speed_rating": 78,
+  "speed_rating": 94,
   "image_url": "https://i.imgur.com/CtMtsig.jpeg",
   "fighting_styles": [
    "Alta defesa",
@@ -4341,7 +4341,7 @@
   "first_appearance": "Episódio 790",
   "destructive_power": 60,
   "defense_rating": 75,
-  "speed_rating": 80,
+  "speed_rating": 95,
   "image_url": "https://i.imgur.com/7jkHKwu.jpeg",
   "fighting_styles": [
    "Melhor mobilidade",
@@ -4760,7 +4760,7 @@
   "first_appearance": "Episódio 1093",
   "destructive_power": 69,
   "defense_rating": 94,
-  "speed_rating": 97,
+  "speed_rating": 100,
   "image_url": "https://i.imgur.com/LS9PxYN.jpeg",
   "fighting_styles": [
    "Velocidade",
