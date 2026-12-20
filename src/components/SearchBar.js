@@ -26,7 +26,8 @@ const SearchBar = ({ onSearch, initialValue = '', placeholder = 'Buscar por pode
           type="submit"
           whileHover={{ scale: 1.05 }}
           whileTap={{ scale: 0.95 }}
-          className="absolute right-2 top-1/2 -translate-y-1/2 bg-brand-gold text-black px-6 py-2 rounded-lg font-bold uppercase text-sm hover:bg-brand-goldDim transition-colors"
+          style={{ y: '-50%' }}
+          className="absolute right-2 top-1/2 bg-brand-gold text-black px-6 py-2 rounded-lg font-bold uppercase text-sm hover:bg-brand-goldDim transition-colors"
           data-testid="search-button"
         >
           Buscar
